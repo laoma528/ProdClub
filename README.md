@@ -8,7 +8,7 @@
 
 <p>选购套餐并付款后，在原订单提交一次 Session，系统自动开通，最快 1 分钟到账，质保30天。</p>
 
-**[查看套餐与下单](https://prodclub.ai/r/NJJU47?src=pcgithub)** · [优惠码怎么用](#plans) · [先看开通条件](#account-check) · [Plus 和 Pro 怎么选](#choose-plan) · [下单步骤](#purchase) · [订单与售后](#support) · [Codex 接码](#codex-sms) · [常见问题](#faq)
+**[查看套餐与下单](https://prodclub.vip/)** · [优惠码怎么用](#plans) · [先看开通条件](#account-check) · [Plus 和 Pro 怎么选](#choose-plan) · [下单步骤](#purchase) · [订单与售后](#support) · [Codex 接码](#codex-sms) · [常见问题](#faq)
 
 <p><strong>VIP优惠码：<code>NJJU47</code></strong></p>
 
