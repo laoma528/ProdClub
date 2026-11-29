@@ -295,8 +295,6 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 
 ## 帮助与相关资料
 
-- **ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)
-- **ProdClub品牌站：**[prodclub.vip](https://prodclub.vip)
 
 - [开通条件](#account-check) · [下单与支付宝付款](#purchase) · [订单与售后](#support)：先按本页说明处理；真实订单问题回原订单及其中的 ProdClub 客服入口。
 - [关于 ProdClub](https://prodclub.vip/about)：品牌与交付介绍、服务承诺。
@@ -304,6 +302,10 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 - [Session 获取与报错教程](https://gpt.528.im/session.html) · [订单与退款排障](https://gpt.528.im/order-help.html)。
 - [OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) · [OpenAI 账号安全建议](https://help.openai.com/en/articles/8304786-keeping-your-openai-account-secure)。
 - [其他订阅方式](https://github.com/laoma528/GPTplusSub)：了解 Apple 礼品卡、海外银行卡、虚拟卡与第三方代充的条件和步骤。
+
+**ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)\
+**ProdClub品牌站：**[prodclub.vip](https://prodclub.vip)\
+**ProdClub GitHub Pages：**[laoma528.github.io/ProdClub](https://laoma528.github.io/ProdClub/)
 
 文档中的错字、失效链接或说明问题，可以通过 [GitHub Issue](https://github.com/laoma528/ProdClub/issues)反馈；订单查询、退款及账号开通请联系 ProdClub 客服。提交反馈时不要附上 Session、密码、验证码、订单链接或付款个人信息。
 
