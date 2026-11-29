@@ -303,8 +303,8 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 - [OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) · [OpenAI 账号安全建议](https://help.openai.com/en/articles/8304786-keeping-your-openai-account-secure)。
 - [其他订阅方式](https://github.com/laoma528/GPTplusSub)：了解 Apple 礼品卡、海外银行卡、虚拟卡与第三方代充的条件和步骤。
 
+**ProdClub品牌站：**[prodclub.vip](https://prodclub.vip/)\
 **ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)\
-**ProdClub品牌站：**[prodclub.vip](https://prodclub.vip)\
 **ProdClub GitHub Pages：**[laoma528.github.io/ProdClub](https://laoma528.github.io/ProdClub/)
 
 文档中的错字、失效链接或说明问题，可以通过 [GitHub Issue](https://github.com/laoma528/ProdClub/issues)反馈；订单查询、退款及账号开通请联系 ProdClub 客服。提交反馈时不要附上 Session、密码、验证码、订单链接或付款个人信息。
