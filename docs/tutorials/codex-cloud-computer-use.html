@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex Cloud 新增浏览器与桌面操作，但不是每个云端任务都有｜ProdClub</title>
+<meta name="description" content="OpenAI 官方 11 月 30 日宣布：Codex Cloud 新增浏览器与桌面操作能力，云端任务可以直接开网站、点应用、测试自己建的功能、复现 bug；但官方文档写明这项能力并非每个云端任务都有，以任务内实际可用为准。Plus、Pro、Business 用户新建任务选 Work in → Cloud → Default environment 就能开云端任务，不用先选仓库。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/codex-cloud-computer-use">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex Cloud 新增浏览器与桌面操作，但不是每个云端任务都有｜ProdClub">
+  <meta property="og:description" content="OpenAI 官方 11 月 30 日宣布：Codex Cloud 新增浏览器与桌面操作能力，云端任务可以直接开网站、点应用、测试自己建的功能、复现 bug；但官方文档写明这项能力并非每个云端任务都有，以任务内实际可用为准。Plus、Pro、Business 用户新建任务选 Work in → Cloud → Default environment 就能开云端任务，不用先选仓库。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/codex-cloud-computer-use">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Codex Cloud 新增浏览器与桌面操作","item":"https://prodclub.vip/tutorials/codex-cloud-computer-use"}]},{"@context":"https://schema.org","@type":"Article","headline":"Codex Cloud 新增浏览器与桌面操作，但不是每个云端任务都有","inLanguage":"zh-CN","datePublished":"2026-12-01","mainEntityOfPage":"https://prodclub.vip/tutorials/codex-cloud-computer-use","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Codex Cloud 新增浏览器与桌面操作</p>
+<h1>Codex Cloud 新增浏览器与桌面操作，但不是每个云端任务都有</h1>
+<p class="lead">OpenAI 开发者账号 11 月 30 日宣布，Codex Cloud 新增浏览器与桌面操作能力：云端任务可以直接开网站、点应用、测试自己建的功能、复现 bug。但官方文档写明，这项能力并非每个云端任务都有，以任务里实际出现为准。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB UPDATE</span><a href="#what">发生了什么</a><a href="#when">发布与生效时间</a><a href="#who">影响谁</a><a href="#rollout">是不是同一天</a><a href="#next-steps">接下来可以做什么</a><a href="#faq">常见问题</a></aside><div class="article">
+
+<section class="section" id="what"><h2>发生了什么</h2>
+<p>OpenAI 开发者账号 11 月 30 日在 X 上发了三条帖子，宣布 Codex Cloud 新增浏览器与桌面操作能力。Codex 现在可以在云端电脑上打开浏览器、操作应用，帮你建功能、测试改动、复现 bug；自己建的应用可以用私有预览链接在浏览器里打开看，或用 SSH 连进云端电脑。</p>
+<p>同一串帖子还汇总了 DevDay 以来 Codex Cloud 的一批更新：</p>
+<ul>
+<li>不用先选仓库：选 Default environment 就能直接开任务，之后再告诉 Codex 要克隆哪个仓库</li>
+<li>可以 SSH 连进任务的虚拟机</li>
+<li>短期凭证走 OIDC，不用长期密钥</li>
+<li>Tailscale 接入：云端任务能连数据库和内网服务</li>
+<li>仓库支持 GitHub Enterprise Cloud 和 GitLab</li>
+<li>iOS 上也能创建和编辑环境</li>
+<li>在符合条件的 BAA 下获得 HIPAA 资格</li>
+</ul>
+<p>官方文档里也已经写了这些能力。文档写明：浏览器与桌面操作并非每个云端任务都有（Browser Use and Computer Use aren't available in every cloud task），桌面查看权限也因应用版本与工作区而异；能不能用，以任务里实际出现为准。</p></section>
+<section class="section" id="when"><h2>发布日期与生效时间</h2>
+<ul>
+<li><strong>官方发布</strong>：2026 年 11 月 30 日，@OpenAIDevs 在 X 上发帖宣布（UTC 时间 22:49）。</li>
+<li><strong>开始生效</strong>：帖子没有给分批时间表。浏览器与桌面操作能力按帖子说法是现在就能用，但文档写明并非每个云端任务都有，所以不是每个任务里都能看到；Default environment、SSH、OIDC、Tailscale 这些更新按帖子口径是 DevDay 以来已经陆续上线的。</li>
+</ul></section>
+<section class="section" id="who"><h2>影响谁</h2>
+<ul>
+<li><strong>Plus、Pro、Business 用户</strong>：Codex Cloud 面向这三个档位。按帖子的路径，在网页或桌面端新建任务，选 Work in → Cloud → Default environment，就能开云端任务。</li>
+<li><strong>用 Codex 写代码、做测试的用户</strong>：现在能让 Codex 直接在浏览器里点、在桌面应用里操作，适合测自己建的网页应用、复现需要点几步才出现的问题。</li>
+<li><strong>用 Codex 管项目环境的团队</strong>：环境可以在 iOS 上建和改，配置能在桌面端存下来复用（Save for future chats）；接内网服务走 Tailscale，不用再给云端任务单独开公网口子。</li>
+</ul></section>
+<section class="section" id="rollout"><h2>是不是所有人同一天受影响</h2>
+<p>帖子没有明确说分批。浏览器与桌面操作能力按文档说法并非每个云端任务都有，桌面查看权限也因应用版本与工作区而异：如果按路径操作后没看到入口，先确认档位是 Plus、Pro 或 Business，再换个新任务试试。</p></section>
+<section class="section" id="next-steps"><h2>接下来可以做什么</h2>
+<ol>
+<li>想试云端任务：网页或桌面端新建一个任务，选 Work in → Cloud → Default environment，不用先选仓库，直接描述要做的事；任务中途需要仓库，再让 Codex 克隆。</li>
+<li>想让 Codex 在浏览器里测东西：任务里出现 Browser Use 或 Computer Use 才能让 Codex 操作网站或应用；官方文档写明这项能力并非每个云端任务都有，没出现就换个新任务试试。</li>
+<li>配置想复用：桌面端可以在任务里把当前设置存下来（Save for future chats），下次开新任务直接选这个环境；也可以在设置里新建环境，把仓库、依赖和访问权限一次配好。</li>
+<li>要连内网数据库或服务：走 Tailscale，在环境配置里填好连接信息再发布环境；改完 VPN 配置要重新发布，正在跑的任务不受影响。</li>
+</ol>
+<p>想弄清 Codex 包含在哪个档位、Plus 和 Pro 的用量区别，看<a href="/tutorials/plus-vs-pro">ChatGPT Plus 和 Pro 怎么选</a>。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-codex-cloud-computer-use">前往充值站开通 Plus <span aria-hidden="true">↗</span></a></p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>每个云端任务都能用浏览器和桌面操作吗？</h3>
+<p>不能保证。官方文档写明浏览器与桌面操作并非每个云端任务都有，桌面查看权限也因应用版本与工作区而异，以任务里实际出现为准；没看到入口可以换个新任务试试。</p>
+<h3>哪些档位可以用 Codex Cloud？</h3>
+<p>Plus、Pro、Business 三个档位。新建任务时选 Work in → Cloud → Default environment 就能开云端任务，不用先选仓库。</p>
+<h3>云端任务能连内网的数据库或服务吗？</h3>
+<p>可以走 Tailscale 接入，在环境配置里填好连接信息再发布环境；改完 VPN 配置要重新发布，正在跑的任务不受影响。</p></section>
+<section class="section" id="source"><h2>信息来源</h2>
+<p>本页内容来自 OpenAI 开发者账号 @OpenAIDevs 2026 年 11 月 30 日的原帖（<a href="https://x.com/OpenAIDevs/status/2127535412822659537">主帖：新增浏览器与桌面操作</a>、<a href="https://x.com/OpenAIDevs/status/2127535424994415031">DevDay 以来更新汇总</a>、<a href="https://x.com/OpenAIDevs/status/2127535436713406616">使用路径</a>）与官方文档《<a href="https://developers.openai.com/codex/environments/cloud-environments">Cloud environments</a>》，2026 年 12 月 1 日核对。本页发布于 2026 年 12 月 1 日。</p></section>
+
+</div>
+</div>
+</main>
+
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/privacy">隐私说明</a><a href="/terms">使用说明</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
