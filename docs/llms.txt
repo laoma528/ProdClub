@@ -49,6 +49,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [补发的 banked reset 已上线：Go、Plus、Pro、Business 每人一次](https://prodclub.vip/tutorials/gpt-6-2-banked-reset-online): 产品动态，OpenAI 2026 年 11 月 26 日确认 GPT-6.2 计费修正补发的一次 banked reset 已经上线
 - [ChatGPT Sites 托管免费期延到 2027 年 1 月 31 日，2 月 1 日起超额才收费](https://prodclub.vip/tutorials/chatgpt-sites-hosting-free-extended): 产品动态，OpenAI 官方文档更新，ChatGPT Sites 托管免费期延到 2027 年 1 月 31 日，2027 年 2 月 1 日起对超出月额度的托管用量收费，Plus 月额度 125 credits、Pro 375 credits 不变
 - [Codex Cloud 新增浏览器与桌面操作，但不是每个云端任务都有](https://prodclub.vip/tutorials/codex-cloud-computer-use): 产品动态，OpenAI 2026 年 11 月 30 日宣布 Codex Cloud 新增浏览器与桌面操作能力，云端任务可开网站、点应用、测功能、复现 bug，官方文档写明并非每个云端任务都有
+- [ChatGPT 新增找演出、体育比赛功能，目前在美国分批上线](https://prodclub.vip/tutorials/chatgpt-live-events): 产品动态，OpenAI 2026 年 11 月 30 日更新日志，ChatGPT 可搜演唱会、体育、喜剧、戏剧等现场活动并直达票务链接，美国向免费和付费用户分批开放，中国用户暂未覆盖
 
 ## 平台信息
 
