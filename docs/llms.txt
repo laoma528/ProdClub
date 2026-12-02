@@ -54,6 +54,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Codex 全局用量重置定了：12 月 2 日下午 4 点（太平洋时间）前后落地](https://prodclub.vip/tutorials/codex-global-reset-dec-2026): 产品动态，@thsottiaux 2026 年 12 月 1 日宣布 Codex 全局用量重置定在 12 月 2 日下午 4 点（太平洋时间）前后，北京时间 12 月 3 日早上 8 点前后，帖子未写覆盖档位
 - [ChatGPT 新增找电影排片功能，目前在美国开放](https://prodclub.vip/tutorials/chatgpt-movie-showtimes): 产品动态，OpenAI 2026 年 12 月 1 日更新日志，ChatGPT 可搜附近上映的影片、比较影院和场次，买票在 Fandango 完成，美国向免费、Go、Plus 用户及未登录用户开放
 - [ChatGPT 内可以直接买礼品卡了，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-gift-cards): 产品动态，OpenAI 2026 年 12 月 1 日更新日志，ChatGPT 内可买数字礼品卡，兑换后进钱包余额付订阅、升级、续费和用量充值，美国网页版和桌面版分批开放，仅限美元账单账户
+- [CapCut 插件上线 ChatGPT，能在对话里剪视频，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-capcut-plugin): 产品动态，CapCut 官方 2026 年 11 月 30 日宣布插件在 ChatGPT 上线，对话里生成视频、边聊边剪辑并调用模板素材库，美国开放，桌面版安装后三端可用，档位与计费未公布
 
 ## 平台信息
 
