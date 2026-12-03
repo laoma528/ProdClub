@@ -42,6 +42,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [代充多久到账？30 天质保保什么、失败怎么退](https://prodclub.vip/tutorials/delivery-and-warranty): 开通通常一两分钟、最快 1 分钟；30 天质保保订阅的范围；充值失败全额原路退款、退款一般 24 小时内到账
 - [代充要交的 Session 是什么](https://prodclub.vip/tutorials/what-is-chatgpt-session): Session 是登录凭据不是密码，ProdClub 用它把订阅开到本人账号、提交一次开通后即删；含风险边界与交完没开通的排查
 - [代充平台怎么选](https://prodclub.vip/tutorials/how-to-choose-topup-platform): 下单前 8 条核对清单——账号归属、要不要密码、Session 怎么交、账号开通条件、售后天数、退款规则、订单查询与售后入口，逐条过完再比价格
+- [Codex 额度用完怎么办](https://prodclub.vip/tutorials/codex-quota-ran-out): 先分清 5 小时窗口、周额度与共享池，再选等刷新、用 banked reset、买 credits、买即时重置或升档，附三种重置区别与续费、升档误区
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
@@ -52,6 +53,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Codex Cloud 新增浏览器与桌面操作，但不是每个云端任务都有](https://prodclub.vip/tutorials/codex-cloud-computer-use): 产品动态，OpenAI 2026 年 11 月 30 日宣布 Codex Cloud 新增浏览器与桌面操作能力，云端任务可开网站、点应用、测功能、复现 bug，官方文档写明并非每个云端任务都有
 - [ChatGPT 新增找演出、体育比赛功能，目前在美国分批上线](https://prodclub.vip/tutorials/chatgpt-live-events): 产品动态，OpenAI 2026 年 11 月 30 日更新日志，ChatGPT 可搜演唱会、体育、喜剧、戏剧等现场活动并直达票务链接，美国向免费和付费用户分批开放，中国用户暂未覆盖
 - [Codex 全局用量重置定了：12 月 1 日下午 4 点（太平洋时间）前后落地](https://prodclub.vip/tutorials/codex-global-reset-dec-2026): 产品动态，@thsottiaux 2026 年 12 月 1 日宣布 Codex 全局用量重置定在 12 月 1 日下午 4 点（太平洋时间）前后，北京时间 12 月 2 日早上 8 点前后，帖子未写覆盖档位
+- [Dots 向 Plus 逐步开放，Pro 用户在欧洲经济区、英国、瑞士也能用了](https://prodclub.vip/tutorials/chatgpt-dots-plus-pro): 产品动态，OpenAI 2026 年 12 月 2 日宣布 dots 向 Plus 全球支持地区逐步开放、Pro 新增欧洲经济区英国瑞士，新增 Activity view 与移动端新体验，美国 Plus、Pro 可用 ChatGPT Wallet
 - [ChatGPT 新增找电影排片功能，目前在美国开放](https://prodclub.vip/tutorials/chatgpt-movie-showtimes): 产品动态，OpenAI 2026 年 12 月 1 日更新日志，ChatGPT 可搜附近上映的影片、比较影院和场次，买票在 Fandango 完成，美国向免费、Go、Plus 用户及未登录用户开放
 - [ChatGPT 内可以直接买礼品卡了，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-gift-cards): 产品动态，OpenAI 2026 年 12 月 1 日更新日志，ChatGPT 内可买数字礼品卡，兑换后进钱包余额付订阅、升级、续费和用量充值，美国网页版和桌面版分批开放，仅限美元账单账户
 - [CapCut 插件上线 ChatGPT，能在对话里剪视频，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-capcut-plugin): 产品动态，CapCut 官方 2026 年 11 月 30 日宣布插件在 ChatGPT 上线，对话里生成视频、边聊边剪辑并调用模板素材库，美国开放，桌面版安装后三端可用，档位与计费未公布
