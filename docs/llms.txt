@@ -44,6 +44,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [代充平台怎么选](https://prodclub.vip/tutorials/how-to-choose-topup-platform): 下单前 8 条核对清单——账号归属、要不要密码、Session 怎么交、账号开通条件、售后天数、退款规则、订单查询与售后入口，逐条过完再比价格
 - [Codex 额度用完怎么办](https://prodclub.vip/tutorials/codex-quota-ran-out): 先分清 5 小时窗口、周额度与共享池，再选等刷新、用 banked reset、买 credits、买即时重置或升档，附三种重置区别与续费、升档误区
 - [ChatGPT、Grok、Claude 怎么选](https://prodclub.vip/tutorials/chatgpt-grok-claude): 按每天主要用途对号入座的三家场景对比，附官方价格对照、只买一个与买两个的搭配建议
+- [ChatGPT Pro 100、200、500 分别适合谁](https://prodclub.vip/tutorials/pro-tiers-scenarios): Pro 三档按撞上限频率选档，含三档对照、Ultrafast 消耗倍率、每月 API 额度与升档还是补 credits 的判断
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
