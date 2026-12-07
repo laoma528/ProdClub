@@ -67,6 +67,11 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查](https://prodclub.vip/tutorials/codex-cli-install): Codex CLI 与桌面版安装登录及报错排查
 - [Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明](https://prodclub.vip/tutorials/codex-sms-verification): Codex 手机号验证的美国 +1 接码步骤与风控排查
 - [Codex 额度什么时候重置？5 小时、每周额度和全员重置时间](https://prodclub.vip/tutorials/codex-quota-reset): Codex 5 小时与每周额度的重置规则
+- [Claude Pro、Max、Ultra 怎么选？原 Max 5x、20x 改名后差在哪](https://prodclub.vip/tutorials/claude-pro-vs-max): Claude 内部选档，改名对照、三档额度对照、Pro 不够用的信号与 Max、Ultra 的分法
+- [ChatGPT Go 要不要升 Plus？Go、Plus、Pro 三档怎么选](https://prodclub.vip/tutorials/chatgpt-go-vs-plus): Go 与 Plus 差的五件具体事、升 Plus 的三个信号、留在 Go 的人群
+- [普通人有必要买 ChatGPT Plus 吗？先做一遍回本自查](https://prodclub.vip/tutorials/is-chatgpt-plus-worth-it): 先答买不买，五种场景自查、免费版够用边界、买前验收与买后一个月验收
+- [ChatGPT Plus 和 Claude Pro 都 $20，先买哪个？都买值不值](https://prodclub.vip/tutorials/plus-vs-claude-pro): 同 $20 二选一按主场景定胜负、双持值不值的判断、高档位跨家对照
+- [ChatGPT Plus 拼车、合租靠谱吗？先看这 6 个风险](https://prodclub.vip/tutorials/chatgpt-plus-carpool-risks): 拼车合租 6 个风险拆解与拼不拼的判断标准
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
