@@ -57,6 +57,11 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [2026 年国内怎么开 ChatGPT Plus？四种方法和代充怎么选](https://prodclub.vip/tutorials/chatgpt-plus-china): 国内开通 Plus 的四种方法对比与代充选择
 - [ChatGPT 能用支付宝付款吗？支付宝代付、代充 Plus 怎么操作](https://prodclub.vip/tutorials/chatgpt-alipay): 支付宝代付、代充 Plus 的操作与退款说明
 - [ChatGPT 付款失败、银行卡被拒怎么办？常见原因与解决办法](https://prodclub.vip/tutorials/chatgpt-card-declined): 付款失败、银行卡被拒的原因与解决办法
+- [ChatGPT Plus / Pro 企业报销：下单前先确认这几件事](https://prodclub.vip/tutorials/invoice-and-reimbursement): 企业报销凭证、对公采购与批量代充安排
+- [ChatGPT Plus 到期了怎么续费？国内续费、代充续费和升级 Pro](https://prodclub.vip/tutorials/chatgpt-plus-renew): Plus 到期续费、代充续费与升级 Pro 的走法
+- [ChatGPT Plus 怎么升级 Pro？直接升级、差价和 Pro 代充](https://prodclub.vip/tutorials/plus-upgrade-pro): Plus 升级 Pro 的路径、地区规则与退差价
+- [ChatGPT Plus 怎么取消订阅？网页、App Store、Google Play 取消自动续费](https://prodclub.vip/tutorials/cancel-chatgpt-subscription): 网页、App Store、Google Play 三个渠道取消自动续费
+- [ChatGPT Session 怎么获取？代充安全吗、权限边界与报错排查](https://prodclub.vip/tutorials/chatgpt-session-guide): Session 获取方法、安全边界与报错排查
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
