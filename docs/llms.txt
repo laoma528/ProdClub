@@ -82,6 +82,11 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Claude 账号被停用怎么办？申诉入口、说法和成功率先说清](https://prodclub.vip/tutorials/claude-account-suspended): Claude 停用申诉入口与顺序、透明度报告数据、等待期禁做事项与事前备份
 - [ChatGPT Pro 送的 API 额度能干什么？和单独买 API 不是一回事](https://prodclub.vip/tutorials/pro-api-credits): Pro 赠送 API 额度的金额、领取条件、折算与不结转规则，及不能用于 Codex 的排除
 - [ChatGPT Plus 到期后会怎样？数据、自定义 GPT 和续费宽限期](https://prodclub.vip/tutorials/plus-expiry): 到期后的功能降级、数据与 GPT 保留、三种宽限期与到期和掉订阅的区分
+- [团队买 ChatGPT：Business 标准席位和高级席位怎么选？](https://prodclub.vip/tutorials/business-seats): Business 标准席位与高级席位选档，功能相同只差用量，附席位制与人手一个 Plus 的总账对比
+- [注册 ChatGPT 必须用 Gmail 吗？QQ、163 邮箱到底行不行](https://prodclub.vip/tutorials/registration-email): 注册邮箱选择，QQ、163 可用，后缀与封号无关，关键在邮箱控制权、改邮箱规则与成品号风险
+- [「此设备的付费账户数量已达上限」是什么意思？先分清是哪种限制](https://prodclub.vip/tutorials/device-limit-error): 卡与设备限制报错的成因判断，两种提示的区分、上限计算与官方复核材料清单
+- [ChatGPT 有永久会员吗？「年卡」「永久版」为什么都是套路](https://prodclub.vip/tutorials/lifetime-membership-scams): 官方个人订阅只有按月计费，市面永久与年卡的五种包装拆解与买前三问
+- [学生党怎么用 AI 最划算？免费额度、学生优惠和合租的账](https://prodclub.vip/tutorials/student-ai-budget): 学生 AI 预算账，免费档边界、四家学生优惠门槛、合租钱账与只买高峰一个月的判断
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
