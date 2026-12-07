@@ -47,6 +47,11 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Pro 100、200、500 分别适合谁](https://prodclub.vip/tutorials/pro-tiers-scenarios): Pro 三档按撞上限频率选档，含三档对照、Ultrafast 消耗倍率、每月 API 额度与升档还是补 credits 的判断
 - [ChatGPT Plus 国内开通：支付与账号安全，开通前先核对一遍](https://prodclub.vip/tutorials/plus-payment-account-safety): 开通前核对清单，含付款只走订单页、账号开通条件、Session 只交订单页与开通后核对
 - [2026 AI 模型怎么选：GPT、Claude、DeepSeek，先用免费的再决定付不付费](https://prodclub.vip/tutorials/ai-models-gpt-claude-deepseek): 免费打底的选型顺序，先用免费 DeepSeek，撞到六堵墙再按墙选 ChatGPT Plus 或 Claude Pro
+- [ChatGPT Plus 充值代充：原号直充，支付宝扫码自动开通](https://prodclub.vip/tutorials/chatgpt-plus-topup): Plus 代充说明，原号直充、支付宝扫码自动开通、售后与续费
+- [ChatGPT Pro 代充：Pro 100 / 200 / 500 原号直充，支付宝付款](https://prodclub.vip/tutorials/chatgpt-pro-topup): Pro 代充说明，三档选型、Pro 与 Plus 的差别、升级与售后
+- [Codex 代充：开通 ChatGPT Plus / Pro 就能用 Codex，支付宝付款](https://prodclub.vip/tutorials/codex-topup): Codex 代充说明，开 ChatGPT 订阅用 Codex、接码与额度
+- [ChatGPT Plus 和 Pro 区别：额度对比与选型指南](https://prodclub.vip/tutorials/plus-vs-pro-tiers): Plus 与 Pro 三档额度对比与选型指南
+- [ChatGPT Plus、Pro 与 Team / Business 怎么选？团队版区别与避坑](https://prodclub.vip/tutorials/team-vs-plus): Plus、Pro 与 Team / Business 团队版的区别与团队采购避坑
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
