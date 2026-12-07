@@ -62,6 +62,11 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Plus 怎么升级 Pro？直接升级、差价和 Pro 代充](https://prodclub.vip/tutorials/plus-upgrade-pro): Plus 升级 Pro 的路径、地区规则与退差价
 - [ChatGPT Plus 怎么取消订阅？网页、App Store、Google Play 取消自动续费](https://prodclub.vip/tutorials/cancel-chatgpt-subscription): 网页、App Store、Google Play 三个渠道取消自动续费
 - [ChatGPT Session 怎么获取？代充安全吗、权限边界与报错排查](https://prodclub.vip/tutorials/chatgpt-session-guide): Session 获取方法、安全边界与报错排查
+- [ChatGPT 降智、无法登录与封号怎么办？IP 排查、申诉流程与防封指南](https://prodclub.vip/tutorials/chatgpt-account-issues): 降智、无法登录与封号的分诊排查与申诉指南
+- [ChatGPT 代充退款和售后说明：什么时候能退、怎么退、多久到账](https://prodclub.vip/tutorials/topup-refund-support): 代充退款条件、申请路径、到账时间与售后规则
+- [Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查](https://prodclub.vip/tutorials/codex-cli-install): Codex CLI 与桌面版安装登录及报错排查
+- [Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明](https://prodclub.vip/tutorials/codex-sms-verification): Codex 手机号验证的美国 +1 接码步骤与风控排查
+- [Codex 额度什么时候重置？5 小时、每周额度和全员重置时间](https://prodclub.vip/tutorials/codex-quota-reset): Codex 5 小时与每周额度的重置规则
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线

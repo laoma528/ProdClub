@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查｜ProdClub品牌官网</title>
+<meta name="description" content="OpenAI Codex CLI 与桌面端完整安装与排错指南：覆盖 macOS / Windows 命令行安装、免微软商店直下官方签名原包、Sign in with ChatGPT 登录回调失败、429 限流、地区不支持与美国 +1 手机号验证排查。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/codex-cli-install">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查｜ProdClub品牌官网">
+  <meta property="og:description" content="OpenAI Codex CLI 与桌面端完整安装与排错指南：覆盖 macOS / Windows 命令行安装、免微软商店直下官方签名原包、Sign in with ChatGPT 登录回调失败、429 限流、地区不支持与美国 +1 手机号验证排查。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/codex-cli-install">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Codex CLI 安装与排查","item":"https://prodclub.vip/tutorials/codex-cli-install"}]},{"@context":"https://schema.org","@type":"Article","headline":"Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查","inLanguage":"zh-CN","mainEntityOfPage":"https://prodclub.vip/tutorials/codex-cli-install","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Codex CLI 安装与排查</p>
+<h1>Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查</h1>
+<p class="lead">OpenAI 把 Codex 做成了几种不同入口，底层共用你同一个 ChatGPT 账号的订阅额度。本文从客户端怎么选、Windows 与 macOS 怎么装、登录前怎么清掉旧的中转站配置，讲到 OAuth 回调、地区不支持、429 与手机号验证四类高频报错的排查。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#clients">客户端怎么选</a><a href="#install">Windows 与 macOS 安装</a><a href="#login">登录与额度核对</a><a href="#errors">高频报错排查</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
+
+<section class="section" id="clients"><h2>Codex CLI、桌面版与 IDE 扩展怎么选</h2>
+<p>OpenAI 把 Codex 做成了几种不同入口，但底层共用你同一个 ChatGPT 账号的订阅额度（5 小时短窗口与每周长窗口合并计算）。按自己的开发习惯挑一种装，或者同时装上按场景切换就行：</p>
+<table>
+<thead><tr><th>客户端形态</th><th>支持平台</th><th>主要安装途径</th><th>登录与计费方式</th><th>适合场景</th></tr></thead>
+<tbody>
+<tr><td>Codex CLI（命令行）</td><td>macOS / Linux / Windows（推荐 WSL2 或 PowerShell）</td><td>npm / Homebrew 全局安装</td><td>codex login 选 ChatGPT 订阅或 API Key</td><td>习惯终端工作流、自动化改代码与跑测试</td></tr>
+<tr><td>Codex 桌面版（ChatGPT App）</td><td>macOS / Windows</td><td>macOS 官网下载；Windows 支持免微软商店原包直下</td><td>Sign in with ChatGPT 走订阅额度</td><td>喜欢可视化多任务管理、审查代码改动 diff</td></tr>
+<tr><td>IDE 扩展（VS Code / Cursor 等）</td><td>全平台编辑器</td><td>编辑器扩展市场搜索官方 Codex 插件</td><td>与本地 ChatGPT 登录态联动</td><td>边写代码边在编辑器侧栏协作修改</td></tr>
+</tbody>
+</table></section>
+<section class="section" id="install"><h2>Windows 与 macOS 安装方式（含免微软商店直下）</h2>
+<ul>
+<li><strong>安装 Codex CLI：</strong>先确认本机已安装 Node.js（建议 LTS 长期支持版），在终端执行 <code>npm i -g @openai/codex</code>；macOS 用户也可以通过 Homebrew 安装。装完执行 <code>codex --version</code> 能打印出版本号即表示安装成功。Windows 用户如果项目本身在 Linux 工具链里跑，推荐在 WSL2 终端中安装使用，文件权限和 Shell 命令兼容性更好。</li>
+<li><strong>Windows 桌面版免微软商店直下：</strong>国内不少 Windows 电脑打不开 Microsoft Store、没登录外区微软账号，或者装了精简版系统找不到商店入口。可以直接到 ProdClub 的 Windows 版 Codex 下载页获取来自微软官方服务器、带 OpenAI 官方数字签名的 <code>.msix</code> 原包，下载后双击安装；若系统缺少应用安装程序组件，下载页也附了管理员终端一键安装命令。不要随便去第三方站点下来源不明的 <code>.exe</code> 魔改安装器，这类包常会暗中篡改配置把你的请求导流到陌生接口。</li>
+<li><strong>macOS 桌面版：</strong>直接从 OpenAI 官网下载官方安装包，拖入应用程序目录即可使用。</li>
+</ul></section>
+<section class="section" id="login"><h2>登录与额度核对：别漏清旧的中转站配置</h2>
+<p>安装完成后，如果你是通过官网或正规原号直充代充开通的《<a href="/tutorials/chatgpt-plus-topup">ChatGPT Plus</a>》或《<a href="/tutorials/chatgpt-pro-topup">ChatGPT Pro</a>》，请务必走官方订阅登录而不是按 Token 烧钱的 API 计费：</p>
+<ul>
+<li><strong>命令行登录：</strong>在终端运行 <code>codex login</code>，选择「Sign in with ChatGPT」，终端会拉起系统默认浏览器完成 OpenAI 登录并自动回传授权；桌面端直接点登录按钮选同一个 ChatGPT 账号即可。</li>
+<li><strong>核对当前套餐与额度：</strong>登录完成后运行 <code>codex login status</code> 确认已绑定目标账号；进入交互会话后输入 <code>/status</code>，能直接看到当前识别到的是 Plus 还是 Pro，以及 5 小时和每周两个窗口的剩余比例。</li>
+<li><strong>以前用过中转站或 CC Switch 必须先清理：</strong>只要本机 <code>~/.codex/config.toml</code>（Windows 在 <code>%USERPROFILE%\.codex\config.toml</code>）里还留着 <code>model_provider = "custom"</code>、第三方 <code>base_url</code> 或 <code>127.0.0.1:15721</code>，或者环境变量里设过 <code>OPENAI_API_KEY</code>、<code>OPENAI_BASE_URL</code>，Codex 就不会走你的官方订阅额度。把这些残留彻底清干净再重登即可。想比较 API 和订阅哪种划算，也可以看《<a href="/tutorials/api-vs-plus">OpenAI API 与 Plus 订阅对比</a>》。</li>
+</ul></section>
+<section class="section" id="errors"><h2>高频报错排查：OAuth 回调、地区不支持、429 与手机号验证</h2>
+<p>安装和登录阶段最常撞到的四类问题，按下面对症排查基本都能在几分钟内解开：</p>
+<ul>
+<li><strong>OAuth 登录回调失败（浏览器登录成功，终端一直卡着或打不开 localhost）：</strong>最常见原因是本地代理把 <code>127.0.0.1</code> 和 <code>localhost</code> 也转发进了代理隧道，导致浏览器跳回本机回调端口失败；或者你在远程 SSH / 无图形界面服务器上操作。把 <code>localhost</code>、<code>127.0.0.1</code> 加进代理软件的绕过列表（Bypass），远程服务器或无浏览器环境则改用设备码方式执行 <code>codex login --device-auth</code>，按终端提示把一次性验证码填到浏览器里完成授权。</li>
+<li><strong>提示地区不支持（Unsupported country）或 403：</strong>很多代理插件只接管了浏览器流量，终端里的 <code>codex</code> 进程默认走直连或落在了香港节点。检查代理是否开启 TUN / 系统代理，或在终端显式设置 <code>HTTPS_PROXY</code> 指向受支持地区节点（如美国、日本、新加坡）。</li>
+<li><strong>429 限流或提示额度用尽：</strong>先用会话里的 <code>/status</code> 区分原因——如果两个窗口都有余量却报 429，多半是出口 IP 过于拥挤或遇到官方服务抖动，先看官方服务状态页，再换一个干净节点；如果窗口已经见底，说明账号额度用完了，可对照《<a href="/tutorials/codex-quota-reset">Codex 额度重置规则</a>》查看恢复时间或等待官方重置。</li>
+<li><strong>首次登录要求验证美国 +1 手机号：</strong>中国大陆 +86 和港澳号码不在 OpenAI 支持范围内，不要反复尝试填写以免触发风控。先让页面停在填手机号的那一步，再按《<a href="/tutorials/codex-sms-verification">Codex 美国 +1 接码指南</a>》取号收一次短信即可，验证通过后同一账号后续一般不会反复弹窗。</li>
+</ul></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>Windows 打不开微软商店，怎么安全安装官方 Codex 桌面版？</h3>
+<p>可以直接通过 ProdClub 的 Windows 版 Codex 下载页获取来自微软官方下载服务器、带 OpenAI 官方签名的 .msix 原包，下载后双击安装即可；如果精简版系统缺少应用安装程序组件，也能用下载页提供的管理员终端命令完成安装，不要下第三方魔改 exe。</p>
+<h3>执行 codex login 后浏览器已经登录完成，为什么终端一直没反应？</h3>
+<p>多半是代理软件把 localhost 或 127.0.0.1 劫持进了代理通道，导致 OAuth 回调进不了本机监听端口。请把 localhost、127.0.0.1 加入代理绕过列表后重试；如果在远程 SSH 服务器上，请改用设备码登录（codex login --device-auth）。</p>
+<h3>已经开通了 ChatGPT Plus / Pro，为什么 Codex 里还是提示额度不足或走按量计费？</h3>
+<p>优先检查本机是否残留了之前中转站或 CC Switch 的配置：清理 config.toml 里的自定义 base_url，并删除 OPENAI_API_KEY、OPENAI_BASE_URL 环境变量后重新执行 codex logout 与 codex login，再用 /status 核对当前套餐。</p>
+<h3>Codex CLI 一直报 429 错误，一定是额度用完了吗？</h3>
+<p>不一定。先在会话里输入 /status 看 5 小时和每周窗口有没有剩余：余量归零是套餐额度见底，需要等窗口恢复或升级 Pro；如果余量充足却频繁 429，通常是共享代理节点被限流或官方服务临时抖动，换干净节点并查看服务状态页即可定位。</p>
+<h3>第一次登录 Codex 弹窗要验证手机号，用 +86 收不到怎么办？</h3>
+<p>中国大陆 +86 与港澳手机号均不支持 OpenAI 验证，需要换用美国 +1 等支持地区的号码接收一次验证短信，建议先停在填写手机号界面再去取号，避免号码 5 分钟倒计时浪费。</p></section>
+<section class="section" id="next"><h2>下一步</h2>
+<p>环境配顺，选一档额度就能开工。</p>
+<p>还没开通订阅，看《<a href="/tutorials/codex-topup">Codex 代充：想用 Codex，开的是 ChatGPT 订阅</a>》。登录卡在手机号验证，看《<a href="/tutorials/codex-sms-verification">Codex 美国 +1 接码</a>》。额度什么时候恢复，看《<a href="/tutorials/codex-quota-reset">Codex 额度重置</a>》。</p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-codex-cli-install">前往充值站开通 <span aria-hidden="true">↗</span></a></p></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+
+</div>
+</div>
+</main>
+
+
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/privacy">隐私说明</a><a href="/terms">使用说明</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明｜ProdClub品牌官网</title>
+<meta name="description" content="第一次登录 OpenAI Codex 常要求验证手机号，中国大陆 +86 和港澳号码都不在支持范围内。本文详解美国 +1 接码的取号时机、填写步骤、收不到验证码的排查思路，以及未收码全额退款规则。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/codex-sms-verification">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明｜ProdClub品牌官网">
+  <meta property="og:description" content="第一次登录 OpenAI Codex 常要求验证手机号，中国大陆 +86 和港澳号码都不在支持范围内。本文详解美国 +1 接码的取号时机、填写步骤、收不到验证码的排查思路，以及未收码全额退款规则。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/codex-sms-verification">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Codex 美国 +1 接码","item":"https://prodclub.vip/tutorials/codex-sms-verification"}]},{"@context":"https://schema.org","@type":"Article","headline":"Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明","inLanguage":"zh-CN","mainEntityOfPage":"https://prodclub.vip/tutorials/codex-sms-verification","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Codex 美国 +1 接码</p>
+<h1>Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明</h1>
+<p class="lead">第一次登录 OpenAI Codex 常要求验证手机号，中国大陆 +86 和港澳号码都不在支持范围内。本文详解美国 +1 接码的正确取号时机、填写步骤、收不到验证码的排查思路，以及未收码全额退款规则。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#why">为什么要验证手机号</a><a href="#scope">接码能用在哪</a><a href="#price">接码价格</a><a href="#steps">取号时机与步骤</a><a href="#troubleshoot">收不到验证码怎么办</a><a href="#refund">换号与退款规则</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
+
+<section class="section" id="why"><h2>为什么登录 Codex 会要求验证手机号</h2>
+<p>用自己的 ChatGPT 账号第一次打开 Codex（桌面应用或命令行 <code>codex login</code>）时，OpenAI 常常会弹出一页手机号短信验证，用来确认账号不是批量脚本。很多通过原号直充代充开通了《<a href="/tutorials/chatgpt-plus-topup">ChatGPT Plus</a>》或《<a href="/tutorials/chatgpt-pro-topup">ChatGPT Pro</a>》的国内开发者，订阅本身已经生效，却会卡在这一步验证上。</p>
+<p>OpenAI 只允许支持的国家与地区号码接收验证短信。中国大陆的 +86 号码以及香港、澳门的号码都不在支持列表中，即便勉强填进去也无法收到验证码。使用一个支持地区的美国 +1 号码接一次短信，通常就能完成验证；验证通过后，同一账号后续登录 Codex 一般不会反复要求输入手机号。</p></section>
+<section class="section" id="scope"><h2>下单前先确认：接码能用在哪、不能用在哪</h2>
+<p>这里的美国 +1 接码是按次使用的 Codex 专用号码，下单前一定要核对使用场景，避免买错：</p>
+<ul>
+<li>仅限 Codex 登录验证：适用于首次登录 Codex 桌面端、CLI 或网页版触发手机号验证的那一步。</li>
+<li>不能用于注册 ChatGPT：注册新 ChatGPT 账号只需要邮箱，不需要也不支持用接码注册。</li>
+<li>不能用于其他站点或换设备验证：ChatGPT 换设备登录验证、Gmail、WhatsApp、Telegram、Claude 等其他平台均不可用。</li>
+<li>一号对一账号：一个号码只建议用于一个账号的当次验证，不重复绑定多个账号。</li>
+</ul>
+<p>如果之前用过第三方中转站或 CC Switch，还没回到 ChatGPT 官方登录，先按《<a href="/tutorials/codex-cli-install">Codex CLI 与桌面版安装登录教程</a>》清理配置，再用官方订阅登录。Windows 用户还没装官方客户端，可以直接去获取微软签名原包。</p></section>
+<section class="section" id="price"><h2>Codex 美国 +1 接码价格</h2>
+<p>Codex 接码按次计费，支持支付宝扫码付款，价格以商品页结算为准，不另收服务费。目前在售的为一次性接码（长效接码已停售，此前购买的长效号码在有效期内照常使用）。如果账号还没有开通 Plus 或 Pro 会员，也可以先看《<a href="/tutorials/codex-topup">Codex 代充</a>》了解各档会员，价格同样以商品页结算为准。</p></section>
+<section class="section" id="steps"><h2>正确取号时机与操作步骤</h2>
+<p>号码获取后只有 5 分钟有效，最容易踩的坑是付完款立刻点「获取号码」，结果还没打开 Codex 登录页、号码就快过期了。按下面顺序操作成功率最高：</p>
+<p><strong>第一步：</strong>先在电脑上打开 Codex，登录你的 ChatGPT 账号，一直走到弹出「验证手机号」输入页。</p>
+<p><strong>第二步：</strong>国家或地区选择「United States（+1）」，把页面停在这里不要关。</p>
+<p><strong>第三步：</strong>回到 ProdClub 订单页，点击「获取号码」，页面会立刻分配一个美国 +1 号码并开始倒计时。</p>
+<p><strong>第四步：</strong>把号码粘贴到 Codex 验证页（注意不要重复输入前缀 +1），发送方式选「短信（SMS）」，点击发送。</p>
+<p><strong>第五步：</strong>等待几秒，验证码会自动出现在订单页上，不需要手动刷新页面；填入 Codex 即可完成验证。</p>
+<p>整个过程建议保持浏览器与代理线路稳定，不要在等待验证码的几十秒里频繁切换节点。详细问答也可对照本页<a href="#faq">常见问题</a>。</p></section>
+<section class="section" id="troubleshoot"><h2>收不到验证码或提示号码不可用怎么办</h2>
+<p>如果发送后迟迟收不到短信，或者页面直接提示「该号码无法使用」「请求过多」，按下面顺序排查：</p>
+<ul>
+<li>先在订单页换一个号码：刚分配的号码需要稍等一小会儿才能点击换号，换号不额外收费，旧号码过期未收码也不会扣费。</li>
+<li>换号后仍收不到，重点排查环境风控：OpenAI 对浏览器指纹、共享机房 IP 与短时间内多次触发验证的账号非常敏感。很多时候同一个号码在这个账号收不到，换一个干净节点或换另一个账号就能秒收。</li>
+<li>避开反复连点发送：连续点击重试更容易触发风控冷却，建议间隔一段时间或清理无痕窗口后再试。</li>
+<li>确认不是 OpenAI 官方服务抖动：可以先看 OpenAI 官方状态页，确认登录与 Codex 服务是否正常。</li>
+</ul>
+<p>换到订单允许的最后一个号码仍然无法收到时，订单会转交客服协助处理，联系客服时带上订单号即可。更多排查细节见《<a href="/tutorials/codex-cli-install">Codex CLI 与桌面版安装登录教程</a>》。</p></section>
+<section class="section" id="refund"><h2>换号与退款规则</h2>
+<p>接码卖的是一次成功收码服务，退款条款非常明确：</p>
+<ul>
+<li>没收到验证码前，随时可退：号码到期未收到短信，或换号后不打算继续尝试，只要还没收到过验证码，都可以直接在订单页点击「申请退款」，全额原路退回，一般 24 小时内到账。</li>
+<li>换号与超时不收费：在订单页换号或等待超时均不会产生额外费用。</li>
+<li>收到验证码后不退款：一旦订单页已经成功接收到来自 OpenAI 的短信验证码，即视为服务交付完成，不支持售后或退款，哪怕后续因为账号或网络原因未能完成登录。</li>
+</ul>
+<p>完整条款可阅读《<a href="/tutorials/topup-refund-support">退款和售后说明</a>》。如果验证通过后想了解 Codex 的 5 小时与每周额度恢复机制，可以继续看《<a href="/tutorials/codex-quota-reset">Codex 额度重置规则</a>》。</p></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>中国大陆的 +86 手机号能用来验证 Codex 吗？</h3>
+<p>不能。中国大陆以及香港、澳门都不在 OpenAI 支持的手机号地区列表中，填了也收不到验证码。需要换用美国 +1 等支持地区的号码完成验证。</p>
+<h3>这个美国 +1 接码可以用来注册新的 ChatGPT 账号吗？</h3>
+<p>不能。接码仅限 Codex 登录时的手机号验证，注册 ChatGPT 只需要邮箱，其他网站或 ChatGPT 换设备验证也不要下单。</p>
+<h3>取到号码后只有 5 分钟，没来得及用怎么办？</h3>
+<p>号码过期且没有收到验证码不会扣费，你可以在订单页重新换号，或者在未收到验证码前直接申请全额退款。建议先停在 Codex 填号码那一步再点取号。</p>
+<h3>验证一次之后，以后每次打开 Codex 都要再买接码吗？</h3>
+<p>一般不需要。Codex 登录验证通常在账号首次使用时触发一次，通过后只要不频繁换号或触发异常风控，不需要重复验证。</p>
+<h3>连续换了两个号都收不到验证码，是号码坏了吗？</h3>
+<p>多半是 OpenAI 针对当前 IP 或账号的风控限制。建议切换更干净的代理节点、用无痕窗口重新登录或稍后再试；不想继续等可以在未收码前直接申请全额退款。</p></section>
+<section class="section" id="next"><h2>下一步</h2>
+<p>验证过这一步，就能用上 Codex。安装和登录环节卡住，看《<a href="/tutorials/codex-cli-install">Codex CLI 安装与排查</a>》；还没开通订阅，看《<a href="/tutorials/codex-topup">Codex 代充：想用 Codex，开的是 ChatGPT 订阅</a>》；退款与售后规则看《<a href="/tutorials/topup-refund-support">退款和售后</a>》。</p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-codex-sms-verification">前往充值站开通 <span aria-hidden="true">↗</span></a></p></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+
+</div>
+</div>
+</main>
+
+
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/privacy">隐私说明</a><a href="/terms">使用说明</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
