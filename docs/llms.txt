@@ -77,6 +77,11 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [代充后发现不对劲怎么办？先做这 6 步止损](https://prodclub.vip/tutorials/topup-scam-recovery): 被坑后的止损顺序，先保账号、再固定证据、最后追钱，6 步逐项说明
 - [中文写作哪个 AI 最不出 AI 味？五家横评只比这一件事](https://prodclub.vip/tutorials/chinese-writing-ai): 五家中文写作单场景横评，四项 AI 味指标、三种文体判断与 15 分钟自测法
 - [AI 编程工具怎么选？Codex、Claude Code、Grok Build（原 Cursor）、Copilot 差在哪](https://prodclub.vip/tutorials/ai-coding-tools): 编程工具选型，四家按工作方式与计费方式分工，附现行官方价格与国内开通门槛
+- [Google AI Pro、Ultra 怎么选？先看你用不用它干活](https://prodclub.vip/tutorials/gemini-tiers): Gemini 订阅内部选档，Pro 与 Ultra 的用量与能力两条边界，附与 ChatGPT Plus 的替代账
+- [SuperGrok 和 X Premium 怎么选？买哪个才有 Grok 4](https://prodclub.vip/tutorials/supergrok-vs-x-premium): 两条旧线已合并为 The X Subscription，现行五档选档与最新模型从 Premium 起的结论
+- [Claude 账号被停用怎么办？申诉入口、说法和成功率先说清](https://prodclub.vip/tutorials/claude-account-suspended): Claude 停用申诉入口与顺序、透明度报告数据、等待期禁做事项与事前备份
+- [ChatGPT Pro 送的 API 额度能干什么？和单独买 API 不是一回事](https://prodclub.vip/tutorials/pro-api-credits): Pro 赠送 API 额度的金额、领取条件、折算与不结转规则，及不能用于 Codex 的排除
+- [ChatGPT Plus 到期后会怎样？数据、自定义 GPT 和续费宽限期](https://prodclub.vip/tutorials/plus-expiry): 到期后的功能降级、数据与 GPT 保留、三种宽限期与到期和掉订阅的区分
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
