@@ -87,6 +87,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [「此设备的付费账户数量已达上限」是什么意思？先分清是哪种限制](https://prodclub.vip/tutorials/device-limit-error): 卡与设备限制报错的成因判断，两种提示的区分、上限计算与官方复核材料清单
 - [ChatGPT 有永久会员吗？「年卡」「永久版」为什么都是套路](https://prodclub.vip/tutorials/lifetime-membership-scams): 官方个人订阅只有按月计费，市面永久与年卡的五种包装拆解与买前三问
 - [学生党怎么用 AI 最划算？免费额度、学生优惠和合租的账](https://prodclub.vip/tutorials/student-ai-budget): 学生 AI 预算账，免费档边界、四家学生优惠门槛、合租钱账与只买高峰一个月的判断
+- [GPT-6 模型怎么选？Terra、Sol、Astra 先分清入口再选](https://prodclub.vip/tutorials/gpt-6-models-how-to-choose): 先分入口再分任务，普通聊天不用选模型，Work 和 Codex 里按任务轻重分三档，Pro 用户多两个推理档位
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
