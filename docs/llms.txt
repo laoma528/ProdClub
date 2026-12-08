@@ -88,6 +88,10 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 有永久会员吗？「年卡」「永久版」为什么都是套路](https://prodclub.vip/tutorials/lifetime-membership-scams): 官方个人订阅只有按月计费，市面永久与年卡的五种包装拆解与买前三问
 - [学生党怎么用 AI 最划算？免费额度、学生优惠和合租的账](https://prodclub.vip/tutorials/student-ai-budget): 学生 AI 预算账，免费档边界、四家学生优惠门槛、合租钱账与只买高峰一个月的判断
 - [GPT-6 模型怎么选？Terra、Sol、Astra 先分清入口再选](https://prodclub.vip/tutorials/gpt-6-models-how-to-choose): 先分入口再分任务，普通聊天不用选模型，Work 和 Codex 里按任务轻重分三档，Pro 用户多两个推理档位
+- [付款报错先看原文：10 种英文提示分别是什么意思、哪种别再重试](https://prodclub.vip/tutorials/payment-error-messages): 10 种英文付款报错逐条对号：哪种核对后重试一次、哪种必须停手问银行，附换付款路径的判断顺序。
+- [付了钱还是显示 Free：先分清订阅卡在哪一步，别急着再付一次](https://prodclub.vip/tutorials/paid-but-still-free): 付款成功、订阅生效、页面显示是四回事：登错账号、付错平台、显示延迟逐个对号，别急着再付一次。
+- [账单里多出来的扣款是什么？税、补差价和商户名先对一遍](https://prodclub.vip/tutorials/subscription-billing-charges): 账单比标价多或一个月扣两次：先对税、升级补差价和另一套账的单独扣款，再认商户名，对不上才申诉。
+- [Claude 的 usage credits 是什么？12 月 7 日起买的为什么会过期](https://prodclub.vip/tutorials/claude-usage-credits-expiry): Claude 三本账分清：2026 年 12 月 7 日起买的 usage credits 12 个月后过期，之前买的不过期，买前先估一年用量。
 - [ChatGPT Space 向 Plus 用户开放](https://prodclub.vip/tutorials/chatgpt-space-plus-rollout): 产品动态，OpenAI 2026 年 11 月 20 日起向全球 Plus 用户开放 Space，取代侧边栏资料库
 - [GPT-6.2 进聊天 tab：Plus 和 Pro 用户陆续能用上](https://prodclub.vip/tutorials/gpt-6-2-chat-tab): 产品动态，OpenAI 2026 年 11 月 23 日起向 Plus、Pro、Business 和 Enterprise 用户的聊天 tab 分批推出 GPT-6.2
 - [GPT-5.6 定在 12 月 23 日退役：Chat、Work 和 Codex 都受影响](https://prodclub.vip/tutorials/gpt-5-6-deprecation-dec-23): 产品动态，OpenAI 确认 GPT-5.6 Sol 与 Terra 于 2026 年 12 月 23 日从 Chat、Work 和 Codex 下线
