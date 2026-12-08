@@ -121,6 +121,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 内可以直接买礼品卡了，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-gift-cards): 产品动态，OpenAI 2026 年 12 月 1 日更新日志，ChatGPT 内可买数字礼品卡，兑换后进钱包余额付订阅、升级、续费和用量充值，美国网页版和桌面版分批开放，仅限美元账单账户
 - [CapCut 插件上线 ChatGPT，能在对话里剪视频，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-capcut-plugin): 产品动态，CapCut 官方 2026 年 11 月 30 日宣布插件在 ChatGPT 上线，对话里生成视频、边聊边剪辑并调用模板素材库，美国开放，桌面版安装后三端可用，档位与计费未公布
 - [Codex 新增 Capture 插件，PR 能自带一段演示视频了](https://prodclub.vip/tutorials/codex-capture-plugin): 产品动态，OpenAI 2026 年 12 月 7 日宣布 Codex 新增 Capture 插件，对话里 @Capture 描述想展示什么，Codex 自己操作应用、录制并剪成短视频或截图，可附到 GitHub PR 或 GitLab 合并请求，官方未按档位列名单，条件是账号能安装插件
+- [ChatGPT 的 dot 有了自己的邮箱：开始向 Pro 用户开放，Plus 稍后跟上](https://prodclub.vip/tutorials/chatgpt-dot-email): 产品动态，OpenAI 2026 年 12 月 8 日更新，dot 有了自己的邮箱，转发邮件或抄送它就能派活并回邮件汇报进度，先向 Pro 与 Business 开放，Plus 随后跟上，每个 dot 只能开一个邮箱地址且开通后不能更改
 
 ## 平台信息
 
