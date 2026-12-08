@@ -96,6 +96,9 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Google AI 的家庭共享和合租是一回事吗？官方家庭组先分清](https://prodclub.vip/tutorials/google-ai-family-sharing): 官方家庭组最多 6 人、成员同国家、各用自己账号、文件不互通，和共用一个账号的合租完全不同。
 - [AI 订阅年付还是月付？先查这家到底有没有年付](https://prodclub.vip/tutorials/annual-vs-monthly-ai-subscription): ChatGPT 个人版没有年付，Claude Pro 年付 200 美元、Google AI Pro 年付 199.99 美元，年付划算的前提是用满一年。
 - [AI 生图该用哪家？先用订阅自带的，别急着再买一份](https://prodclub.vip/tutorials/ai-image-generation-by-subscription): ChatGPT 与 Gemini 订阅自带生图、Claude 没有：按需求分工与出图强度判断要不要再单独买一份。
+- [ChatGPT Plus 有免费试用吗？邀请试用为什么要先绑卡](https://prodclub.vip/tutorials/chatgpt-plus-free-trial): 官方没有人人可领的公开免费试用，真实免费期只有邀请试用和人群活动两种：邀请规则、绑卡原因与到期续费逐条对号。
+- [微信里的「ChatGPT 小程序」是官方的吗？先认清你用的是什么](https://prodclub.vip/tutorials/wechat-chatgpt-mini-program): OpenAI 公布的 ChatGPT 入口只有官网、官方 App 与桌面端，微信里的小程序都是第三方：三类形态、风险与官方版走法。
+- [指纹浏览器、住宅 IP 能防封号吗？为「账号环境」花钱前先看这篇](https://prodclub.vip/tutorials/anti-ban-tools-worth-it): 官方停用理由只有行为、共享与账号安全，全文未提浏览器指纹与 IP 类型：防封工具解决的是多账号关联，不是单账号的封号保险。
 - [付款报错先看原文：10 种英文提示分别是什么意思、哪种别再重试](https://prodclub.vip/tutorials/payment-error-messages): 10 种英文付款报错逐条对号：哪种核对后重试一次、哪种必须停手问银行，附换付款路径的判断顺序。
 - [付了钱还是显示 Free：先分清订阅卡在哪一步，别急着再付一次](https://prodclub.vip/tutorials/paid-but-still-free): 付款成功、订阅生效、页面显示是四回事：登错账号、付错平台、显示延迟逐个对号，别急着再付一次。
 - [账单里多出来的扣款是什么？税、补差价和商户名先对一遍](https://prodclub.vip/tutorials/subscription-billing-charges): 账单比标价多或一个月扣两次：先对税、升级补差价和另一套账的单独扣款，再认商户名，对不上才申诉。
