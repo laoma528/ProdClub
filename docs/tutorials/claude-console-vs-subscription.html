@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账｜ProdClub品牌官网</title>
+<meta name="description" content="Claude 报 Credit balance is too low 说的是 Console 的 API 预付余额，不是订阅没生效：多半是 Claude Code 在用 ANTHROPIC_API_KEY 扣费。先用 /status 分清走哪套账。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/claude-console-vs-subscription">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账｜ProdClub品牌官网">
+  <meta property="og:description" content="Claude 报 Credit balance is too low 说的是 Console 的 API 预付余额，不是订阅没生效：多半是 Claude Code 在用 ANTHROPIC_API_KEY 扣费。先用 /status 分清走哪套账。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/claude-console-vs-subscription">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Claude 订阅与 Console 两套账","item":"https://prodclub.vip/tutorials/claude-console-vs-subscription"}]},{"@context":"https://schema.org","@type":"Article","headline":"Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账","inLanguage":"zh-CN","datePublished":"2026-12-08","mainEntityOfPage":"https://prodclub.vip/tutorials/claude-console-vs-subscription","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Claude 订阅与 Console 两套账</p>
+<h1>Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账</h1>
+<p class="lead">Claude 网页版用得好好的，一打开 Claude Code 就报 Credit balance is too low，页面还让你去充值。先别充。这条提示说的是另一套账：Console 的 API 预付余额见底了，和你的 Pro 订阅有没有生效无关。两套账走错了入口，充再多订阅也消不掉这条报错。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#accounts">两套账分别是什么</a><a href="#why">为什么订了 Pro 还会走 Console 的账</a><a href="#wrong">充错到 Console 的钱怎么办</a><a href="#prodclub">和 ProdClub 的关系</a><a href="#faq">常见问题</a><a href="#topup">开通前先核对</a><a href="#next">下一步</a><a href="#sources">来源与核验</a></aside><div class="article">
+
+<section class="section" id="accounts"><h2>两套账分别是什么</h2>
+<p>第一套是 Claude 订阅。Pro、Max 这类套餐买的是 Claude 本身和 Claude Code 的订阅用量，用量按会话和每周窗口重置，撞到上限时报的是 session limit、weekly limit 这类提示，不会让你去补预付余额。</p>
+<p>第二套是 Console。Console 是 Anthropic 给开发者用的平台，API 按 token 计费，先预付买 credits，请求从余额里扣。Credit balance is too low 只会从这套账里出来：Anthropic 的 Claude Code 错误参考对这条提示只给了两种成因，一是你的 Console 组织预付 credits 用完了，二是 Claude Code 正在拿 Console 的 API Key 发请求，而你本来想用的是订阅。</p>
+<p>还有第三笔容易混进来的钱：订阅里另外买的 usage credits，那是订阅额度用完后在 Claude 里接着用的，和 Console 的预付余额是两个地方的余额，名字像，账不通。</p></section>
+<section class="section" id="why"><h2>为什么订了 Pro 还会走 Console 的账</h2>
+<p>Claude Code 可以用两种凭据：订阅登录，或者环境变量里的 ANTHROPIC_API_KEY。官方写明，已批准的 API Key 会优先于订阅登录走请求。很多人之前调 API 时在终端或项目配置里留过这个变量，自己早忘了，Claude Code 一启动就默默拿它扣 Console 的钱，余额扣空就报这条错。订阅那边用量还剩多少，和这条报错无关。</p>
+<p>判断方法很直接：在 Claude Code 里运行 /status，看 API key 那一行。如果显示正在用 ANTHROPIC_API_KEY，而你想用订阅，就把这个变量从当前终端里取消，再从 shell 配置文件里删掉那一行，重启 Claude Code；还没用订阅登录过的话，补一次 /login。</p>
+<p>反过来，你本来就是要用 API Key 开发的，那就去 Console 的 billing 页补 credits，官方还建议开自动充值（auto-reload），免得余额见底才发现；也可以在 Console 里给单个工作区设支出上限，防止一个项目把组织余额掏空。</p></section>
+<section class="section" id="wrong"><h2>充错到 Console 的钱怎么办</h2>
+<p>先认清一个边界：Console 的预付余额和订阅费是两套独立结算，余额不能拿来抵订阅，订阅也不能转成 Console 余额。钱已经充进 Console 的，只能留在 API 那边用，调 API、跑自己的脚本时慢慢消耗；想让 Claude Code 回到订阅，先按上面的办法把 API Key 移出请求路径，而不是继续往 Console 里充钱等它「激活订阅」——那一步永远不会发生。</p>
+<p>下单前认准入口再付：要订阅，去 Claude 的套餐页；要 API 额度，去 Console。两个入口长得像、账号可以是同一个，但付错地方没有一键互转。</p></section>
+<section class="section" id="prodclub"><h2>和 ProdClub 的关系</h2>
+<p>ProdClub 做的是 ChatGPT Plus / Pro 代充，Claude 的订阅和 Console 目前不在代充范围内。这篇是帮你把 Claude 的两套账分清：报错先看它指的是哪套账，再决定充哪里。ChatGPT 侧要开通时，充到你自己的账号，支付宝付款，不需要密码，按订单页提示提交一次 Session；价格以商品页结算为准，从品牌站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。质保 30 天，从开通完成起算。开票事项咨询客服即可。</p></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<p><strong>网页版 Claude 能用，为什么 Claude Code 报余额不足？</strong>
+网页版走订阅，Claude Code 这次请求走了 Console 的 API Key。两边用的凭据不同，在 Claude Code 里运行 /status 看 API key 那一行就知道。</p>
+<p><strong>把 API Key 删掉会影响我调 API 的程序吗？</strong>
+会。那个变量本来就是给 API 请求用的。删之前先确认哪些脚本在用它；只是想让 Claude Code 走订阅的，把变量从启动 Claude Code 的终端环境里移走即可。</p>
+<p><strong>Console 余额能退回来或者转成订阅吗？</strong>
+两套账独立结算，不能互转抵扣。余额留在 Console 里供 API 请求消耗，具体退款规则以 Console 的条款和官方支持答复为准，别听卖家说能「内部转订阅」。</p>
+<p><strong>订阅用量用完也会报这条吗？</strong>
+不会。订阅撞上限报的是 session limit、weekly limit 这类用量提示，和 Credit balance is too low 不是一回事。</p></section>
+<section class="section" id="topup"><h2>开通前先核对</h2>
+<p>价格以商品页结算为准；从品牌站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。代充开通到你自己的账号上，不换号、不和别人共用，也不要你的密码。质保 30 天，从开通完成起算。开票事项咨询客服即可。</p></section>
+<section class="section" id="next"><h2>下一步</h2>
+<p>接着看：<a href="/tutorials/claude-usage-credits-expiry">《Claude 的 usage credits 是什么？12 月 7 日起买的为什么会过期》</a>、<a href="/tutorials/claude-pro-vs-max">《Claude Pro、Max、Ultra 怎么选？》</a>、<a href="/tutorials/api-vs-plus">《订阅和 API 怎么选？》</a>。</p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-claude-console-vs-subscription">前往充值站开通 Plus <span aria-hidden="true">↗</span></a></p></section>
+<section class="section" id="sources"><h2>来源与核验</h2>
+<ul>
+<li>Anthropic Claude Code 官方文档《Error reference》Credit balance is too low 一节，见 <a href="https://code.claude.com/docs/en/errors">官方文档</a>。</li>
+<li>Anthropic 帮助中心《Manage usage credits for paid Claude plans》，见 <a href="https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans">官方帮助中心</a>。</li>
+<li>ProdClub 充值站权威 FAQ（开通条件、质保与退款口径）。</li>
+<li>核验日期：2026 年 12 月 8 日。规则、额度与开放范围以你的账号实际显示为准。</li>
+</ul></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+</div>
+</div>
+</main>
+
+
+
+    <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/privacy">隐私说明</a><a href="/terms">使用说明</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
