@@ -123,6 +123,9 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [CapCut 插件上线 ChatGPT，能在对话里剪视频，目前只在美国开放](https://prodclub.vip/tutorials/chatgpt-capcut-plugin): 产品动态，CapCut 官方 2026 年 11 月 30 日宣布插件在 ChatGPT 上线，对话里生成视频、边聊边剪辑并调用模板素材库，美国开放，桌面版安装后三端可用，档位与计费未公布
 - [Codex 新增 Capture 插件，PR 能自带一段演示视频了](https://prodclub.vip/tutorials/codex-capture-plugin): 产品动态，OpenAI 2026 年 12 月 7 日宣布 Codex 新增 Capture 插件，对话里 @Capture 描述想展示什么，Codex 自己操作应用、录制并剪成短视频或截图，可附到 GitHub PR 或 GitLab 合并请求，官方未按档位列名单，条件是账号能安装插件
 - [ChatGPT 的 dot 有了自己的邮箱：开始向 Pro 用户开放，Plus 稍后跟上](https://prodclub.vip/tutorials/chatgpt-dot-email): 产品动态，OpenAI 2026 年 12 月 8 日更新，dot 有了自己的邮箱，转发邮件或抄送它就能派活并回邮件汇报进度，先向 Pro 与 Business 开放，Plus 随后跟上，每个 dot 只能开一个邮箱地址且开通后不能更改
+- [ChatGPT Health 新增化验结果接入与约医生功能：Labcorp、Quest 与 Zocdoc，正在向美国用户开放](https://prodclub.vip/tutorials/chatgpt-health-lab-results): 产品动态，OpenAI 2026 年 12 月 9 日更新，Health 新增 Labcorp、Quest 化验结果接入与 Zocdoc 约医生入口，正在向美国 Free、Go、Plus、Pro 分批开放
+- [ChatGPT 新增暴力风险干预：对话可能被终止，账号可能暂停 24 小时](https://prodclub.vip/tutorials/chatgpt-violence-safety-interventions): 产品动态，OpenAI 2026 年 12 月 9 日宣布与 Moonshot 合作上线暴力风险早期干预，对话内警告、终止对话、屡次出现可暂停账号 24 小时，正在逐步开放
+- [ChatGPT 新增 Real Estate Agent 插件：帮住宅房产经纪写房源、跟进客户](https://prodclub.vip/tutorials/chatgpt-real-estate-agent-plugin): 产品动态，OpenAI 2026 年 12 月 8 日上线面向住宅房产经纪的插件，写房源、做营销物料、跟进客户、盯交易截止日期，更新日志与说明页的可用档位说法不一致
 
 ## 平台信息
 
