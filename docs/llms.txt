@@ -89,6 +89,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [学生党怎么用 AI 最划算？免费额度、学生优惠和合租的账](https://prodclub.vip/tutorials/student-ai-budget): 学生 AI 预算账，免费档边界、四家学生优惠门槛、合租钱账与只买高峰一个月的判断
 - [GPT-6 模型怎么选？Terra、Sol、Astra 先分清入口再选](https://prodclub.vip/tutorials/gpt-6-models-how-to-choose): 先分入口再分任务，普通聊天不用选模型，Work 和 Codex 里按任务轻重分三档，Pro 用户多两个推理档位
 - [ChatGPT 免费版每天能用多少？消息、文件、图片、语音、深度研究五条限额先看清](https://prodclub.vip/tutorials/chatgpt-free-plan-limits): 免费版纯文字聊天不限量，文件每天 3 个，生图与语音次数官方不公开，深度研究只有轻量版并按 30 天重置，按 OpenAI 帮助中心现行口径逐条列清
+- [Sora 关了，ChatGPT 生不了视频：做视频该选哪条路？](https://prodclub.vip/tutorials/sora-shutdown-video-alternatives): Sora 网页与 App 已于 2026 年 4 月停用、API 9 月停用，ChatGPT 各档订阅都不含视频生成；做视频三条路为 ChatGPT 视频插件、Runway/Kling/Luma 专门工具与 Gemini 应用，按要做的视频选
 - [Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账](https://prodclub.vip/tutorials/claude-console-vs-subscription): 这条报错说的是 Console 的 API 预付余额，不是订阅没生效：多半是 Claude Code 在用 ANTHROPIC_API_KEY 扣费，先用 /status 分清走哪套账。
 - [代充显示到账了，怎么确认是真订阅、开在自己账号上？](https://prodclub.vip/tutorials/verify-topup-delivered): 到账后五步验收：套餐与到期日、是不是开在自己账号上、官方订阅记录、功能是否对版、记下到期日与订单号。
 - [Antigravity 额度不够、登不上：先判断套餐额度和账号资格，别先换工具](https://prodclub.vip/tutorials/antigravity-quota-eligibility): 额度跟着 Google AI 套餐走，官方未公布具体次数；报 not eligible 先查 Workspace 账号与套餐挂在哪个账号上。
