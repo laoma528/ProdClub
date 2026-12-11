@@ -38,7 +38,7 @@
 
 <section class="section" id="triage"><h2>先对号入座：降智、登录失败、掉订阅还是被封号</h2>
 <p>很多用户一遇到 ChatGPT 不好用就以为被封号或者订阅失效了，实际上四种常见故障的根因和解法完全不同。先对照下面这张表判断你当前属于哪一类：</p>
-<table>
+<div class="table-wrap" tabindex="0" role="region"><table>
 <thead><tr><th>典型表现</th><th>最常见诱因</th><th>第一步排查动作</th><th>是否影响原账号</th></tr></thead>
 <tbody>
 <tr><td>回复变短、不能联网/画图、逻辑明显变弱（俗称降智）</td><td>共享机房 IP 风控分过低、频繁跨区切换节点</td><td>先看服务状态页，再换低滥用节点并无痕窗口复测</td><td>账号与订阅正常，换干净环境通常立刻恢复</td></tr>
@@ -46,7 +46,7 @@
 <tr><td>能正常登录，但账号变回免费版（掉订阅）</td><td>订阅自然到期、原支付卡扣款失败或遭遇非正规黑卡渠道</td><td>用账号检测核对套餐到期日与订单售后期限</td><td>原号仍在，到期续费或按售后条款联系客服处理</td></tr>
 <tr><td>登录提示 Account Deactivated 或收到封禁邮件</td><td>破甲、反代、多人共用合租、恶意拒付或批量脚本滥用</td><td>查注册邮箱官方通知，通过 OpenAI Help Center 提交申诉</td><td>账号已停用，切勿轻信付费包解封，并记得停掉商店续费</td></tr>
 </tbody>
-</table>
+</table></div>
 </section>
 <section class="section" id="downgrade"><h2>ChatGPT 降智怎么办：节点与 IP 纯净度排查</h2>
 <p>大家常说的「ChatGPT 降智」，通常表现为明明开着 Plus 或 Pro，却发现回答突然敷衍、推理变浅、联网搜索和代码解释器不触发，或者界面里的工具按钮莫名其妙消失。这在绝大多数情况下不是你的订阅降级了，而是 OpenAI 的边缘风控系统判定当前访问出口 IP 风险过高，悄悄把请求降级到了低消耗轻量策略。</p>

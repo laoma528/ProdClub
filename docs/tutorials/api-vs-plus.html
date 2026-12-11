@@ -45,7 +45,7 @@
 <p>所以在找充值或代充之前，一定要先确认自己到底是在网页/桌面/Codex 官方登录里用，还是要在自己写的后端服务、自动化脚本里调接口。</p></section>
 <section class="section" id="cost"><h2>按 Token 计费 vs 包月订阅：四种场景成本测算</h2>
 <p>API 看起来「用多少付多少」很划算，但真实账单完全取决于上下文长度和推理深度。每一次多轮对话、每一次让编程 Agent 读取整个仓库代码，输入 Token 都会反复叠加，深度思考模型产生的推理 Output Token 单价也明显高于普通输入。下面按四类典型使用强度做一次横向测算：</p>
-<table>
+<div class="table-wrap" tabindex="0" role="region"><table>
 <thead><tr><th>典型使用场景</th><th>API 按 Token 真实开销</th><th>ChatGPT 订阅方案</th><th>体验与成本结论</th></tr></thead>
 <tbody>
 <tr><td>每周只问几十次短问题</td><td>约 $2–$6 / 月，几乎无固定支出</td><td>免费版或 Plus（$20/月）</td><td>只配轻量 API 客户端最省钱；想省事用官方 App 可选 Plus</td></tr>
@@ -53,7 +53,7 @@
 <tr><td>每天用 Codex 读仓库、改代码、跑测试</td><td>单日可达 $10–$30+，月账单轻松破 $200</td><td>Plus（$20）或 Pro 5x 档（对应 Pro 100）/ 20x 档（对应 Pro 200）（$100/$200）</td><td>订阅性价比高得多，固定月预算不怕 Token 暴走</td></tr>
 <tr><td>嵌入自研产品、CI/CD 脚本或批量跑数据</td><td>按调用量线性计费，可配并发与限额</td><td>个人订阅不支持接口转发</td><td>必须走官方 API，严禁把个人订阅做反代或接口转售</td></tr>
 </tbody>
-</table></section>
+</table></div></section>
 <section class="section" id="codex"><h2>开发者最常问：Codex 用 API 还是用 ChatGPT 订阅</h2>
 <p>在终端里用 Codex CLI 或桌面版写代码时，客户端同时支持「Sign in with ChatGPT」和填入「OPENAI_API_KEY」两种方式，但两者的花钱速度差着数量级。</p>
 <p>Agent 编程的特点是上下文极长、轮次极密：让 Codex 定位一个跨模块 Bug，它往往要连续读取十几个文件、执行搜索、改代码再跑测试，单次任务来回几十轮就能消耗几十万甚至上百万 Token。就算有 Prompt Caching 折抵一部分输入费用，重度开发一周按 API 扣费也很容易超过一整个月的 Plus 甚至 Pro 5x 档的价格。</p>

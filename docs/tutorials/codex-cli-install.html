@@ -38,14 +38,14 @@
 
 <section class="section" id="clients"><h2>Codex CLI、桌面版与 IDE 扩展怎么选</h2>
 <p>OpenAI 把 Codex 做成了几种不同入口，但底层共用你同一个 ChatGPT 账号的订阅额度（5 小时短窗口与每周长窗口合并计算）。按自己的开发习惯挑一种装，或者同时装上按场景切换就行：</p>
-<table>
+<div class="table-wrap" tabindex="0" role="region"><table>
 <thead><tr><th>客户端形态</th><th>支持平台</th><th>主要安装途径</th><th>登录与计费方式</th><th>适合场景</th></tr></thead>
 <tbody>
 <tr><td>Codex CLI（命令行）</td><td>macOS / Linux / Windows（推荐 WSL2 或 PowerShell）</td><td>npm / Homebrew 全局安装</td><td>codex login 选 ChatGPT 订阅或 API Key</td><td>习惯终端工作流、自动化改代码与跑测试</td></tr>
 <tr><td>Codex 桌面版（ChatGPT App）</td><td>macOS / Windows</td><td>macOS 官网下载；Windows 支持免微软商店原包直下</td><td>Sign in with ChatGPT 走订阅额度</td><td>喜欢可视化多任务管理、审查代码改动 diff</td></tr>
 <tr><td>IDE 扩展（VS Code / Cursor 等）</td><td>全平台编辑器</td><td>编辑器扩展市场搜索官方 Codex 插件</td><td>与本地 ChatGPT 登录态联动</td><td>边写代码边在编辑器侧栏协作修改</td></tr>
 </tbody>
-</table></section>
+</table></div></section>
 <section class="section" id="install"><h2>Windows 与 macOS 安装方式（含免微软商店直下）</h2>
 <ul>
 <li><strong>安装 Codex CLI：</strong>先确认本机已安装 Node.js（建议 LTS 长期支持版），在终端执行 <code>npm i -g @openai/codex</code>；macOS 用户也可以通过 Homebrew 安装。装完执行 <code>codex --version</code> 能打印出版本号即表示安装成功。Windows 用户如果项目本身在 Linux 工具链里跑，推荐在 WSL2 终端中安装使用，文件权限和 Shell 命令兼容性更好。</li>

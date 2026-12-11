@@ -48,7 +48,7 @@
 <p>还有一个数字要小心。旧名里的「20x」指的是 5 小时窗口内的用量倍数；改名之后，Ultra 的周用量官方写的是 Pro 的 10 倍。看到「20 倍」不要直接当成周用量去算账，这正是改名容易误导人的地方。</p></section>
 <section class="section" id="tiers"><h2>三档现在长什么样</h2>
 <p>以下数字来自 Anthropic 官方定价页，2026-12-07 查阅；官方注明价格和方案可能调整，以官方页面为准。</p>
-<table>
+<div class="table-wrap" tabindex="0" role="region"><table>
 <thead><tr><th></th><th>Pro</th><th>Max</th><th>Ultra</th></tr></thead>
 <tbody>
 <tr><td>价格</td><td>$20/月；年付折合 $17/月（一次付 $200）</td><td>$100/月</td><td>$200/月</td></tr>
@@ -57,7 +57,7 @@
 <tr><td>付费周期</td><td>按月或按年</td><td>只按月</td><td>只按月</td></tr>
 <tr><td>附带项</td><td>Claude Code 已包含；Fable 需用 usage credits 付费使用</td><td>每月 $100 的 API 额度、高峰期优先访问、新功能早期访问；Fable 包含（可用至周限额的 50%）</td><td>每月 $200 的 API 额度，其余同 Max</td></tr>
 </tbody>
-</table></section>
+</table></div></section>
 <section class="section" id="quota"><h2>额度到底怎么算</h2>
 <p>Claude 的限额有两层：一个滚动的 5 小时窗口，加上一个每周上限，两层同时生效。网页、桌面端、手机端和 Claude Code 共用同一个池子。很多人 Pro 不够用，就卡在最后这一条。他们以为买的是聊天额度，结果一半烧在了终端里的 Claude Code 上。</p>
 <p>官方不公布每档能发多少条消息。消耗取决于用哪个模型、对话多长、文件多大，同一个窗口里用 Opus 和用 Haiku 能干的活差很多。想知道自己的用量去向，官方给的入口是设置里的 Usage 页面（Settings &gt; Usage），升档之前先去那里看一周，比看任何选档文章都准。</p></section>
