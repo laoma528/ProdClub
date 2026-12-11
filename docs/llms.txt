@@ -127,6 +127,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Health 新增化验结果接入与约医生功能：Labcorp、Quest 与 Zocdoc，正在向美国用户开放](https://prodclub.vip/tutorials/chatgpt-health-lab-results): 产品动态，OpenAI 2026 年 12 月 9 日更新，Health 新增 Labcorp、Quest 化验结果接入与 Zocdoc 约医生入口，正在向美国 Free、Go、Plus、Pro 分批开放
 - [ChatGPT 新增暴力风险干预：对话可能被终止，账号可能暂停 24 小时](https://prodclub.vip/tutorials/chatgpt-violence-safety-interventions): 产品动态，OpenAI 2026 年 12 月 9 日宣布与 Moonshot 合作上线暴力风险早期干预，对话内警告、终止对话、屡次出现可暂停账号 24 小时，正在逐步开放
 - [ChatGPT 新增 Real Estate Agent 插件：帮住宅房产经纪写房源、跟进客户](https://prodclub.vip/tutorials/chatgpt-real-estate-agent-plugin): 产品动态，OpenAI 2026 年 12 月 8 日上线面向住宅房产经纪的插件，写房源、做营销物料、跟进客户、盯交易截止日期，更新日志与说明页的可用档位说法不一致
+- [ChatGPT 生成的图片能直接订制成礼品了：美国正在开放，印刷发货走 Fourthwall](https://prodclub.vip/tutorials/chatgpt-images-merchandise): 产品动态，OpenAI 2026 年 12 月 10 日更新，ChatGPT Images 生成的设计图可直接订制成礼品，结账、印刷与发货由合作方 Fourthwall 负责，正在美国分批开放，更新日志未写明适用档位
 
 ## 平台信息
 
