@@ -93,6 +93,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Sora 关了，ChatGPT 生不了视频：做视频该选哪条路？](https://prodclub.vip/tutorials/sora-shutdown-video-alternatives): Sora 网页与 App 已于 2026 年 4 月停用、API 9 月停用，ChatGPT 各档订阅都不含视频生成；做视频三条路为 ChatGPT 视频插件、Runway/Kling/Luma 专门工具与 Gemini 应用，按要做的视频选
 - [ChatGPT 临时聊天、关训练、删对话、关记忆：四种「不留」分别管什么](https://prodclub.vip/tutorials/chatgpt-data-controls-four-switches): 关训练、临时聊天、删对话、关记忆四套数据控制互不替代，分别管是否用于改进模型、进不进历史和记忆、记录还在不在、以后还记不记得你，分享链接单独算
 - [Antigravity 登不上、发不了消息、Pro 变免费：先分清卡在哪一层，别乱切节点](https://prodclub.vip/tutorials/antigravity-login-troubleshooting): 授权循环查本地残留、能登不能聊查客户端分流出口、验证扫码轮转查双端一致性、Pro 变免费查归属地与资格，先定位再排查
+- [国内开通 ChatGPT Plus / Pro 的 4 种路径对比：外币卡、礼品卡、虚拟卡、代充，分别适合谁](https://prodclub.vip/tutorials/chatgpt-recharge-methods-compared): 外币卡、礼品卡、虚拟卡、代充四种开通路径的门槛、续费、稳定性与售后对比，按已有条件选路径
 - [Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账](https://prodclub.vip/tutorials/claude-console-vs-subscription): 这条报错说的是 Console 的 API 预付余额，不是订阅没生效：多半是 Claude Code 在用 ANTHROPIC_API_KEY 扣费，先用 /status 分清走哪套账。
 - [代充显示到账了，怎么确认是真订阅、开在自己账号上？](https://prodclub.vip/tutorials/verify-topup-delivered): 到账后五步验收：套餐与到期日、是不是开在自己账号上、官方订阅记录、功能是否对版、记下到期日与订单号。
 - [Antigravity 额度不够、登不上：先判断套餐额度和账号资格，别先换工具](https://prodclub.vip/tutorials/antigravity-quota-eligibility): 额度跟着 Google AI 套餐走，官方未公布具体次数；报 not eligible 先查 Workspace 账号与套餐挂在哪个账号上。
