@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antigravity 登不上、发不了消息、Pro 变免费：先分清卡在哪一层，别乱切节点｜ProdClub品牌官网</title>
+<meta name="description" content="Antigravity 授权循环、能进界面发不了消息、充 Pro 后验证扫码来回踢、Pro 号只有免费模型，多半不是账号废了，是本地授权、客户端出口、双端一致性、归属地资格四层里某一层没对齐。先定位再排查，反复切节点重试只会加重限制。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/antigravity-login-troubleshooting">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Antigravity 登不上、发不了消息、Pro 变免费：先分清卡在哪一层，别乱切节点｜ProdClub品牌官网">
+  <meta property="og:description" content="Antigravity 授权循环、能进界面发不了消息、充 Pro 后验证扫码来回踢、Pro 号只有免费模型，多半不是账号废了，是本地授权、客户端出口、双端一致性、归属地资格四层里某一层没对齐。先定位再排查，反复切节点重试只会加重限制。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/antigravity-login-troubleshooting">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Antigravity 登录故障排查","item":"https://prodclub.vip/tutorials/antigravity-login-troubleshooting"}]},{"@context":"https://schema.org","@type":"Article","headline":"Antigravity 登不上、发不了消息、Pro 变免费：先分清卡在哪一层，别乱切节点","inLanguage":"zh-CN","datePublished":"2026-12-12","mainEntityOfPage":"https://prodclub.vip/tutorials/antigravity-login-troubleshooting","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Antigravity 登录故障排查</p>
+<h1>Antigravity 登不上、发不了消息、Pro 变免费：先分清卡在哪一层，别乱切节点</h1>
+<p class="lead">Antigravity 用着用着出问题，症状通常就这几样：浏览器里已经点了同意授权，切回客户端还是进不去，一直在登录页打转；好不容易进去了，界面也打开了，一发消息就转圈、报错；刚充完 Pro，客户端反而弹验证，手机扫码扫完又被踢回验证页；或者钱扣了、账单也显示谷歌侧 Pro 订阅，进去却只有免费额度的模型，有的还直接提示当前地区不可用。这四种情况看起来像同一个毛病，其实卡的位置完全不同。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#overview">先对照症状定位</a><a href="#layer1">第一层：本地授权残留</a><a href="#layer2">第二层：客户端出口</a><a href="#layer3">第三层：双端一致性</a><a href="#layer4">第四层：归属地与资格</a><a href="#pitfalls">容易漏查的坑</a><a href="#stoploss">止损线</a><a href="#faq">常见问题</a><a href="#sources">来源与核验</a></aside><div class="article">
+
+<section class="section" id="overview"><h2>先对照症状，定位再动手</h2>
+<p>多数时候账号本身没废，是四层里的某一层没对齐：本地授权状态、客户端的网络出口、手机和电脑两端的一致性、账号的归属地和资格判定。分不清是哪一层就开始切节点、重装、反复退登重试，问题没解决，反而可能加重账号限制，要等的时间更久。本文的四层划分来自实际排查经验，不是谷歌公布的规则；具体资格和限制以官方页面与账号内提示为准。</p>
+<table>
+<thead><tr><th>症状</th><th>多半卡在哪一层</th><th>先查什么</th></tr></thead>
+<tbody>
+<tr><td>授权完进不去，反复跳回登录页</td><td>本地授权残留或回调被拦截</td><td>旧授权和本地残留清没清干净</td></tr>
+<tr><td>能进界面，发消息转圈报错</td><td>客户端进程的出口没被接管</td><td>代理日志里客户端流量的真实去向</td></tr>
+<tr><td>充 Pro 后验证和扫码来回踢</td><td>双端出口不一致或手机缓存污染</td><td>电脑、手机是不是同一个出口</td></tr>
+<tr><td>Pro 号只有免费模型</td><td>归属地或资格判定</td><td>账号地区、年龄核验、订阅渠道</td></tr>
+</tbody>
+</table>
+<p>对上哪一行，就只查那一层。查的时候克制一点：验证、扫码、退登反复失败，可能让限制加重。额度与账号资格本身的判断，另见<a href="/tutorials/antigravity-quota-eligibility">《Antigravity 额度不够、登不上：先判断套餐额度和账号资格》</a>。</p></section>
+<section class="section" id="layer1"><h2>第一层：授权循环，多半是本地残留</h2>
+<p>浏览器里点完同意，授权结果要通过本地回调交回客户端。旧的登录状态残留在本地，或者本地代理把回调通道拦了，结果就回不到客户端，表现就是反复跳登录页，有时还会报 HTTP 431 或回调失败。</p>
+<p>只重启或重装、没有清掉旧授权和本地数据，通常解决不了。排查方向是两头一起清：账号侧把旧授权撤销，客户端本地的残留数据清干净，再确认本地回调没有被代理规则截走。清完再登一次，不要连着试。</p></section>
+<section class="section" id="layer2"><h2>第二层：能登不能聊，查客户端的出口</h2>
+<p>浏览器完成登录和客户端发消息走的不是同一条路。登录是网页流量，代理的默认规则一般都覆盖；发消息是客户端自己的进程在和模型服务通信，这部分流量如果没有被分流规则接管，就会漏到直连或者别的出口上，界面看着正常，消息死活发不出去。</p>
+<p>判断方法不在浏览器里看 IP，而在代理日志里看：客户端进程和模型通信的域名实际命中了哪条规则、从哪个出口出去。浏览器 IP 显示在美国，只能证明浏览器那条路是对的。换代理节点解决不了规则没覆盖的问题，先把客户端流量接管到位，让登录和对话从同一个出口走。</p></section>
+<section class="section" id="layer3"><h2>第三层：验证扫码来回踢，查双端一致性</h2>
+<p>刚充完会员就登录客户端，付费动作叠加一次新的授权，本身就容易触发真人校验。这时手机扫码能不能过，取决于两端看起来是不是「同一个人、同一个环境」：电脑和手机的实际出口不一致，或者手机里还留着这个账号以前失效的登录缓存，扫码结果就会被判不可信，于是验证和扫码互相踢回。</p>
+<p>几个动作要避开：不要关掉代理用国内直连扫码，那等于主动告诉系统环境对不上；不要在缓存没清、出口没对齐的时候反复扫。先把两端出口对齐，清掉手机上这个账号的旧登录状态，弹窗如果给了活体自拍的选项，优先走自拍，通常比扫码干脆。</p></section>
+<section class="section" id="layer4"><h2>第四层：Pro 变免费，查归属地和资格</h2>
+<p>钱扣了、账单是谷歌侧 Pro 订阅、客户端只给免费额度模型，这种多半是款项已入账但权益没被识别。常见原因有几个：账号被系统判定到了不支持的地区，年龄或资格核验没完成，账号归属地和订阅地区对不上，或者订阅走的是低价异常渠道，权益因此受限。也先确认登录的账号和订阅所在的账号是同一个。</p>
+<p>排查顺序是先看账号后台的登录记录有没有异地异常，再核对地区和年龄核验状态。反复退登、重复购买都不会改变判定结果，只会让记录更乱。渠道本身有问题的账号，后续改走官方付费通道，别再往异常渠道里续。</p></section>
+<section class="section" id="pitfalls"><h2>几个容易漏查的坑</h2>
+<p><strong>手机代理有盲区。</strong>手机上看着代理开着，UDP、IPv6 这类流量可能没被接管，真实网络特征漏出去，扫码时两端环境就对不上了。判断时别只看手机浏览器显示的 IP。</p>
+<p><strong>伪家宽和第三方反代。</strong>号称住宅宽带的节点，实际可能是机房共享出口，多人共用、历史记录杂，风控反而更容易触发。第三方非官方反代更要避开：账号流量和授权都交给不可控的中间方，降权、封号和数据安全三样风险一起来。</p></section>
+<section class="section" id="stoploss"><h2>止损线：什么时候必须停手</h2>
+<p>出现验证轮转、限制提示，或者同一动作已经失败两三次，就停。继续试错不会把概率试高，反而可能加重限制、延长等待。</p>
+<p>长期用的账号，环境一致性比什么都重要：注册、登录、付费、扫码、日常使用，地区和出口尽量保持同一套；付费和验证在同一个干净环境里完成，走官方通道；客户端只从官网下，不装来路不明的版本。来路不明的二手老号也别买，历史记录干不干净你看不见，出了问题连止损都无从下手。正常新注册的账号只要环境干净、出口一致、走官方路径，通常比背着一堆历史记录的二手号省心；但新号不能用来绕过已有账号的封禁或限制。</p>
+<h2>和 ChatGPT 订阅的关系</h2>
+<p>Antigravity 用的是谷歌账号，ChatGPT 用的是 OpenAI 账号，两套体系、两套风控，互不影响。ProdClub 做的是把 ChatGPT Plus、Pro 开通到你自己的账号，支付宝付款，不用交账号密码，不换号、不共用。价格以商品页结算为准，从品牌站链接进入或填写 VIP 优惠码 NJJU47 按优惠价结算，付款前核对实付金额。质保 30 天，从开通完成起算；开票事项咨询客服即可。品牌官网：https://prodclub.vip</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-antigravity-login-troubleshooting">前往充值站开通 Plus / Pro <span aria-hidden="true">↗</span></a></p></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>授权循环是不是账号被封了？</h3>
+<p>多数不是。浏览器能完成授权、客户端进不去，问题通常在本地残留或回调拦截。先清旧授权和本地残留再登，不要反复重试。</p>
+<h3>浏览器 IP 显示在美国，为什么还是发不了消息？</h3>
+<p>浏览器 IP 只证明网页流量走了代理。客户端发消息是自己的进程在通信，规则没覆盖就会漏到别的出口。去代理日志里看客户端流量的实际去向。</p>
+<h3>充了 Pro 只有免费模型，要不要再充一次？</h3>
+<p>不要。先查账号归属地、年龄核验和订阅渠道，判定没过的话，再充一次结果一样，还可能让记录更乱。</p>
+<h3>验证和扫码来回踢，能不能关代理直接扫？</h3>
+<p>不能。关代理直连扫码会让两端环境明显不一致，校验更过不去。先对齐双端出口、清手机旧缓存，有活体自拍选项优先自拍。</p></section>
+<section class="section" id="sources"><h2>来源与核验</h2>
+<ul>
+<li>Antigravity 官网：<a href="https://antigravity.google/">antigravity.google</a></li>
+<li>Antigravity 下载页：<a href="https://antigravity.google/download">antigravity.google/download</a></li>
+<li>ProdClub 权威 FAQ（开通、质保与售后口径）</li>
+<li>核验日期：2026-12-12</li>
+</ul></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+
+</div>
+</div>
+</main>
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/privacy">隐私说明</a><a href="/terms">使用说明</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
