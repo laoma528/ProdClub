@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT 临时聊天、关训练、删对话、关记忆：四种「不留」分别管什么｜ProdClub品牌官网</title>
+<meta name="description" content="ChatGPT 里有四套互不替代的数据控制：关训练管内容是否用于改进模型，临时聊天管这次对话进不进历史和记忆，删对话管这条记录还在不在，关记忆管以后还记不记得你。关错开关，内容照样留在你以为已经清掉的地方。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/chatgpt-data-controls-four-switches">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ChatGPT 临时聊天、关训练、删对话、关记忆：四种「不留」分别管什么｜ProdClub品牌官网">
+  <meta property="og:description" content="ChatGPT 里有四套互不替代的数据控制：关训练管内容是否用于改进模型，临时聊天管这次对话进不进历史和记忆，删对话管这条记录还在不在，关记忆管以后还记不记得你。关错开关，内容照样留在你以为已经清掉的地方。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/chatgpt-data-controls-four-switches">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"ChatGPT 数据控制四开关","item":"https://prodclub.vip/tutorials/chatgpt-data-controls-four-switches"}]},{"@context":"https://schema.org","@type":"Article","headline":"ChatGPT 临时聊天、关训练、删对话、关记忆：四种「不留」分别管什么","inLanguage":"zh-CN","datePublished":"2026-12-11","mainEntityOfPage":"https://prodclub.vip/tutorials/chatgpt-data-controls-four-switches","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / ChatGPT 数据控制四开关</p>
+<h1>ChatGPT 临时聊天、关训练、删对话、关记忆：四种「不留」分别管什么</h1>
+<p class="lead">把公司文件、客户名单或者没发布的方案贴进 ChatGPT 之前，很多人会先做一个动作：聊完删掉，或者把训练关掉。问题是这两个动作管的不是一件事。ChatGPT 里至少有四套互不替代的控制：关训练、临时聊天、删对话、关记忆。关错了开关，内容照样留在你以为已经清掉的地方。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#overview">先分清四套控制</a><a href="#training">关训练</a><a href="#temporary">临时聊天</a><a href="#delete">删对话</a><a href="#memory">关记忆</a><a href="#sharing">分享链接</a><a href="#scenarios">按场景选</a><a href="#faq">常见问题</a><a href="#sources">来源与核验</a></aside><div class="article">
+
+<section class="section" id="overview"><h2>先用一张表分清</h2>
+<table>
+<thead><tr><th>你做的动作</th><th>管什么</th><th>不管什么</th></tr></thead>
+<tbody>
+<tr><td>关掉「Improve the model for everyone」</td><td>之后的内容是否用于改进模型</td><td>已保存的对话不删、不隐藏</td></tr>
+<tr><td>用临时聊天</td><td>这次对话不进历史、不建记忆、不用于改进模型</td><td>仍可能为安全目的保留最多 30 天</td></tr>
+<tr><td>删除对话</td><td>这条对话从账号移除，系统内 30 天内删除</td><td>单独保存的记忆不一定跟着删</td></tr>
+<tr><td>关掉 Memory（记忆）</td><td>之后是否用记忆做个性化</td><td>过去的对话不删，旧记忆也不等于已清除</td></tr>
+</tbody>
+</table></section>
+<section class="section" id="training"><h2>关训练：管的是「拿不拿去改进模型」</h2>
+<p>个人账号的 Free、Plus、Pro 默认开启数据共享，也就是设置里的「Improve the model for everyone」默认是开的。关掉它，你的聊天记录照常保留，归档的对话照常归档，项目里的对话也还在原处。官方说得很直白：关训练不会删除或隐藏已保存的对话。归档一条对话同样不改变它能不能被用于训练，归档本身不改变训练资格。</p>
+<p>还有一个容易漏的口子：即使训练已经关掉，你对某条回答点了赞或点踩，整段关联对话仍可能被用于训练模型。点反馈之前，想一下这段对话里有没有不该交出去的内容。</p>
+<p>账号类型不同，默认值也不同。ChatGPT Business、Enterprise、Edu 等工作空间默认不用内容训练模型，API 的输入输出默认也不用于训练基础模型。个人 Plus、Pro 没有这个默认，需要自己关。语音模式另有单独的数据共享控制，不跟这个开关走。</p></section>
+<section class="section" id="temporary"><h2>临时聊天：管的是「这次对话进不进历史和记忆」</h2>
+<p>临时聊天在保持临时状态期间，不出现在聊天历史里，不创建也不更新记忆，也不用于改进模型。适合一次性处理敏感材料：聊完不留痕迹在你的账号里。</p>
+<p>两个边界要知道。一是它不是即时销毁：OpenAI 可能为安全目的保留副本最多 30 天。二是开始之前要选是否个性化。个性化的临时聊天可以调用已有记忆、自定义指令和插件；不想让它带上你的背景信息，开聊时选非个性化，这个选择开始后不能改。还有，如果你把临时聊天保存下来，它就变成普通对话，之后按你账号的个性化和模型改进设置处理，临时状态带来的保护到此为止。</p></section>
+<section class="section" id="delete"><h2>删对话：管的是「这条记录还在不在」</h2>
+<p>删除或清空对话后，内容会在 30 天内从 OpenAI 系统中删除，除非此前已被去标识化并与账号分离，或者出于安全、法律原因必须保留。所以「删了」和「立刻从所有系统消失」之间，官方口径留了最多 30 天和几类例外。</p>
+<p>更常见的误会是以为删对话等于删记忆。保存的记忆与聊天历史分开存储，删掉原对话，不会自动删掉从这段对话里单独保存下来的记忆。反过来，删掉一条记忆，也不会删掉过去对话里提到这件事的原文。想把某个信息清干净，要两边都处理：删记忆条目，再删最初说这件事的对话，涉及保存文件或已连接应用的，还要清文件、断开应用。</p></section>
+<section class="section" id="memory"><h2>关记忆：管的是「以后还记不记得你」</h2>
+<p>Memory 和训练是两套设置。关掉 Memory 不会删除过去的对话；之后如果再打开，ChatGPT 可能从仍留在历史里的对话重新生成记忆。想让它忘掉某件事，只关开关不够，要在记忆设置里删掉对应条目。</p>
+<p>几个细节值得分清。「不要再提这件事」只是减少以后引用，不删除原始来源。记忆摘要是高层概览，不保证列出 Memory 能引用的每一个细节，看摘要没找到，不等于它没记住。如果你的设置里有「Reference chat history（引用聊天历史）」，关掉它会把从过去对话记住的信息安排在 30 天内删除，但原对话仍留在历史里，要删得另外删。</p></section>
+<section class="section" id="sharing"><h2>分享链接是第五件事，单独算</h2>
+<p>把对话分享成链接之后，关训练、锁定聊天都不会撤销已有链接，能打开的人仍能看到已分享的内容。要停掉访问，得单独删除链接。删链接只关掉之后的访问，原对话还在你账号里，对方已经保存到自己账号的副本也不会跟着消失。删原对话则会连带移除它的分享链接。发链接之前先看完整预览：早期提问、附件和图片都可能在里面，默认匿名只涉及分享身份，不会替你清除正文里的姓名和资料。</p></section>
+<section class="section" id="scenarios"><h2>按场景选，别只按一个开关</h2>
+<p>日常长期用、想保留历史查记录：关掉训练即可，历史和记忆照常工作。一次性处理敏感材料：用非个性化的临时聊天，聊完不保存。已经说过不想被记住的信息：删记忆条目加删原对话，文件和连接应用一并检查。公司有书面合规要求：Business 等工作空间默认不训练，但组织自己的保留和访问政策仍然适用，这一点和个人版关开关不是同一层保障。</p>
+<p>最后一条边界对四种动作都成立：它们降低的是留存和被使用的范围，没有哪一种等于「什么都不留」。官方的提醒也直接：不要输入你不希望被审阅或使用的敏感信息。真正不能外泄的内容，先脱敏再贴，或者干脆不贴。</p>
+<h2>和订阅开通的关系</h2>
+<p>数据控制是账号自己的设置，订阅开在哪个账号上，就按哪个账号的设置走。ProdClub 是把 Plus、Pro 开通到你自己的账号，不换号、不与人共用，原来的聊天记录和设置都在；开通之后，训练和记忆开关仍由你自己在设置里确认。价格以商品页结算为准，从品牌站链接进入或填写 VIP 优惠码 NJJU47 按优惠价结算，付款前核对实付金额。质保 30 天，从开通完成起算；开票事项咨询客服即可。品牌官网：https://prodclub.vip</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-chatgpt-data-controls-four-switches">前往充值站开通 Plus / Pro <span aria-hidden="true">↗</span></a></p></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>关掉训练后，以前的对话会被删掉吗？</h3>
+<p>不会。关训练只改变之后内容是否用于改进模型，已保存、已归档和项目里的对话都保持原样。要删内容，单独删对话或删账号。</p>
+<h3>临时聊天是不是聊完就彻底消失？</h3>
+<p>它不进历史、不建记忆、不用于改进模型，但 OpenAI 可能为安全目的保留副本最多 30 天。一旦你把临时聊天保存下来，它就变成普通对话，按账号设置处理。</p>
+<h3>删了对话，ChatGPT 还记得里面说过的事吗？</h3>
+<p>可能记得。保存的记忆与聊天历史分开存储，删原对话不一定删掉单独保存的记忆。要清干净，记忆条目和原对话都要删。</p>
+<h3>Plus 和 Pro 在数据控制上有什么区别？</h3>
+<p>个人版 Plus、Pro 默认都开启「Improve the model for everyone」，都需要自己关。默认不训练的是 Business、Enterprise、Edu 等工作空间和 API，不是个人高档位。</p></section>
+<section class="section" id="sources"><h2>来源与核验</h2>
+<ul>
+<li>OpenAI Help Center《<a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">Data controls in ChatGPT</a>》</li>
+<li>OpenAI Help Center《<a href="https://help.openai.com/en/articles/7039943-data-usage-for-consumer-services-faq">How OpenAI handles data in consumer services</a>》</li>
+<li>OpenAI Help Center《<a href="https://help.openai.com/articles/8590148">Memory in ChatGPT</a>》</li>
+<li>OpenAI Help Center《<a href="https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt">Sharing conversations and scheduled tasks in ChatGPT</a>》</li>
+<li>ProdClub 权威 FAQ（开通、质保与售后口径）</li>
+<li>核验日期：2026-12-11</li>
+</ul></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+
+</div>
+</div>
+</main>
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/privacy">隐私说明</a><a href="/terms">使用说明</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
