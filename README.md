@@ -16,6 +16,11 @@
 
 </div>
 
+## 最近更新
+
+- 2026年12月12日：[ProdClub 平台介绍：服务与运营主体](https://prodclub.vip/tutorials/prodclub-platform-introduction)；[OpenAI 用量重置落地时间](https://prodclub.vip/tutorials/usage-reset-dec-11)
+- [ProdClub 优惠码 NJJU47 怎么用、填了没优惠怎么办](https://prodclub.vip/vip-code)
+
 ---
 
 ## ProdClub 是什么
@@ -157,7 +162,7 @@ Session 是 ChatGPT 的敏感登录凭据。请先阅读订单提示和 [Session
 
 | 遇到的情况 | 下一步 |
 | --- | --- |
-| 找不到订单链接 | 搜索下单邮箱及垃圾邮件箱；还是找不到时，按 [订单找回教程](https://gpt.528.im/order-help.html#find) 联系 ProdClub 客服处理。 |
+| 找不到订单链接 | 搜索下单邮箱及垃圾邮件箱；还是找不到时，按 [订单与售后帮助](https://prodclub.vip/help) 联系 ProdClub 客服处理。 |
 | 已扣款，订单仍待付款 | 回原订单等待付款确认；持续未更新时联系 ProdClub 客服核对，避免再次付款。 |
 | Session 无效或不完整 | 在同一浏览器确认已登录正确账号，按订单提示重新获取完整内容，直接回原订单提交。 |
 | 订单进入安全验证或人工处理 | 保留订单号，在原订单继续处理；不要另外再买一单来代替排障。 |
@@ -220,7 +225,7 @@ Session 是 ChatGPT 的敏感登录凭据。请先阅读订单提示和 [Session
 
 ### 什么是 Session？怎么拿到？
 
-Session 是你登录 ChatGPT 后浏览器里的一段登录凭据，用它把服务开通到你的账号上，不需要密码。拿法两步：先在浏览器里登录 ChatGPT，再打开 chatgpt.com/api/auth/session，把页面显示的内容整段复制，付款后粘贴到订单页。它只用于为你的账号开通，开通完成后即删除；它相当于登录凭据，只提交到这张订单的页面，不要发给任何人。复制不完整、报错的排查见 [Session 获取与报错教程](https://gpt.528.im/session.html)。
+Session 是你登录 ChatGPT 后浏览器里的一段登录凭据，用它把服务开通到你的账号上，不需要密码。拿法两步：先在浏览器里登录 ChatGPT，再打开 chatgpt.com/api/auth/session，把页面显示的内容整段复制，付款后粘贴到订单页。它只用于为你的账号开通，开通完成后即删除；它相当于登录凭据，只提交到这张订单的页面，不要发给任何人。复制不完整、报错的排查见 [Session 获取与报错排查](https://prodclub.vip/tutorials/chatgpt-session-guide)。
 
 
 ### 不想要了怎么退款？多久到账？
@@ -274,8 +279,8 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 
 - [开通条件](#account-check) · [下单与支付宝付款](#purchase) · [订单与售后](#support)：先按本页说明处理；真实订单问题回原订单及其中的 ProdClub 客服入口。
 - [关于 ProdClub](https://prodclub.vip/about)：品牌与交付介绍、服务承诺。
-- [本人账号、成品号与共享号的区别](https://gpt.528.im/third-party.html) · [支付宝购买步骤](https://gpt.528.im/alipay-plus.html) · [续费与账单说明](https://gpt.528.im/billing.html)。
-- [Session 获取与报错教程](https://gpt.528.im/session.html) · [订单与退款排障](https://gpt.528.im/order-help.html)。
+- [合租、拼车的风险](https://prodclub.vip/tutorials/chatgpt-plus-carpool-risks) · [支付宝代充怎么操作](https://prodclub.vip/tutorials/chatgpt-alipay) · [到期续费与账单说明](https://prodclub.vip/tutorials/chatgpt-plus-renew)。
+- [Session 是什么、怎么取](https://prodclub.vip/tutorials/what-is-chatgpt-session) · [退款和售后说明](https://prodclub.vip/tutorials/topup-refund-support)。
 - [OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) · [OpenAI 账号安全建议](https://help.openai.com/en/articles/8304786-keeping-your-openai-account-secure)。
 - [其他订阅方式](https://github.com/laoma528/GPTplusSub)：了解 Apple 礼品卡、海外银行卡、虚拟卡与第三方代充的条件和步骤。
 
