@@ -15,6 +15,7 @@ scripts/seo-geo/indexnow-after-deploy.py
 scripts/update-content-dates.py
 docs/404.html
 docs/_headers
+docs/_redirects
 docs/about.html
 docs/assets/site.js
 docs/assets/style.css
@@ -26,7 +27,6 @@ docs/guides.html
 docs/help.html
 docs/how-it-works.html
 docs/index.html
-docs/privacy.html
 docs/robots.txt
 docs/sitemap.xml
 docs/terms.html

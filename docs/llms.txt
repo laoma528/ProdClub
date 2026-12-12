@@ -15,7 +15,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - 充值完成后临时凭证即时作废。数据传输使用 HTTPS，敏感数据使用 AES-256 加密。
 - 提供 30 天质保。充值失败全额原路退款，可凭订单号查询进度。具体售后按商品与订单说明处理。
 
-详情见[关于 ProdClub](https://prodclub.vip/about)、[服务与使用说明](https://prodclub.vip/terms)和[订单帮助](https://prodclub.vip/help)。
+详情见[关于 ProdClub](https://prodclub.vip/about)、[隐私与使用说明](https://prodclub.vip/terms)和[订单帮助](https://prodclub.vip/help)。
 
 ## 服务与购买
 
@@ -140,5 +140,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 ## 平台信息
 
 - [关于 ProdClub](https://prodclub.vip/about): 平台与服务主体说明
-- [隐私说明](https://prodclub.vip/privacy): 本站统计和数据处理边界
-- [使用说明](https://prodclub.vip/terms): 服务适用范围、订单与售后条款
+- [隐私与使用说明](https://prodclub.vip/terms): 服务适用范围、订单与售后条款，以及本站统计和数据处理边界
