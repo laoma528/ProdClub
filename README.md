@@ -2,13 +2,15 @@
 
 <img src="assets/prodclub-logo.svg?v=20261114" width="72" height="72" alt="ProdClub 标志">
 
-# ProdClub｜ChatGPT Plus/Pro国内代充值、ProdClub优惠码与常见问题
+# ProdClub · ChatGPT Plus/Pro 代充开通指南
+
+<p>ChatGPT Plus/Pro 国内代充值 · ProdClub 优惠码 NJJU47 · 开通条件与常见问题</p>
 
 <p>ProdClub 提供 ChatGPT Plus / Pro 官方正规渠道的第三方代充服务，支持支付宝 / USDT 付款，直接开通到你自己的账号。</p>
 
 <p>选好套餐并付款后，在原订单提交一次 Session，系统自动开通，最快 1 分钟到账，质保 30 天。</p>
 
-**[查看套餐与下单](https://prodclub.vip/)** · [优惠码怎么用](#plans) · [先看开通条件](#account-check) · [Plus 和 Pro 怎么选](#choose-plan) · [下单步骤](#purchase) · [订单与售后](#support) · [Codex 接码](#codex-sms) · [常见问题](#faq)
+**[ProdClub 品牌官网](https://prodclub.vip/)** · [查看套餐与下单](https://prodclub.vip/chatgpt-plus) · [优惠码怎么用](#plans) · [先看开通条件](#account-check) · [Plus 和 Pro 怎么选](#choose-plan) · [下单步骤](#purchase) · [订单与售后](#support) · [Codex 接码](#codex-sms) · [常见问题](#faq)
 
 <p><strong>VIP优惠码：<code>NJJU47</code></strong></p>
 
@@ -182,123 +184,91 @@ Session 是 ChatGPT 的敏感登录凭据。请先阅读订单提示和 [Session
 <a id="faq"></a>
 ## 常见问题
 
-<details>
-<summary><strong>ProdClub 优惠码怎么用？从其他入口进入也可以吗？</strong></summary>
+### ProdClub 优惠码怎么用？从其他入口进入也可以吗？
 
 可以。通过本页购买入口进入 ProdClub；如果已经从搜索、书签或帮助页面进入网站，下单时也可以手动填写 **`NJJU47`**。付款前核对订单中的优惠码、实际优惠和应付金额。
 
 套餐价格和活动可能调整，以你自己的套餐与订单页显示为准。
 
-</details>
 
-<details>
-<summary><strong>ProdClub 代充靠谱吗？怎么判断？</strong></summary>
+### ProdClub 代充靠谱吗？怎么判断？
 
 看三件事。第一，充到哪个账号：ProdClub 开通到你自己的 ChatGPT 账号，不给新号、不和别人共用，聊天记录和设置都还在。第二，要不要密码：不要，付款后只交一次 Session，开通完成就删掉。第三，出了问题找谁：每条报价写明售后天数，售后期内掉了订阅按售后条款处理；付了款还没开通、不想要了，订单页可以申请退款。
 
-</details>
 
-<details>
-<summary><strong>质保 30 天具体保什么？掉了订阅怎么办？</strong></summary>
+### 质保 30 天具体保什么？掉了订阅怎么办？
 
 质保就是报价上写的「售后天数」，标准报价为 30 天，从开通完成那一刻起算。保的是订阅本身：售后期内订阅掉了，带 po_ 开头的订单号、下单邮箱和问题截图联系客服，按这条报价的售后条款处理。不保账号不被封：用越狱提示词（破甲）、几个人共用一个号这类违反 OpenAI 使用条款导致的封号，不在售后范围内，也不退款。
 
 注意区分：付款后还没开通、不想要了，是退款（订单页申请，原路退回，一般 24 小时内到账），和质保不是一回事。
 
-</details>
 
-<details>
-<summary><strong>代充会不会封号？</strong></summary>
+### 代充会不会封号？
 
 正常使用不会。开通到你账号上的是正规订阅，和在官网直接订阅没有区别。封号多半和用法有关：用越狱提示词（俗称「破甲」）等违反 OpenAI 使用条款的方式、一个账号几个人共用，这类原因导致的封号不在售后范围内。
 
-</details>
 
-<details>
-<summary><strong>代充、成品号、合租有什么区别？</strong></summary>
+### 代充、成品号、合租有什么区别？
 
 代充是把会员开通到你自己的账号上，账号、聊天记录、设置都是你的，到期接着续，ProdClub 做的是这一种。成品号是卖家给你一个开好会员的新账号，原账号的聊天记录用不上，注册信息不在你手里，可能被原注册人找回。合租是几个人共用一个会员账号，聊天记录彼此看得到，用量一起分，一人违规可能连累整个号。在意隐私、要长期用的，代充最省心。细的区别见 [本人账号、成品号与共享号的区别](https://gpt.528.im/third-party.html)。
 
-</details>
 
-<details>
-<summary><strong>「菲区」是什么意思？需要挂菲律宾节点吗？</strong></summary>
+### 「菲区」是什么意思？需要挂菲律宾节点吗？
 
 「菲区」指充值走的是菲律宾地区，开通后的订阅和在官网直接订阅没有区别。使用时不需要菲律宾节点，任何地区的节点都可以，正常使用不会因为 IP 地区不一致被封号。
 
-</details>
 
-<details>
-<summary><strong>什么是 Session？怎么拿到？</strong></summary>
+### 什么是 Session？怎么拿到？
 
 Session 是你登录 ChatGPT 后浏览器里的一段登录凭据，用它把服务开通到你的账号上，不需要密码。拿法两步：先在浏览器里登录 ChatGPT，再打开 chatgpt.com/api/auth/session，把页面显示的内容整段复制，付款后粘贴到订单页。它只用于为你的账号开通，开通完成后即删除；它相当于登录凭据，只提交到这张订单的页面，不要发给任何人。复制不完整、报错的排查见 [Session 获取与报错教程](https://gpt.528.im/session.html)。
 
-</details>
 
-<details>
-<summary><strong>不想要了怎么退款？多久到账？</strong></summary>
+### 不想要了怎么退款？多久到账？
 
 付款后还没开通时，订单页有「申请退款」：提交后钱原路退回付款账户，一般 24 小时内到账，到账后订单页自动更新；申请之后不能撤回。订单页没有这个按钮时，带订单号联系客服。付款前可以在订单页随时取消，不用走退款。
 
-</details>
 
-<details>
-<summary><strong>是在我自己的账号上开通吗？</strong></summary>
+### 是在我自己的账号上开通吗？
 
 是。本人账号代充是在你自己的 ChatGPT 账号上开通，不换号、不共享。下单时请确认选择了对应的本人账号套餐。
 
-</details>
 
-<details>
-<summary><strong>需要提供 ChatGPT 密码吗？</strong></summary>
+### 需要提供 ChatGPT 密码吗？
 
 无需提供 ChatGPT 账号密码。充值仅需在对应订单页提交 Session Token（临时访问凭证），充值完成后凭证即时作废。Session 属于敏感登录凭据，只在对应订单流程中提交，不发到聊天、截图或公开页面。
 
-</details>
 
-<details>
-<summary><strong>已有 Plus，可以提前续费吗？</strong></summary>
+### 已有 Plus，可以提前续费吗？
 
 这款 Plus 代充套餐不能提前续费、覆盖或叠加。等当前订阅结束、账号变回免费版后再下单；iOS 订阅还要确认宽限期已经结束。菲区 Plus 升 Pro 属于上方单列的升级情形。
 
-</details>
 
-<details>
-<summary><strong>原来的 Plus 不是在这里买的，也能升级退差价吗？</strong></summary>
+### 原来的 Plus 不是在这里买的，也能升级退差价吗？
 
 符合本服务条件的菲区 Plus 可以直接升 Pro，升级后联系 ProdClub 客服处理 Plus 差价，外购 Plus 也可以处理。USDT 付款不适用这条升级路径；其他地区的 Plus 需等原订阅到期后再开通。
 
-</details>
 
-<details>
-<summary><strong>最快 1 分钟到账，是每一单都在一分钟内吗？</strong></summary>
+### 最快 1 分钟到账，是每一单都在一分钟内吗？
 
 “最快”描述可达到的处理速度。遇到验证、账号条件不符或人工核对时，以原订单的实际处理进度为准；先按页面提示处理异常。
 
-</details>
 
-<details>
-<summary><strong>充值渠道与账号风控怎么判断？</strong></summary>
+### 充值渠道与账号风控怎么判断？
 
 ProdClub 通过官方正规渠道代充，采用美国实体卡与企业级通道完成充值，上万充值量沉淀，账号风险率低于万分之一。
 
 出现账号风控情况，大概率与节点 IP 不干净（推荐使用家宽节点）、破甲行为、多人共享、API 转发等行为有关。请遵守 OpenAI 使用规则。
 
-</details>
 
-<details>
-<summary><strong>支持支付宝，就代表 OpenAI 支持中国大陆了吗？</strong></summary>
+### 支持支付宝，就代表 OpenAI 支持中国大陆了吗？
 
 代充只处理订阅开通，不改变 OpenAI 的地区与使用规则。中国大陆不在其当前 [ChatGPT 支持地区名单](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) 中。
 
-</details>
 
-<details>
-<summary><strong>ProdClub 是 OpenAI 官方吗？</strong></summary>
+### ProdClub 是 OpenAI 官方吗？
 
 ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道充值”指的是充值方式，不代表 OpenAI 直营、隶属或授权合作。
 
-</details>
 
 ## 帮助与相关资料
 
@@ -320,5 +290,5 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 **[查看 ProdClub 套餐与优惠](https://prodclub.vip/)** · VIP优惠码 **`NJJU47`**
 
 <!-- content-updated:start -->
-内容更新：2026年12月09日
+内容更新：2026年12月12日
 <!-- content-updated:end -->
