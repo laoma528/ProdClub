@@ -97,6 +97,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ProdClub 平台介绍：ChatGPT Plus / Pro 代充服务与运营主体](https://prodclub.vip/tutorials/prodclub-platform-introduction): 平台定位、旗下产品、平台文化与理念、平台特色与运营主体说明
 - [ChatGPT Plus 能家庭共享吗？没有家庭版，家人同事分别怎么安排](https://prodclub.vip/tutorials/chatgpt-plus-family-sharing): ChatGPT 没有家庭版，Plus 无第二席位、账号归创建者本人；家人偶尔用免费账号、常用各自订阅、同事用 Business 席位、单条对话用分享链接
 - [ChatGPT 自定义 GPT 停用了：工作流搬到插件还是项目，Plus 还值不值](https://prodclub.vip/tutorials/custom-gpts-retired): 自定义 GPT 2026-12-11 停用覆盖所有套餐、升 Pro 不恢复；自己用的搬项目（需指令与文件在手），分享/连应用先确认插件权限，用别人的等作者替代方案，旧对话仍在历史记录
+- [ChatGPT 连接 Gmail、Drive、GitHub 安全吗？先分清授权范围和确认设置](https://prodclub.vip/tutorials/chatgpt-connected-apps-safety): 连接 Gmail、Drive、GitHub 的授权判断：授权范围与确认设置两层分开管，所选应用全部权限须批准、不能挑权限，GitHub 只读按仓库授权，Google 数据训练有单独规则与例外，断开不自动删对话与记忆
 - [Claude 订了 Pro 还报 Credit balance is too low？先分清订阅和 Console 两套账](https://prodclub.vip/tutorials/claude-console-vs-subscription): 这条报错说的是 Console 的 API 预付余额，不是订阅没生效：多半是 Claude Code 在用 ANTHROPIC_API_KEY 扣费，先用 /status 分清走哪套账。
 - [代充显示到账了，怎么确认是真订阅、开在自己账号上？](https://prodclub.vip/tutorials/verify-topup-delivered): 到账后五步验收：套餐与到期日、是不是开在自己账号上、官方订阅记录、功能是否对版、记下到期日与订单号。
 - [Antigravity 额度不够、登不上：先判断套餐额度和账号资格，别先换工具](https://prodclub.vip/tutorials/antigravity-quota-eligibility): 额度跟着 Google AI 套餐走，官方未公布具体次数；报 not eligible 先查 Workspace 账号与套餐挂在哪个账号上。

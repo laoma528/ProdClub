@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT 连接 Gmail、Drive、GitHub 安全吗？先分清授权范围和确认设置｜ProdClub品牌官网</title>
+<meta name="description" content="个人账号可以连 Gmail、Drive、GitHub，但结论要看授权页实际请求的权限：确认设置从每次都问起步，公司账号先问管理员，允许全部操作不要开，断开连接不等于删干净。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/chatgpt-connected-apps-safety">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ChatGPT 连接 Gmail、Drive、GitHub 安全吗？先分清授权范围和确认设置｜ProdClub品牌官网">
+  <meta property="og:description" content="个人账号可以连 Gmail、Drive、GitHub，但结论要看授权页实际请求的权限：确认设置从每次都问起步，公司账号先问管理员，允许全部操作不要开，断开连接不等于删干净。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/chatgpt-connected-apps-safety">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"连接应用安全","item":"https://prodclub.vip/tutorials/chatgpt-connected-apps-safety"}]},{"@context":"https://schema.org","@type":"Article","headline":"ChatGPT 连接 Gmail、Drive、GitHub 安全吗？先分清授权范围和确认设置","inLanguage":"zh-CN","datePublished":"2026-12-14","mainEntityOfPage":"https://prodclub.vip/tutorials/chatgpt-connected-apps-safety","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=cc19c0c8b8a3"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header subpage-header"><div class="header wrap"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true"><span>ProdClub</span></a><nav id="navigation" aria-label="主导航"><a href="/#benefits">服务优势</a><a href="/#workflow">开通流程</a><a href="/#pricing">套餐</a><span class="nav-divider" aria-hidden="true"></span><a href="/guides">购买指南</a><a href="/help">订单帮助</a><a href="/tutorials">教程</a></nav><div class="header-actions"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><a class="button button-small" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="header">立即充值</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="打开菜单"><span></span><span></span></button></div></div></header>
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / 连接应用安全</p>
+<h1>ChatGPT 连接 Gmail、Drive、GitHub 安全吗？先分清授权范围和确认设置</h1>
+<p class="lead">把 Gmail、Google Drive 或 GitHub 连到 ChatGPT 之后，它能替你找文件、翻邮件、看仓库，省下反复上传的功夫。能不能连，我的判断是：个人账号可以连，但结论要落在授权页面实际请求的权限上，不能只看你打算拿它干什么；确认设置从「每次都问」起步；公司邮箱和组织仓库先问管理员，别用个人 Plus 直接连；「允许全部操作」这一档不要开。下面把依据说清。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#two-layers">授权与确认</a><a href="#permission-levels">四档设置</a><a href="#data-flow">数据往哪走</a><a href="#scenarios">按场景结论</a><a href="#disconnect">断开与清理</a><a href="#topup">新开或续上</a><a href="#faq">常见问题</a><a href="#sources">来源与核验</a></aside><div class="article">
+
+<section class="section" id="two-layers"><h2>先分清两件事：授权范围和确认设置</h2>
+<p>连接时有两层控制，很多人只看到一层。</p>
+<p>第一层是授权范围，在 Google、GitHub 等提供方的授权页面上决定。它决定 ChatGPT 最多能碰到什么。官方口径是：连接后只能访问所连账号本身能打开的内容，超出账号权限的它拿不到。但「账号能打开的」可能比你以为的宽。OpenAI 帮助中心列出的 Google 权限里，Gmail 用的是 gmail.modify，光看名字就不是只读权限，帮助中心没有逐项定义它包含哪些动作，所以在授权页看到它，要按「读取加修改」的面来理解，不能当成只能查邮件。Drive 除了只读权限，还包含 drive 权限，用于创建、更新、分享、移动、上传、复制或删除文件；同一次连接还可能带上 Docs、Sheets、Slides 的读写权限，授权流里也可能捆绑相关服务。具体请求哪些权限取决于启用的动作，授权页面上会列出来，点同意之前逐条看。</p>
+<p>还有一条容易误判：所选应用请求的全部权限必须批准，不能对单个应用挑着批。想少授一点，官方给的办法是少选应用（Select fewer apps），而不是在授权页勾掉某一项。所以「只想查文件、授权页却出现修改类权限」时，实际选项只有两个：接受这个授权面连下去，或者不连。没有弄清之后拿到只读版连接这条路。</p>
+<p>第二层是确认设置，在 ChatGPT 的 Settings &gt; Plugins 里决定，部分界面显示为 Apps。它只管 ChatGPT 什么时候停下来问你，不管已经授出去的范围有多大。官方明确写了：改确认设置不等于断开连接，也不收回已授予的访问权。把设置调严，挡不住一个本来就过宽的授权；授权范围没问题，也不能代替逐次确认。两层都要管。</p></section>
+<section class="section" id="permission-levels"><h2>四档确认设置，实际选哪档</h2>
+<p>先说清适用范围：下面四档是官方列出的可能选项，实际能看到哪几档取决于账号、应用和工作区，不是每个应用都支持同样的设置。找不到某一档，先按账号和应用的可用范围理解，不一定是操作错了。</p>
+<div class="table-wrap" tabindex="0" role="region"><table><thead><tr><th>设置</th><th>ChatGPT 的行为</th><th>适合谁</th></tr></thead><tbody><tr><td>Always ask（每次都问）</td><td>读取或修改前都先问</td><td>刚连上时默认选这档；Gmail 这类授权面宽的应用一直用这档</td></tr><tr><td>Allow read-only tools（允许只读）</td><td>读取不问，修改前问</td><td>账号里没有敏感内容、记忆和训练开关状态你都清楚时，个人 Drive 查文件可放宽到这档</td></tr><tr><td>Allow low-risk tools（允许低风险）</td><td>低风险动作自动执行，高风险可能要确认或被拒绝；这是无其他设置覆盖时的默认档</td><td>默认档不等于推荐档。什么算低风险官方没有给清单，不要把这一档当安全保证</td></tr><tr><td>Allow all tools（允许全部）</td><td>支持的动作不再逐次确认，官方标注为高风险；这一档只可能出现在单个应用或单个已连接账号上，账号级和工作区级的标准选择器里没有</td><td>不建议开。发信、删文件、改共享设置这类动作不该免确认</td></tr></tbody></table></div>
+<p>放宽到允许只读，先看读取不再逐次确认之后你能不能接受这个状态。读到的内容会进入对话上下文，记忆开着时可能被记进记忆，还可能被用来形成联网搜索的查询。账号里有身份证件、合同原件这类敏感文件，或者记忆和训练开关是什么状态你自己都不清楚，就留在 Always ask。</p>
+<p>需要额外审查的动作，官方举的例子包括：发邮件、消息、评论或邀请；创建、编辑、删除文件或记录；改账号、访问、共享或安全设置；购买或其他金融交易；分享敏感的个人、财务、健康或身份信息。看到确认卡时核对三件事：哪个应用、哪个账号、要做什么。对不上就拒绝，别顺手点允许。确认卡上的「始终允许」只对符合条件的个人显式连接账号提供，托管工作区成员和需额外安全审查的动作不提供；它和「允许低风险」都会把一次批准变成长期规则，点之前想清楚。</p></section>
+<section class="section" id="data-flow"><h2>连上之后，数据往哪走</h2>
+<p>ChatGPT 能读应用里的数据，用作回答上下文；支持的应用还能当深度研究的资料源。记忆（Memory）开着时，它可能把从应用里读到的相关信息记进记忆，除非该应用或数据源限制保存。Google 应用的数据还可能驱动首页的推荐提示（Suggested prompts），这个开关在 Settings &gt; Personalization 里，断开连接或关记忆都不会自动关掉它。</p>
+<p>反方向要分开看。官方说被启用的应用可能拿到与请求相关的对话上下文，记忆开着时还可能用到记忆里的相关信息，另外能看到 IP 地址、设备或浏览器类型、语言、地区和大致位置，举的例子是 Canva、Zillow 这类第三方应用，收到的数据按应用自己的条款和隐私政策处理。连 Gmail、Drive、GitHub 这类账号型连接时，同样要意识到请求内容会发到对方服务：比如 GitHub 连接会把由你的提问形成的搜索词发给 GitHub 去检索仓库。第三方应用那一侧信不信得过，要在启用前判断。</p>
+<p>训练口径分两种。Google 应用有单独规则：OpenAI 称不拿直接从已连接 Google 应用取得的数据（及其衍生数据）训练通用模型，也不用于广告定向，即使「Improve the model for everyone」开着也一样。例外有三项：对话被提交为反馈、你手动复制粘贴或上传的内容、以及出现在 ChatGPT 回复里的内容。第三项最容易被忽略：让它总结一封邮件或一份文件，内容进了回复，就落进例外范围，Google 这层保护没有字面上那么完整。其他应用（GitHub 在内）按通用规则：Free、Go、Plus、Pro 用户在「Improve the model for everyone」开着时，从应用取得的信息可能被用于训练；Business、Enterprise、Edu 默认不用于训练。关掉这个开关，防的是其他应用数据和对话内容进训练；它管不了记忆、对话历史留存和应用反向可见的信息，那些是各自独立的控制。</p></section>
+<section class="section" id="scenarios"><h2>按场景给结论</h2>
+<p>个人 Drive 查文件、总结文档：授权页请求什么，结论就按什么下。授权里带 drive 这类可修改的权限时，你接受的是「能改文件」的授权面，靠 Always ask 或允许只读把动作拦在确认环节；接受不了这个授权面，就不要连，改成单次上传单个文件。上传也不是无条件更稳妥：手动上传正是 Google 训练保护的例外情形，上传敏感文件前先把「Improve the model for everyone」关掉。账号里敏感文件多、又不想逐次确认的，结论是不连。</p>
+<p>Gmail 查邮件、梳理线程：可以连，确认设置留在 Always ask。理由是授权面按读取加修改理解，官方高风险动作举例里发邮件在列；应用支持哪些具体动作以账号内显示为准，凡是发送类动作，逐次核对收件人和内容再批准。让它起草可以，发送键留给自己。</p>
+<p>GitHub 个人仓库：可以连，这是三个场景里边界最清楚的一个。官方说明 GitHub 应用只读仓库内容，用于分析和搜索代码，不能推代码、不能提 PR，那是 Codex 的事；连接时在 GitHub 侧选择允许访问的仓库，之后也能在 GitHub 侧改。条件是只选你愿意让它读的仓库，组织仓库不要顺手勾上。代价也要算：GitHub 不在 Google 的训练保护内，个人账号的训练口径跟着「Improve the model for everyone」开关走；搜索词会发到 GitHub。</p>
+<p>公司邮箱、公司网盘、组织仓库：先问管理员，而且要问对人。ChatGPT 工作区管理员和 Google、Microsoft、GitHub 等提供方的管理员是两拨，授权可能需要两侧分别批准；Enterprise 组织还能限制已验证域名的工作账号连到个人工作区。代价落到实处。训练和记忆规则跟着 ChatGPT 套餐和账号走，不跟着数据归属走，公司资料经非 Google 应用进个人 Plus，开关开着时可能进训练，记忆也存在个人账号里，换岗离职后公司收不回。托管工作区里确认行为由工作区策略管，个人未必能自己选档。管理员没点头，就不要连。</p>
+<p>只为连接器升档：先别。应用能不能用，取决于应用本身、套餐、地区、工作区、角色、所用模型和界面。账号里没有入口时，光看账号判断不出卡在哪一环，先核对该应用的官方可用范围说明，再决定升档能不能解决。升档可能解锁更多应用和更宽松的确认选项，但不会自动收紧已经授出去的权限，收益和代价要一起算。</p></section>
+<section class="section" id="disconnect"><h2>断开连接，不等于删干净</h2>
+<p>不用了就断开：在 Settings &gt; Plugins 里选对应应用，断开那个账号。断开只阻止之后通过该账号的访问，其他已连接账号照常工作；卸载插件可能把经它连接的账号全部断开，确认前看清提示。</p>
+<p>但断开不会自动删除已有的对话、已保存文件和记忆。以前引用过邮件或文件内容的对话还在历史记录里，记忆里可能也留了相关条目，要清就分别去删。删对话也不是立刻净空：官方口径是删除后 30 天内排期永久删除，已去标识化或出于安全、法律原因需要留存的除外。另外，提供方那边可能有独立的解除绑定控制，ChatGPT 这边断开后，再到提供方的账号控制里核对一遍。用工作账号连过的，还要确认组织层面有没有残留授权，必要时让管理员移除。</p></section>
+<section class="section" id="topup"><h2>需要新开或续上 Plus / Pro 时</h2>
+<p>免费账号能开 Plus、Pro，付款后在订单页按提示提交一次 Session，不用交账号密码，最快 1 分钟开通。Session 本身相当于登录凭据，只提交到这张订单的页面，不要发给任何人，开通完成后即删除。价格以商品页结算为准，从品牌站链接进入或填写 VIP 优惠码 NJJU47 按优惠价结算，付款前核对实付金额。质保 30 天，从开通完成起算；付款后还没开通、不想要了，在订单页点「申请退款」，原路退回，一般 24 小时内到账。开票事项咨询客服即可。</p>
+<p>入口在 <a href="https://prodclub.vip">https://prodclub.vip</a> 。已有订阅的账号一般要等到期变回免费版再开，不能叠加；例外是菲区付费的 Plus 可以直接升级 Pro，走 USDT 付款的除外。iOS 订阅到期后苹果可能还有一段宽限期（一般 72 小时），期间账号显示免费版也开不了，要等宽限期结束。团队、企业账号开不了个人订阅，换个人账号再下单。5x 档（对应 Pro 100）这类更高档位是按用量分的档位；能连哪些应用、能选哪档确认设置，仍取决于账号和应用的可用范围，升档不等于授权自动变安全。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-chatgpt-connected-apps-safety">前往充值站开通 Plus / Pro <span aria-hidden="true">↗</span></a></p></section>
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>只想让 ChatGPT 查 Drive 文件，能只要只读权限吗？</h3>
+<p>不能对单个应用挑权限。所选应用请求的全部权限必须批准，想少授只能少选应用。授权里带可修改的权限时，要么接受这个授权面并靠确认设置拦动作，要么不连、改单次上传。</p>
+<h3>Gmail 连上之后，它会自己发邮件吗？</h3>
+<p>授权面按读取加修改理解，确认设置留在 Always ask，发送类动作逐次核对收件人和内容再批准。应用支持哪些具体动作，以账号内实际显示为准。</p>
+<h3>GitHub 连上之后，它能改我的代码吗？</h3>
+<p>不能。官方说明 GitHub 应用只读仓库内容，用于分析和搜索；推代码、提 PR 是 Codex 的事。连接时在 GitHub 侧选允许访问的仓库，只选愿意让它读的。</p>
+<h3>断开连接后，以前读过的内容会一起删掉吗？</h3>
+<p>不会自动删。对话、已保存文件和记忆要分别清理；删对话后 30 天内排期永久删除，已去标识化或需留存的除外。提供方那边的授权记录也再核对一遍。</p>
+<h3>公司邮箱能连到个人 Plus 上吗？</h3>
+<p>先问管理员，ChatGPT 工作区和提供方两侧的管理员可能都要批准。公司资料进个人账号后，训练和记忆规则跟着个人账号走，换岗离职后公司收不回。</p></section>
+<section class="section" id="sources"><h2>来源与核验</h2>
+<ul>
+<li>OpenAI 帮助中心《<a href="https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt">Connected apps in ChatGPT</a>》：应用与插件的区别、确认设置选项、应用能看到的信息、记忆与训练口径。</li>
+<li>OpenAI 帮助中心《<a href="https://help.openai.com/articles/20001495">Managing app permissions in ChatGPT</a>》：四档确认设置的定义与适用范围、高风险动作举例、改设置不等于断开连接。</li>
+<li>OpenAI 帮助中心《<a href="https://help.openai.com/articles/20001494">Connecting and managing app accounts in ChatGPT</a>》：连接与断开的入口、全部权限须批准、断开不自动删除对话与记忆。</li>
+<li>OpenAI 帮助中心《<a href="https://help.openai.com/articles/10408842">Google app data controls FAQ</a>》：Google 应用数据的训练规则与例外、Gmail 与 Drive 的权限范围、推荐提示开关。</li>
+<li>OpenAI 帮助中心《<a href="https://help.openai.com/articles/11145903">Connecting GitHub to ChatGPT</a>》：GitHub 只读仓库、按仓库授权、搜索词发往 GitHub、训练口径跟开关走。</li>
+<li>ProdClub 充值站权威 FAQ（开通条件、质保、退款口径）。</li>
+<li>核验日期：2026-12-14。应用可用范围与权限选项以账号内实际显示为准。</li>
+</ul></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+
+</div>
+</div>
+</main>
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="/" aria-label="ProdClub 首页"><img class="brand-logo" src="/assets/prodclub-logo.svg" width="32" height="32" alt="" aria-hidden="true">ProdClub</a><p class="footer-tagline">让每一笔 AI 资源交易，<br>都更直接、透明、可信</p></div><div class="footer-column"><p>服务</p><a href="/#pricing">充值套餐</a><a href="/chatgpt-plus">Plus / Pro 服务</a><a href="/how-it-works">开通流程</a></div><div class="footer-column"><p>指南</p><a href="/before-purchase">下单前准备</a><a href="/verify-subscription">开通后核对</a><a href="/help">订单与售后</a><a href="https://gpt.528.im/">更多订阅方式 ↗</a></div><div class="footer-column"><p>ProdClub</p><a href="/about">关于我们</a><a href="/contact">联系与支持</a><a href="/terms">隐私与使用说明</a><a href="https://github.com/laoma528/ProdClub">ProdClub GitHub ↗</a></div></div><div class="footer-bottom"><div class="footer-legal"><p class="footer-disclaimer">ProdClub 为独立第三方服务平台，非 OpenAI 官方网站，与 OpenAI 无隶属关系</p><p>© 2025-2027 ProdClub VIP. All rights reserved.</p><p class="footer-company">SINGAPORE TELECOMMUNICATIONS LIMITED</p><address>Suites 2002-6, Tower 6, The Gateway, 9 Canton Road,Tsimshatsui, Kowloon, Hong Kong</address></div><div class="footer-utilities"><div class="language" aria-label="语言"><span lang="zh-CN" aria-current="true">中</span><span aria-hidden="true">/</span><button type="button" lang="en" disabled title="英文版尚未开放" aria-label="English，英文版尚未开放">EN</button></div><button class="back-to-top" type="button">回到顶部 <span aria-hidden="true">↑</span></button></div></div></div></footer>
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
