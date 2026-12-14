@@ -139,6 +139,8 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [GPT-6.3 Astra 发布：Plus、Pro 用量变成 6.2 的 3 倍，ChatGPT 和 Codex 分批开放](https://prodclub.vip/tutorials/gpt-6-3-astra): 产品动态，OpenAI 2026 年 12 月 11 日发布 GPT-6.3 Astra，正在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu、Enterprise 分批开放，Plus、Pro、Business 用量提高到 GPT-6.2 Astra 的 3 倍，音视频理解单独分批开放，Codex 新增 persistent mode
 - [OpenAI 再发用量重置：太平洋时间 12 月 11 日晚 8 点前落地，北京时间 12 月 12 日中午 12 点前](https://prodclub.vip/tutorials/usage-reset-dec-11): 产品动态，OpenAI 工程负责人 @thsottiaux 2026 年 12 月 11 日宣布再发一次用量重置，太平洋时间当晚 8 点前落地，换算北京时间 12 月 12 日中午 12 点前，原帖未写明适用档位与重置的具体形式
 
+- [GPT-6.3 Astra 的 3 倍用量是永久额度，不是发布期临时加量](https://prodclub.vip/tutorials/gpt-6-3-astra-3x-usage-permanent): 产品动态，OpenAI 工程负责人 @thsottiaux 2026 年 12 月 13 日确认 GPT-6.3 Astra 的 3 倍用量是永久额度，官方发布文写明 Plus、Pro、Business 用量为 GPT-6.2 Astra 的 3 倍但未写期限，「永久」目前只在原帖中
+
 ## 平台信息
 
 - [关于 ProdClub](https://prodclub.vip/about): 平台与服务主体说明
