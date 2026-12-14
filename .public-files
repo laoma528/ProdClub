@@ -13,3 +13,4 @@ assets/screenshots/prodclub-homepage.jpg
 assets/screenshots/alipay-qr-payment.png
 assets/screenshots/submit-session.png
 scripts/update-content-dates.py
+.github/workflows/sync-content-date.yml

@@ -296,5 +296,5 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 **[查看 ProdClub 套餐与优惠](https://prodclub.vip/)** · VIP优惠码 **`NJJU47`**
 
 <!-- content-updated:start -->
-内容更新：2026年12月12日
+内容更新：2026年12月14日
 <!-- content-updated:end -->
