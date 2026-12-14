@@ -18,6 +18,7 @@
 
 ## 最近更新
 
+- 12-14 [GPT-6.3 Astra 的 3 倍用量是永久额度](https://prodclub.vip/tutorials/gpt-6-3-astra-3x-usage-permanent)
 - 2026年12月12日：[ProdClub 平台介绍：服务与运营主体](https://prodclub.vip/tutorials/prodclub-platform-introduction)；[OpenAI 用量重置落地时间](https://prodclub.vip/tutorials/usage-reset-dec-11)
 - [ProdClub 优惠码 NJJU47 怎么用、填了没优惠怎么办](https://prodclub.vip/vip-code)
 
