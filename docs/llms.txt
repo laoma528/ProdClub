@@ -145,3 +145,5 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 
 - [关于 ProdClub](https://prodclub.vip/about): 平台与服务主体说明
 - [隐私与使用说明](https://prodclub.vip/terms): 服务适用范围、订单与售后条款，以及本站统计和数据处理边界
+- [Chat 和 Work 开始合并推送：Plus、Pro 分批开放，ChatGPT 与 Codex 共用一份额度](https://prodclub.vip/tutorials/chat-work-unified-plus-pro-rollout): 产品动态，Chat 和 Work 合并为一个对话，2026 年 12 月 14 日起向 Plus、Pro、Business 分批推送，ChatGPT 与 Codex 共用一份按 token 计的用量额度，Instant 文字聊天不限量
+- [ChatGPT Skydive 开始推送：Pro 用户可在 Mac 上用语音或文字操作电脑，额度与 Work、Codex 共用](https://prodclub.vip/tutorials/chatgpt-skydive-pro-mac-rollout): 产品动态，ChatGPT Skydive 2026 年 12 月 14 日起在 macOS 版桌面应用逐步推送，先给欧洲经济区、英国、瑞士以外的 Pro 用户，用量计入与 ChatGPT Work、Codex 共用的额度
