@@ -149,3 +149,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Skydive 开始推送：Pro 用户可在 Mac 上用语音或文字操作电脑，额度与 Work、Codex 共用](https://prodclub.vip/tutorials/chatgpt-skydive-pro-mac-rollout): 产品动态，ChatGPT Skydive 2026 年 12 月 14 日起在 macOS 版桌面应用逐步推送，先给欧洲经济区、英国、瑞士以外的 Pro 用户，用量计入与 ChatGPT Work、Codex 共用的额度
 - [ChatGPT 能在几台设备上登录？自己多设备可以，借给别人不行](https://prodclub.vip/tutorials/chatgpt-multi-device-login): 自己一个账号多设备登录的边界：官方欢迎多设备、共享政策页没给台数，借给别人错开时间也算共享；可疑活动提醒触发情形、活跃会话的可见范围与盲区、怀疑被盗的处置顺序
 - [dot 的邮箱开始向 ChatGPT Plus 推送，还能替你给别人发邮件](https://prodclub.vip/tutorials/chatgpt-dot-email-plus-rollout): 产品动态，dot 的邮箱 2026 年 12 月 15 日起向 ChatGPT Plus 逐步推送，推送到账号后 Plus、Pro、Business 可让 dot 用自己的地址给别人发邮件、读回复
+- [想删 ChatGPT 账号？先分清停付费、清对话、删号，删了恢复不了](https://prodclub.vip/tutorials/chatgpt-account-deletion): 删号不可逆与删前顺序：停付费、清对话、调数据控制都不用删号；确实要删先停 Apple/Google Play 订阅、先导出并下载确认（导出最多 7 天），同邮箱重开至少等 30 天
