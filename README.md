@@ -18,11 +18,11 @@
 
 ## 最近更新
 
+- 12-17 [Codex 桌面版默认改成「Approve for me」，自动审核不占 ChatGPT 用量](https://prodclub.vip/tutorials/codex-approve-for-me-default)
 - 12-16 [dot 的邮箱开始向 ChatGPT Plus 推送，还能替你给别人发邮件](https://prodclub.vip/tutorials/chatgpt-dot-email-plus-rollout)
 - 12-15 [ChatGPT Skydive 开始推送：Pro 用户可在 Mac 上用语音或文字操作电脑](https://prodclub.vip/tutorials/chatgpt-skydive-pro-mac-rollout)
 - 12-15 [Chat 和 Work 开始合并推送：Plus、Pro 分批开放](https://prodclub.vip/tutorials/chat-work-unified-plus-pro-rollout)
 - 12-14 [GPT-6.3 Astra 的 3 倍用量是永久额度](https://prodclub.vip/tutorials/gpt-6-3-astra-3x-usage-permanent)
-- 2026年12月12日：[ProdClub 平台介绍：服务与运营主体](https://prodclub.vip/tutorials/prodclub-platform-introduction)；[OpenAI 用量重置落地时间](https://prodclub.vip/tutorials/usage-reset-dec-11)
 
 ---
 
@@ -43,8 +43,6 @@ ProdClub 是 ChatGPT 等 AI 工具会员订阅的第三方代充平台，隶属�
 
 **VIP优惠码：`NJJU47`。** 根据你打开网站的方式使用：
 
-- 【推荐】直接进入：**[查看套餐与优惠](https://prodclub.vip/)**。
-- 已经从搜索、书签或其他页面进来的：下单时手动填写 VIP 优惠码 **`NJJU47`**。
 
 付款前再核对一下订单里的优惠码、实际优惠和最终应付金额。
 
@@ -139,19 +137,14 @@ Session 是 ChatGPT 的敏感登录凭据。请先阅读订单提示和 [Session
 <a id="commitments"></a>
 ## 服务承诺
 
-- **正规渠道充值**  
   通过美国实体卡与企业级通道完成充值，已经沉淀上万充值量，账号风险率低于万分之一。
 
-- **无需账号密码**  
   充值只需要 Session Token（临时访问凭证），不会接触你的账号密码，充值完成后凭证即时作废。
 
-- **全程加密传输**  
   所有数据传输都走 HTTPS 加密，敏感数据采用 AES-256 加密处理，防止信息泄露。
 
-- **不成功全额退款**  
   充值失败立即原路退款，不设任何门槛；下单后随时可以凭订单号查询进度。
 
-- **国内支付友好**  
   支付宝直接付款，不用海外信用卡，也不用自己买礼品卡；企业用户支持批量代充与对公转账。
 
 <!-- 截图位 5（可选，周末上传后启用）：用户评价或开通反馈拼图，全部脱敏，不出现订单号、邮箱、聊天账号
@@ -280,12 +273,6 @@ ProdClub 是独立第三方代充服务，不是 OpenAI 官方。“官方渠道
 
 ## 帮助与相关资料
 
-- [开通条件](#account-check) · [下单与支付宝付款](#purchase) · [订单与售后](#support)：先按本页说明处理；真实订单问题回原订单及其中的 ProdClub 客服入口。
-- [关于 ProdClub](https://prodclub.vip/about)：品牌与交付介绍、服务承诺。
-- [合租、拼车的风险](https://prodclub.vip/tutorials/chatgpt-plus-carpool-risks) · [支付宝代充怎么操作](https://prodclub.vip/tutorials/chatgpt-alipay) · [到期续费与账单说明](https://prodclub.vip/tutorials/chatgpt-plus-renew)。
-- [Session 是什么、怎么取](https://prodclub.vip/tutorials/what-is-chatgpt-session) · [退款和售后说明](https://prodclub.vip/tutorials/topup-refund-support)。
-- [OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) · [OpenAI 账号安全建议](https://help.openai.com/en/articles/8304786-keeping-your-openai-account-secure)。
-- [其他订阅方式](https://github.com/laoma528/GPTplusSub)：了解 Apple 礼品卡、海外银行卡、虚拟卡与第三方代充的条件和步骤。
 
 **ProdClub品牌站：**[prodclub.vip](https://prodclub.vip/)  
 **ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)  
