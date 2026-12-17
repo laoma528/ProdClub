@@ -151,3 +151,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [dot 的邮箱开始向 ChatGPT Plus 推送，还能替你给别人发邮件](https://prodclub.vip/tutorials/chatgpt-dot-email-plus-rollout): 产品动态，dot 的邮箱 2026 年 12 月 15 日起向 ChatGPT Plus 逐步推送，推送到账号后 Plus、Pro、Business 可让 dot 用自己的地址给别人发邮件、读回复
 - [想删 ChatGPT 账号？先分清停付费、清对话、删号，删了恢复不了](https://prodclub.vip/tutorials/chatgpt-account-deletion): 删号不可逆与删前顺序：停付费、清对话、调数据控制都不用删号；确实要删先停 Apple/Google Play 订阅、先导出并下载确认（导出最多 7 天），同邮箱重开至少等 30 天
 - [Codex 桌面版默认改成「Approve for me」，自动审核不占 ChatGPT 用量](https://prodclub.vip/tutorials/codex-approve-for-me-default): Codex 桌面版默认「Approve for me」：AI 审核员先审符合条件的审批请求、沙盒不变，ChatGPT 登录时自动审核不占订阅用量，可切回 Ask for approval
+- [ChatGPT 两步验证要开吗？开，要先备好第二种方法](https://prodclub.vip/tutorials/chatgpt-two-step-verification): 两步验证判断：要开且开两种，验证器 App 或通行密钥做主力、备用不共用同一台设备；邮箱非常规验证方法、只是一次性恢复入口，开启不退出已有会话，怀疑被登过先改密码退出全部会话
