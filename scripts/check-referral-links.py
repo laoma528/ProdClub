@@ -7,6 +7,13 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 allowed = "https://prodclub.ai/r/NJJU47?src=pcvip"
+plan_urls = {
+    "plan-plus": "https://prodclub.ai/offers/chatgpt-plus-1m?pc=NJJU47&src=pcvip",
+    "plan-pro100": "https://prodclub.ai/offers/chatgpt-pro-10x-1m?pc=NJJU47&src=pcvip",
+    "plan-pro200": "https://prodclub.ai/offers/chatgpt-pro-20x-1m?pc=NJJU47&src=pcvip",
+}
+index = root / "docs" / "index.html"
+seen = []
 # This download article needs the exact download endpoints and source citation.
 download_article_urls = {
     "https://prodclub.xyz/download/codex",
@@ -28,7 +35,16 @@ class ServiceLinkParser(HTMLParser):
         if tag != "a":
             return
         attrs = dict(attrs)
-        if attrs.get("href") != allowed:
+        placement = attrs.get("data-service-placement")
+        href = attrs.get("href")
+        if self.path == index and placement in plan_urls:
+            seen.append(placement)
+            if href != plan_urls[placement]:
+                violations.append(f"Incorrect destination for {placement}")
+            return
+        if href in plan_urls.values():
+            violations.append(f"Unexpected plan link in {self.path.name}: {placement}")
+        if href != allowed:
             return
         if not (attrs.get("data-service-placement") or "").strip():
             line, _ = self.getpos()
@@ -46,9 +62,13 @@ for path in public_files:
         for url in url_pattern.findall(line):
             if path == root / "docs" / "codex-windows.html" and url in download_article_urls:
                 continue
+            if path == index and url in plan_urls.values():
+                continue
             if url.rstrip("。，；、") != allowed:
                 violations.append(f"{path.relative_to(root)}:{number}: {url}")
 
+if sorted(seen) != sorted(plan_urls):
+    violations.append("Expected one homepage link per plan")
 if violations:
     print("ProdClub destination or service-click tracking checks failed:")
     print("\n".join(violations))
