@@ -154,3 +154,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 两步验证要开吗？开，要先备好第二种方法](https://prodclub.vip/tutorials/chatgpt-two-step-verification): 两步验证判断：要开且开两种，验证器 App 或通行密钥做主力、备用不共用同一台设备；邮箱非常规验证方法、只是一次性恢复入口，开启不退出已有会话，怀疑被登过先改密码退出全部会话
 - [ChatGPT dot 上了 Apple Watch：Plus、Pro 可在手表上回消息、打语音电话](https://prodclub.vip/tutorials/chatgpt-dot-apple-watch): ChatGPT dot 上 Apple Watch：Plus、Pro、Business 符合条件用户可在手表回 dot 消息、打语音电话，需已激活 dot、watchOS 26，普通 ChatGPT 对话不可用
 - [ChatGPT 苹果和网页各订一份会重复扣费吗？换付款渠道先取消、等到期](https://prodclub.vip/tutorials/chatgpt-duplicate-subscription-channels): 跨渠道重复订阅判断：订阅归购买平台管，换渠道先取消等到期，苹果扣费失败陷阱，双份订阅不自动退款
+- [ChatGPT 语音能边看边聊了：GPT-Live-1.2 成 Plus、Pro 默认模型，手机可开实时视频和屏幕共享](https://prodclub.vip/tutorials/chatgpt-live-video-screen-sharing): GPT-Live-1.2 成 Plus、Pro 默认语音模型，iOS/Android 实时视频与屏幕共享，新增 15 个声音含普通话，Free、Go 用 Quip 版
