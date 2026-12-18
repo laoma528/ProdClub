@@ -18,11 +18,11 @@
 
 ## 最近更新
 
+- 12-18 [ChatGPT dot 上了 Apple Watch：Plus、Pro 可在手表上回消息、打语音电话](https://prodclub.vip/tutorials/chatgpt-dot-apple-watch)
 - 12-17 [Codex 桌面版默认改成「Approve for me」，自动审核不占 ChatGPT 用量](https://prodclub.vip/tutorials/codex-approve-for-me-default)
 - 12-16 [dot 的邮箱开始向 ChatGPT Plus 推送，还能替你给别人发邮件](https://prodclub.vip/tutorials/chatgpt-dot-email-plus-rollout)
 - 12-15 [ChatGPT Skydive 开始推送：Pro 用户可在 Mac 上用语音或文字操作电脑](https://prodclub.vip/tutorials/chatgpt-skydive-pro-mac-rollout)
 - 12-15 [Chat 和 Work 开始合并推送：Plus、Pro 分批开放](https://prodclub.vip/tutorials/chat-work-unified-plus-pro-rollout)
-- 12-14 [GPT-6.3 Astra 的 3 倍用量是永久额度](https://prodclub.vip/tutorials/gpt-6-3-astra-3x-usage-permanent)
 
 ---
 
