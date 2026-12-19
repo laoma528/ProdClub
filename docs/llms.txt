@@ -156,3 +156,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 苹果和网页各订一份会重复扣费吗？换付款渠道先取消、等到期](https://prodclub.vip/tutorials/chatgpt-duplicate-subscription-channels): 跨渠道重复订阅判断：订阅归购买平台管，换渠道先取消等到期，苹果扣费失败陷阱，双份订阅不自动退款
 - [ChatGPT 语音能边看边聊了：GPT-Live-1.2 成 Plus、Pro 默认模型，手机可开实时视频和屏幕共享](https://prodclub.vip/tutorials/chatgpt-live-video-screen-sharing): GPT-Live-1.2 成 Plus、Pro 默认语音模型，iOS/Android 实时视频与屏幕共享，新增 15 个声音含普通话，Free、Go 用 Quip 版
 - [ChatGPT 账号邮箱能换吗？先看你的账号有没有入口，订阅别指望搬到新号](https://prodclub.vip/tutorials/chatgpt-change-account-email): 换邮箱判断：能改的账号才改、先看入口，订阅别指望搬到新号；改完旧第三方登录可能失效，两步验证绑登录方式，下单邮箱与登录邮箱是两回事
+- [ChatGPT Skydive 上了 Windows，Plus（欧洲经济区、英国、瑞士以外）每周免费试用 1 小时到 2027 年 1 月 2 日](https://prodclub.vip/tutorials/chatgpt-skydive-windows-plus-free-hour): ChatGPT Skydive 上 Windows，欧洲经济区、英国、瑞士以外 Plus 每周免费试用 1 小时至 2027-01-02，不占 Codex 额度
