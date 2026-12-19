@@ -1397,6 +1397,19 @@
     max-width: 290px;
     margin: 20px 0 14px;
   }
+  .footer-social {
+    display: flex;
+    gap: 14px;
+    margin-top: 4px;
+  }
+  .footer-social a {
+    color: #aab8ae;
+    display: inline-flex;
+    transition: color .2s ease;
+  }
+  .footer-social a:hover {
+    color: #fff;
+  }
   .footer-column {
     display: flex;
     flex-direction: column;
