@@ -8,7 +8,7 @@ from runpy import run_path
 import subprocess
 import sys
 import time
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
@@ -100,6 +100,49 @@ def verify_live_articles(articles):
             raise ValueError(f"Published canonical or editorial content differs from Git: {url}")
 
 
+def submit_baidu(urls):
+    """Push only this run's changed article URLs to Baidu; never fail the workflow."""
+    if not urls:
+        return
+    token = os.environ.get("BAIDU_PUSH_TOKEN", "").strip()
+    if not token:
+        print("Baidu push skipped: BAIDU_PUSH_TOKEN secret is not set.", flush=True)
+        return
+    query = urlencode({"site": "https://prodclub.vip", "token": token})
+    request = Request(
+        f"http://data.zz.baidu.com/urls?{query}",
+        data="\n".join(urls).encode("utf-8"),
+        headers={"Content-Type": "text/plain"},
+        method="POST",
+    )
+    try:
+        with urlopen(request, timeout=20) as response:
+            result = json.load(response)
+    except HTTPError as error:
+        detail = ""
+        try:
+            body = json.loads(error.read().decode("utf-8"))
+            detail = f" error={body.get('error')} message={body.get('message')}"
+        except (OSError, ValueError):
+            pass
+        print(f"Baidu push failed: HTTP {error.code}{detail}", file=sys.stderr, flush=True)
+        return
+    except (OSError, ValueError) as error:
+        print(f"Baidu push failed: {type(error).__name__}: {error}", file=sys.stderr, flush=True)
+        return
+    print(json.dumps({
+        "baidu_success": result.get("success"),
+        "baidu_remain": result.get("remain"),
+        "baidu_not_same_site": len(result.get("not_same_site") or []),
+        "baidu_not_valid": len(result.get("not_valid") or []),
+    }), flush=True)
+    if not result.get("success"):
+        print(
+            f"Baidu push accepted no URLs: error={result.get('error')} message={result.get('message')}",
+            file=sys.stderr, flush=True,
+        )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--plan", metavar="BASE", help="Show changed tutorial URLs without outbound requests.")
@@ -130,7 +173,9 @@ def main():
                 raise
             time.sleep(10)
     assert_production_head(head)
-    return subprocess.run([sys.executable, str(SCRIPT), *articles], cwd=ROOT).returncode
+    indexnow_code = subprocess.run([sys.executable, str(SCRIPT), *articles], cwd=ROOT).returncode
+    submit_baidu(list(articles))
+    return indexnow_code
 
 
 if __name__ == "__main__":
