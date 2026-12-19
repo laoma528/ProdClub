@@ -28,4 +28,5 @@ jobs:
       - name: Verify production and submit changed articles
         env:
           GH_TOKEN: ${{ github.token }}
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
         run: python scripts/seo-geo/indexnow-after-deploy.py
