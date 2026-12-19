@@ -27,7 +27,7 @@ PUBLIC_ROOT_FILES = {
     "scripts/check-public-files.py", "scripts/check-referral-links.py",
     "scripts/seo-geo/submit-indexnow.py",
     "scripts/seo-geo/indexnow-after-deploy.py",
-    "scripts/update-content-dates.py",
+    "scripts/update-content-dates.py", "scripts/sync-footer.py",
 }
 REQUIRED_PUBLIC_FILES = {
     MANIFEST, ".gitignore", ".gitattributes", "README.md", "docs/index.html",
