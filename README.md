@@ -18,11 +18,11 @@
 
 ## 最近更新
 
+- 12-20 [ChatGPT 和 Codex 2027 年 1 月 15 日起不再支持 Intel Mac](https://prodclub.vip/tutorials/chatgpt-codex-intel-mac-support-ends)
+- 12-20 [ChatGPT 上线 Marketing 插件：品牌资料先存进一个 Space](https://prodclub.vip/tutorials/chatgpt-for-marketing-plugin)
 - 12-19 [OpenAI 再发用量重置：北京时间 12 月 20 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-19)
 - 12-19 [ChatGPT Skydive 上了 Windows，Plus 每周免费试用 1 小时到 2027 年 1 月 2 日](https://prodclub.vip/tutorials/chatgpt-skydive-windows-plus-free-hour)
 - 12-19 [ChatGPT 语音能边看边聊了：GPT-Live-1.2 成 Plus、Pro 默认模型，手机可开实时视频和屏幕共享](https://prodclub.vip/tutorials/chatgpt-live-video-screen-sharing)
-- 12-18 [ChatGPT dot 上了 Apple Watch：Plus、Pro 可在手表上回消息、打语音电话](https://prodclub.vip/tutorials/chatgpt-dot-apple-watch)
-- 12-17 [Codex 桌面版默认改成「Approve for me」，自动审核不占 ChatGPT 用量](https://prodclub.vip/tutorials/codex-approve-for-me-default)
 
 ---
 
