@@ -160,3 +160,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [OpenAI 再发用量重置：太平洋时间 12 月 19 日下午 4 点前落地，北京时间 12 月 20 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-19): OpenAI 再发用量重置，太平洋时间 12 月 19 日下午 4 点前、北京时间 12 月 20 日早上 8 点前落地，原帖未写适用档位与形式
 - [ChatGPT 和 Codex 2027 年 1 月 15 日起不再支持 Intel Mac，已装的不会被禁用](https://prodclub.vip/tutorials/chatgpt-codex-intel-mac-support-ends): ChatGPT 和 Codex 2027 年 1 月 15 日起终止 Intel Mac 官方支持，已装版本不会被禁用
 - [ChatGPT 上线 Marketing 插件：连上常用营销工具，品牌资料先存进一个 Space](https://prodclub.vip/tutorials/chatgpt-for-marketing-plugin): ChatGPT 上线 Marketing 插件，连接营销工具、品牌资料存入 Space，官方未公布具体档位名单
+- [ChatGPT 记忆记错了怎么办？删对话删不掉，先分清保存的记忆和聊天历史](https://prodclub.vip/tutorials/chatgpt-memory-wrong-how-to-fix): 记忆记错判断：保存的记忆与引用聊天历史分层处置，删对话不自动删保存记忆，摘要不含全部，开关按怕什么选
