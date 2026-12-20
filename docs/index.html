@@ -155,7 +155,7 @@
   </dialog>
 
 <script>
-(function(){var el=document.querySelector('[data-count-target]');if(!el)return;var target=+el.getAttribute('data-count-target');function fmt(n){return n.toLocaleString('en-US')+'+';}if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){el.textContent=fmt(target);return;}var done=false;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1200,1);var ep=Math.min(p/(1200/2200),1); var eased=1-Math.pow(1-ep,3);el.textContent=fmt(Math.round(target*eased));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}});},{threshold:.4});io.observe(el);})();
+(function(){var el=document.querySelector('[data-count-target]');if(!el)return;var target=+el.getAttribute('data-count-target');function fmt(n){return n.toLocaleString('en-US')+'+';}if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){el.textContent=fmt(target);return;}var done=false;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1200,1);var eased=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(target*eased));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}});},{threshold:.4});io.observe(el);})();
 </script>
 <script>
 (function(){
