@@ -108,9 +108,10 @@ def submit_baidu(urls):
     if not token:
         print("Baidu push skipped: BAIDU_PUSH_TOKEN secret is not set.", flush=True)
         return
-    query = urlencode({"site": "https://prodclub.vip", "token": token})
+    # Baidu rejects a percent-encoded site value with "site init fail";
+    # its documented interface takes site=https://prodclub.vip verbatim.
     request = Request(
-        f"http://data.zz.baidu.com/urls?{query}",
+        f"http://data.zz.baidu.com/urls?site=https://prodclub.vip&token={token}",
         data="\n".join(urls).encode("utf-8"),
         headers={"Content-Type": "text/plain"},
         method="POST",
@@ -143,6 +144,25 @@ def submit_baidu(urls):
         )
 
 
+def baidu_repush_urls(head):
+    """One-off Baidu re-push list from `Baidu-Push: <url>` lines in the head commit message.
+
+    Only prodclub.vip tutorial URLs are accepted, deduplicated in order.
+    """
+    message = git("log", "-1", "--format=%B", head)
+    urls = []
+    for line in message.splitlines():
+        if not line.startswith("Baidu-Push:"):
+            continue
+        url = line.removeprefix("Baidu-Push:").strip()
+        parts = urlsplit(url)
+        if (parts.scheme == "https" and parts.netloc == "prodclub.vip"
+                and parts.path.startswith("/tutorials/") and len(parts.path) > len("/tutorials/")
+                and not parts.query and not parts.fragment and url not in urls):
+            urls.append(url)
+    return urls
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--plan", metavar="BASE", help="Show changed tutorial URLs without outbound requests.")
@@ -159,8 +179,11 @@ def main():
     runs = github(f"actions/workflows/{WORKFLOW}/runs?{query}")["workflow_runs"]
     base = runs[0]["head_sha"] if runs else INITIAL_BASE
     articles = changed_articles(base, head)
-    print(json.dumps({"base": base, "production_commit": head, "urlList": list(articles)}), flush=True)
+    repush = baidu_repush_urls(head)
+    print(json.dumps({"base": base, "production_commit": head, "urlList": list(articles),
+                      "baiduRepush": repush}), flush=True)
     if not articles:
+        submit_baidu(repush)
         return 0
 
     wait_for_deployment(head)
@@ -174,7 +197,7 @@ def main():
             time.sleep(10)
     assert_production_head(head)
     indexnow_code = subprocess.run([sys.executable, str(SCRIPT), *articles], cwd=ROOT).returncode
-    submit_baidu(list(articles))
+    submit_baidu(list(articles) + [url for url in repush if url not in articles])
     return indexnow_code
 
 
