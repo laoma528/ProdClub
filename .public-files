@@ -213,3 +213,6 @@ scripts/sync-footer.py
 docs/tutorials/chatgpt-codex-intel-mac-support-ends.html
 docs/tutorials/chatgpt-for-marketing-plugin.html
 docs/tutorials/chatgpt-memory-wrong-how-to-fix.html
+scripts/build-includes.py
+partials/footer.html
+partials/header.html

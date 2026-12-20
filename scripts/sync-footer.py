@@ -1,26 +1,10 @@
 #!/usr/bin/env python3
-"""以首页 docs/index.html 的页脚为唯一标准，同步到全站所有页面。
-改页脚只改首页，然后运行本脚本；--check 只报告不一致的页面，不写入。"""
-import glob, re, sys
-FOOTER = re.compile(r'<footer class="site-footer">.*?</footer>', re.S)
-home = open('docs/index.html').read()
-m = FOOTER.search(home)
-if not m:
-    sys.exit('首页未找到页脚')
-standard = m.group(0)
-check = '--check' in sys.argv
-changed = []
-for f in sorted(glob.glob('docs/**/*.html', recursive=True)):
-    if f == 'docs/index.html':
-        continue
-    t = open(f).read()
-    if not FOOTER.search(t):
-        print('无页脚:', f); continue
-    t2 = FOOTER.sub(lambda _: standard, t, count=1)
-    if t2 != t:
-        changed.append(f)
-        if not check:
-            open(f, 'w').write(t2)
-print(('不一致' if check else '已同步'), len(changed), '页')
-for f in changed:
-    print(' ', f)
+"""已退役：页脚/头部改为构建时注入。
+
+改页脚请直接编辑 partials/footer.html，改头部编辑 partials/header.html，
+部署时 scripts/build-includes.py 会把占位符展开到全站页面，无需再同步副本。
+"""
+import sys
+
+print(__doc__.strip())
+sys.exit(0)

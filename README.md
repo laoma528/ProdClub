@@ -4,7 +4,7 @@
 
 正式官网：[prodclub.vip](https://prodclub.vip/)。发布配置应连接本仓库的 `codex/prodclub-vip` 分支，由 Cloudflare Pages 发布 `docs/`；检查通过并确认部署来源后，再推送官网更新。
 
-本地预览：`python -m http.server 8766 --bind 127.0.0.1 --directory docs`
+本地预览：先运行 `python scripts/build-includes.py` 展开页脚/头部占位符，再 `python -m http.server 8766 --bind 127.0.0.1 --directory docs`；预览后用 git 还原 `docs/`。页脚/头部单一源文件在 `partials/footer.html`、`partials/header.html`，页面中只留 `<!-- @include footer -->` / `<!-- @include header -->` 占位符（首页与教程页头部用 `variant="home"` / `variant="tutorials"`），改一处全站生效。
 
 HTML、本地CSS、原生JavaScript；无构建依赖。品牌站使用 Cloudflare Pages 自动发布，生产分支为 `codex/prodclub-vip`，输出目录为 `docs/`。购买与交付入口：https://prodclub.ai/r/NJJU47?src=pcvip
 
@@ -20,7 +20,7 @@ HTML、本地CSS、原生JavaScript；无构建依赖。品牌站使用 Cloudfla
 
 `docs/assets/analytics.js` 接收本地点击事件；发送规范页面地址前去掉查询参数与片段，不发送 Session、密码、邮箱或订单资料。相关说明见隐私页。
 
-Cloudflare 构建命令为 `python scripts/check-public-files.py --revision HEAD && python scripts/check-referral-links.py`，检查失败时停止发布；非生产分支暂不自动部署。正式网址采用 Cloudflare 的无扩展名路径，本地预览仍可通过对应 `.html` 文件访问。
+Cloudflare 构建命令为 `python scripts/build-includes.py && python scripts/check-public-files.py --revision HEAD && python scripts/check-referral-links.py`，检查失败时停止发布；非生产分支暂不自动部署。正式网址采用 Cloudflare 的无扩展名路径，本地预览仍可通过对应 `.html` 文件访问。
 
 IndexNow 使用为品牌站新生成的独立公开验证密钥，不复用旧站密钥。先发布验证文件，确认其 URL 可直接访问，再校验和提交 sitemap 中的规范网址；以下是操作命令，不代表已经完成提交：
 

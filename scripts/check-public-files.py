@@ -28,6 +28,7 @@ PUBLIC_ROOT_FILES = {
     "scripts/seo-geo/submit-indexnow.py",
     "scripts/seo-geo/indexnow-after-deploy.py",
     "scripts/update-content-dates.py", "scripts/sync-footer.py",
+    "scripts/build-includes.py", "partials/footer.html", "partials/header.html",
 }
 REQUIRED_PUBLIC_FILES = {
     MANIFEST, ".gitignore", ".gitattributes", "README.md", "docs/index.html",
