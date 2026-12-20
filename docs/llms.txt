@@ -158,3 +158,5 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 账号邮箱能换吗？先看你的账号有没有入口，订阅别指望搬到新号](https://prodclub.vip/tutorials/chatgpt-change-account-email): 换邮箱判断：能改的账号才改、先看入口，订阅别指望搬到新号；改完旧第三方登录可能失效，两步验证绑登录方式，下单邮箱与登录邮箱是两回事
 - [ChatGPT Skydive 上了 Windows，Plus（欧洲经济区、英国、瑞士以外）每周免费试用 1 小时到 2027 年 1 月 2 日](https://prodclub.vip/tutorials/chatgpt-skydive-windows-plus-free-hour): ChatGPT Skydive 上 Windows，欧洲经济区、英国、瑞士以外 Plus 每周免费试用 1 小时至 2027-01-02，不占 Codex 额度
 - [OpenAI 再发用量重置：太平洋时间 12 月 19 日下午 4 点前落地，北京时间 12 月 20 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-19): OpenAI 再发用量重置，太平洋时间 12 月 19 日下午 4 点前、北京时间 12 月 20 日早上 8 点前落地，原帖未写适用档位与形式
+- [ChatGPT 和 Codex 2027 年 1 月 15 日起不再支持 Intel Mac，已装的不会被禁用](https://prodclub.vip/tutorials/chatgpt-codex-intel-mac-support-ends): ChatGPT 和 Codex 2027 年 1 月 15 日起终止 Intel Mac 官方支持，已装版本不会被禁用
+- [ChatGPT 上线 Marketing 插件：连上常用营销工具，品牌资料先存进一个 Space](https://prodclub.vip/tutorials/chatgpt-for-marketing-plugin): ChatGPT 上线 Marketing 插件，连接营销工具、品牌资料存入 Space，官方未公布具体档位名单
