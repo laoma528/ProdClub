@@ -217,3 +217,4 @@ scripts/build-includes.py
 partials/footer.html
 partials/header.html
 docs/tutorials/chatgpt-shared-conversation-links.html
+docs/tutorials/openai-voyager-gpt-ada.html

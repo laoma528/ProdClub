@@ -162,3 +162,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 上线 Marketing 插件：连上常用营销工具，品牌资料先存进一个 Space](https://prodclub.vip/tutorials/chatgpt-for-marketing-plugin): ChatGPT 上线 Marketing 插件，连接营销工具、品牌资料存入 Space，官方未公布具体档位名单
 - [ChatGPT 记忆记错了怎么办？删对话删不掉，先分清保存的记忆和聊天历史](https://prodclub.vip/tutorials/chatgpt-memory-wrong-how-to-fix): 记忆记错判断：保存的记忆与引用聊天历史分层处置，删对话不自动删保存记忆，摘要不含全部，开关按怕什么选
 - [ChatGPT 分享对话链接安全吗？拿到链接的人都能看，删链接也收不回副本](https://prodclub.vip/tutorials/chatgpt-shared-conversation-links): 分享链接判断：个人链接拿到就能看、能转发、不过期且为快照，工作区链接限成员但可含后续消息，删链接收不回副本
+- [OpenAI 发布 GPT-Ada：先给选定的企业和研究机构，Plus / Pro 还没列入](https://prodclub.vip/tutorials/openai-voyager-gpt-ada): OpenAI 发布 GPT-Ada，先面向选定的企业和研究机构，Plus / Pro 未列入首批
