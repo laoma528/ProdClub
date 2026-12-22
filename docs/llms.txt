@@ -164,3 +164,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 分享对话链接安全吗？拿到链接的人都能看，删链接也收不回副本](https://prodclub.vip/tutorials/chatgpt-shared-conversation-links): 分享链接判断：个人链接拿到就能看、能转发、不过期且为快照，工作区链接限成员但可含后续消息，删链接收不回副本
 - [OpenAI 发布 GPT-Ada：先给选定的企业和研究机构，Plus / Pro 还没列入](https://prodclub.vip/tutorials/openai-voyager-gpt-ada): OpenAI 发布 GPT-Ada，先面向选定的企业和研究机构，Plus / Pro 未列入首批
 - [Claude Opus 5.6 与 Sonnet 5.6 上线：付费计划可用，免费版默认换成 Sonnet 5.6](https://prodclub.vip/tutorials/claude-opus-5-6-sonnet-5-6): Claude Opus 5.6 与 Sonnet 5.6 上线，免费版默认换成 Sonnet 5.6，假期用量最高翻倍
+- [ChatGPT 聊天记录归档和删除有什么区别？归档只是收起，删除找不回来](https://prodclub.vip/tutorials/chatgpt-archive-vs-delete-chats): 归档与删除判断：归档只是收起、仍可搜索可恢复，删除永久不可恢复；全部删除含项目对话，文件、保存记忆、连接应用数据逐层处理
