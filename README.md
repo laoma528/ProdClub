@@ -18,11 +18,11 @@
 
 ## 最近更新
 
+- 12-22 [Google Antigravity 移动端上线：Android 与 iOS 都能管 agent，免费和付费个人计划可用](https://prodclub.vip/tutorials/google-antigravity-mobile-android-ios)
 - 12-22 [Claude Opus 5.6 与 Sonnet 5.6 上线：付费计划可用，免费版默认换成 Sonnet 5.6](https://prodclub.vip/tutorials/claude-opus-5-6-sonnet-5-6)
 - 12-21 [OpenAI 发布 GPT-Ada：先给选定的企业和研究机构，Plus / Pro 还没列入](https://prodclub.vip/tutorials/openai-voyager-gpt-ada)
 - 12-20 [ChatGPT 和 Codex 2027 年 1 月 15 日起不再支持 Intel Mac](https://prodclub.vip/tutorials/chatgpt-codex-intel-mac-support-ends)
 - 12-20 [ChatGPT 上线 Marketing 插件：品牌资料先存进一个 Space](https://prodclub.vip/tutorials/chatgpt-for-marketing-plugin)
-- 12-19 [OpenAI 再发用量重置：北京时间 12 月 20 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-19)
 
 ---
 
