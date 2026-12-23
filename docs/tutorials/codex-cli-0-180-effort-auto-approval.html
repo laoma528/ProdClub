@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查｜ProdClub品牌官网</title>
+<meta name="description" content="OpenAI 12 月 23 日发布 Codex CLI 0.180.0 稳定版。codex exec 和 codex review 新增 --effort 设置推理强度，符合条件的 workspace-write 会话默认自动审批审查，长时间 MCP 任务可以在终端里看实时进度。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查｜ProdClub品牌官网">
+  <meta property="og:description" content="OpenAI 12 月 23 日发布 Codex CLI 0.180.0 稳定版。codex exec 和 codex review 新增 --effort 设置推理强度，符合条件的 workspace-write 会话默认自动审批审查，长时间 MCP 任务可以在终端里看实时进度。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查","item":"https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval"}]},{"@context":"https://schema.org","@type":"Article","headline":"Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查","inLanguage":"zh-CN","datePublished":"2026-12-23","mainEntityOfPage":"https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=d491a2a0199b"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <!-- @include header -->
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查</p>
+<h1>Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查</h1>
+<p class="lead">Codex CLI 0.180.0 稳定版发布，命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB UPDATE</span><a href="#what">发生了什么</a><a href="#when">发布与生效时间</a><a href="#who">影响谁</a><a href="#rollout">是不是分批开放</a><a href="#next-steps">接下来可以做什么</a></aside><div class="article">
+<section class="section" id="what"><h2>发生了什么</h2>
+<p>OpenAI 发布了 Codex CLI 0.180.0 稳定版。这次改动主要在命令行和终端界面里，公告里没有提到模型、价格或额度变化。</p>
+<p>几个和日常使用关系比较大的变化：</p>
+<ul>
+<li>`codex exec` 和 `codex review` 新增 `--effort`，可以在命令里直接设置推理强度。本地运行还支持 `--verbosity` 和 `--reasoning-summary`。</li>
+<li>本地 `codex exec` 可以直接控制 service tier、审批 reviewer、网页搜索和记忆读取，不用每次改配置。</li>
+<li>符合条件的 `workspace-write` 会话现在默认走自动审批。自己明确选过的 reviewer 和管理策略仍然优先，公告写明会尊重这两项设置。</li>
+<li>长时间运行的 MCP 任务可以跟到完成，终端界面和 `codex exec` 里都能看实时进度。</li>
+<li>一轮任务还在运行时，可以新建会话、按名字或 ID 恢复旧 thread，或者打开设置。</li>
+<li>分屏视图里可以从任一对话打开文件链接：本地文档和媒体用桌面应用打开，源码位置留在侧边栏。</li>
+</ul>
+<p>修复里有两条值得留意：`/export` 在对话历史只加载了一部分时会静默漏掉消息，这次修了；自动上下文压缩现在会把待发送的提示文本算进去，减少上下文溢出。另外，Linux 沙箱在符号链接和 bind mount 上的权限执行也做了修正。</p></section>
+<section class="section" id="when"><h2>官方发布日期与实际开放时间</h2>
+<ul>
+<li>发布日期：2026 年 12 月 23 日，GitHub Release 发布时间 01:47 UTC。这是稳定版，不是 alpha 预发布。</li>
+<li>开放方式：公告里没有写分批开放，也没有写计划限制。更新到 0.180.0 后就能用上面这些命令行参数；自动审批审查的默认只对符合条件的会话生效。</li>
+<li>公告里没有提到 ChatGPT Plus、Pro 等订阅档位的变化，也没有提到额度变化。</li>
+</ul></section>
+<section class="section" id="who"><h2>影响谁</h2>
+<p>用 Codex CLI 跑脚本、批量任务或代码审查的人，`--effort` 的用处比较直接：同一个命令换个参数就能调推理强度，不用改配置文件。跑长 MCP 任务的人也能在终端里看到进度，不用猜它是不是卡住了。</p>
+<p>需要留意的是默认自动审批审查。符合条件的 `workspace-write` 会话升级后默认自动审批审查，如果你习惯每次自己确认，升级后先检查自己的 reviewer 设置有没有被明确写死；公告说明确选过的 reviewer 和管理策略会被尊重，没写明的就会走新默认。</p>
+<p>只用 ChatGPT 网页版、不碰 Codex CLI 的人，这次更新基本用不上。</p></section>
+<section class="section" id="rollout"><h2>是不是分批开放</h2>
+<p>公告里没有提到分批开放。0.180.0 是公开的稳定版 Release，更新后即可使用；自动审批只对符合条件的 `workspace-write` 会话默认生效，公告没有列出「符合条件」的具体判定细节。</p></section>
+<section class="section" id="next-steps"><h2>读者接下来可以做什么</h2>
+<ul>
+<li>用 Codex CLI 的人：更新到 0.180.0，先确认版本，再试 `--effort` 这类新参数，具体取值先看 `codex exec --help`。</li>
+<li>习惯手动确认审批的人：升级后检查 reviewer 设置，确认默认自动审批审查符合自己的预期。</li>
+<li>不用 CLI 的人：不用做任何事，这次没有模型和额度变化。</li>
+</ul>
+<p>档位对比见<a href="/tutorials/plus-vs-pro">Plus 和 Pro 怎么选</a>。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-codex-cli-0-180-effort-auto-approval">前往充值站开通 Plus / Pro <span aria-hidden="true">↗</span></a></p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p></section>
+<section class="section" id="source"><h2>信息来源</h2>
+<p>OpenAI Codex GitHub Release 0.180.0（2026 年 12 月 23 日 01:47 UTC 发布）：https://github.com/openai/codex/releases/tag/rust-v0.180.0 。核验日期：2026 年 12 月 23 日。</p></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+</div>
+</div>
+</main>
+
+  <!-- @include footer -->
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
