@@ -16,7 +16,7 @@
 
 </div>
 
-## 最近更新
+## 最新动态
 
 - 12-23 [Claude 的 Artifacts 能用摄像头和麦克风了：所有计划可用，每个 Artifact 先单独问你](https://prodclub.vip/tutorials/claude-artifacts-camera-microphone)
 - 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
