@@ -18,11 +18,11 @@
 
 ## 最近更新
 
+- 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
 - 12-23 [Claude 能保存网站登录、替你登录了：Pro、Max、Ultra 美国 beta，默认每次都要你批准](https://prodclub.vip/tutorials/claude-saved-logins-sign-in-beta)
 - 12-23 [Claude 项目之间能互发消息了：Pro、Max、Ultra beta，第一次发送要你批准](https://prodclub.vip/tutorials/claude-projects-message-each-other-beta)
 - 12-22 [Google Antigravity 移动端上线：Android 与 iOS 都能管 agent，免费和付费个人计划可用](https://prodclub.vip/tutorials/google-antigravity-mobile-android-ios)
 - 12-22 [Claude Opus 5.6 与 Sonnet 5.6 上线：付费计划可用，免费版默认换成 Sonnet 5.6](https://prodclub.vip/tutorials/claude-opus-5-6-sonnet-5-6)
-- 12-21 [OpenAI 发布 GPT-Ada：先给选定的企业和研究机构，Plus / Pro 还没列入](https://prodclub.vip/tutorials/openai-voyager-gpt-ada)
 
 ---
 
