@@ -167,3 +167,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 聊天记录归档和删除有什么区别？归档只是收起，删除找不回来](https://prodclub.vip/tutorials/chatgpt-archive-vs-delete-chats): 归档与删除判断：归档只是收起、仍可搜索可恢复，删除永久不可恢复；全部删除含项目对话，文件、保存记忆、连接应用数据逐层处理
 - [ChatGPT 和 Claude 生成的内容能商用吗？能用，不等于有版权、更不等于不侵权](https://prodclub.vip/tutorials/ai-generated-content-commercial-use): 生成内容商用判断：条款转让输出权利（如有），版权可能不存在，侵权自担，国内发布按规则标识
 - [Google Antigravity 移动端上线：Android 与 iOS 都能管 agent，免费和付费个人计划可用](https://prodclub.vip/tutorials/google-antigravity-mobile-android-ios): Google Antigravity 移动端上线，Android 与 iOS 都能管 agent，免费和付费个人计划可用
+- [Claude 项目之间能互发消息了：Pro、Max、Ultra beta，第一次发送要你批准](https://prodclub.vip/tutorials/claude-projects-message-each-other-beta): Claude 项目互发消息 beta 上线，Pro、Max、Ultra 可用，第一次发送要批准
