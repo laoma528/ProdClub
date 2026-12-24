@@ -18,11 +18,11 @@
 
 ## 最新动态
 
+- 12-24 [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation)
+- 12-24 [Grok Bot 进了 iMessage，周额度翻倍到 1 月 4 日：还能主动找活、打电话、盯网页](https://prodclub.vip/tutorials/grok-bot-imessage-double-weekly-limits)
 - 12-23 [Claude 的 Artifacts 能用摄像头和麦克风了：所有计划可用，每个 Artifact 先单独问你](https://prodclub.vip/tutorials/claude-artifacts-camera-microphone)
 - 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
 - 12-23 [Claude 能保存网站登录、替你登录了：Pro、Max、Ultra 美国 beta，默认每次都要你批准](https://prodclub.vip/tutorials/claude-saved-logins-sign-in-beta)
-- 12-23 [Claude 项目之间能互发消息了：Pro、Max、Ultra beta，第一次发送要你批准](https://prodclub.vip/tutorials/claude-projects-message-each-other-beta)
-- 12-22 [Google Antigravity 移动端上线：Android 与 iOS 都能管 agent，免费和付费个人计划可用](https://prodclub.vip/tutorials/google-antigravity-mobile-android-ios)
 
 ---
 
