@@ -171,3 +171,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Claude 能保存网站登录、替你登录了：Pro、Max、Ultra 美国 beta，默认每次都要你批准](https://prodclub.vip/tutorials/claude-saved-logins-sign-in-beta): Claude 保存登录 beta 上线，美国 Pro、Max、Ultra 可用，默认每次 passkey 批准
 - [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval): Codex CLI 0.180.0 发布，--effort 设推理强度，符合条件的 workspace-write 默认自动审批审查
 - [Claude 的 Artifacts 能用摄像头和麦克风了：所有计划可用，每个 Artifact 先单独问你](https://prodclub.vip/tutorials/claude-artifacts-camera-microphone): Claude Artifacts 可用摄像头和麦克风，所有计划可用，每个 Artifact 先单独征求同意
+- [Grok Bot 进了 iMessage，周额度翻倍到 1 月 4 日：还能主动找活、打电话、盯网页](https://prodclub.vip/tutorials/grok-bot-imessage-double-weekly-limits): Grok Bot 进 iMessage，周额度翻倍到 2027 年 1 月 4 日，新增主动找活、打电话、盯网页
