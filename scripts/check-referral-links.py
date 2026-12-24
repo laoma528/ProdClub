@@ -165,9 +165,9 @@ if __name__ == "__main__" and sys.argv[1:] == ["--links-sitemap"]:
 
 allowed = "https://prodclub.ai/r/NJJU47?src=pcvip"
 plan_urls = {
-    "plan-plus": "https://prodclub.ai/offers/chatgpt-plus-1m?pc=NJJU47&src=pcvip",
-    "plan-pro100": "https://prodclub.ai/offers/chatgpt-pro-10x-1m?pc=NJJU47&src=pcvip",
-    "plan-pro200": "https://prodclub.ai/offers/chatgpt-pro-20x-1m?pc=NJJU47&src=pcvip",
+    "plan-plus": "https://prodclub.ai/offers/chatgpt-plus-1m?src=pcvip&pc=NJJU47",
+    "plan-pro100": "https://prodclub.ai/offers/chatgpt-pro-10x-1m?src=pcvip&pc=NJJU47",
+    "plan-pro200": "https://prodclub.ai/offers/chatgpt-pro-20x-1m?src=pcvip&pc=NJJU47",
 }
 index = root / "docs" / "index.html"
 seen = []
