@@ -18,11 +18,11 @@
 
 ## 最新动态
 
+- 12-26 [OpenAI 再发用量重置：太平洋时间 12 月 25 日下午 1 点前落地，北京时间 12 月 26 日早上 5 点前](https://prodclub.vip/tutorials/usage-reset-dec-25)
 - 12-24 [Claude 小组件能上 iPhone 锁屏了：控制中心和操作按钮也能跑它的主操作](https://prodclub.vip/tutorials/claude-widgets-lock-screen-action-button)
 - 12-24 [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation)
 - 12-24 [Grok Bot 进了 iMessage，周额度翻倍到 1 月 4 日：还能主动找活、打电话、盯网页](https://prodclub.vip/tutorials/grok-bot-imessage-double-weekly-limits)
 - 12-23 [Claude 的 Artifacts 能用摄像头和麦克风了：所有计划可用，每个 Artifact 先单独问你](https://prodclub.vip/tutorials/claude-artifacts-camera-microphone)
-- 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
 
 ---
 
