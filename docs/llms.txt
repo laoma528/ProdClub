@@ -175,3 +175,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation): ChatGPT 和 Codex 文字生成声音，付费计划网页桌面端全球开放，API 还没有
 - [ChatGPT 上传文件安全吗？会不会被拿去训练，删对话后文件还在吗](https://prodclub.vip/tutorials/chatgpt-uploaded-files-safety): 上传文件隐私判断：个人版默认可能用于改进模型、关开关只管新对话，删对话不等于删资料库副本
 - [Claude 小组件能上 iPhone 锁屏了：控制中心和操作按钮也能跑它的主操作](https://prodclub.vip/tutorials/claude-widgets-lock-screen-action-button): Claude 小组件能上 iPhone 锁屏，控制中心和操作按钮可运行主操作，beta 面向 Pro、Max、Ultra
+- [ChatGPT 数据导出能备份什么？导出包不是账号搬家，删号前先下载核对](https://prodclub.vip/tutorials/chatgpt-data-export-what-it-covers): ChatGPT 数据导出判断：导出包是副本不是账号搬家，不恢复侧边栏与记忆，已删对话救不回，最多等 7 天、链接 24 小时过期
