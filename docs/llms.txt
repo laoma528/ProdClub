@@ -178,3 +178,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 数据导出能备份什么？导出包不是账号搬家，删号前先下载核对](https://prodclub.vip/tutorials/chatgpt-data-export-what-it-covers): ChatGPT 数据导出判断：导出包是副本不是账号搬家，不恢复侧边栏与记忆，已删对话救不回，最多等 7 天、链接 24 小时过期
 - [OpenAI 再发用量重置：太平洋时间 12 月 25 日下午 1 点前落地，北京时间 12 月 26 日早上 5 点前](https://prodclub.vip/tutorials/usage-reset-dec-25): OpenAI 再发用量重置，北京时间 12 月 26 日早上 5 点前落地，原帖未写适用档位
 - [OpenAI 第二轮用量重置：太平洋时间 12 月 26 日下午 4 点前落地，北京时间 12 月 27 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-26): OpenAI 第二轮用量重置，北京时间 12 月 27 日早上 8 点前落地，上一轮已基本传播完
+- [ChatGPT 找回密码邮件一直不来？先看你当初是怎么登录的](https://prodclub.vip/tutorials/chatgpt-sign-in-method-reset): 登录方式判断：第三方登录且未添加 OpenAI 密码的账号没有密码可重置，补密码看设置入口，两步验证绑定登录方式
