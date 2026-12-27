@@ -181,3 +181,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 找回密码邮件一直不来？先看你当初是怎么登录的](https://prodclub.vip/tutorials/chatgpt-sign-in-method-reset): 登录方式判断：第三方登录且未添加 OpenAI 密码的账号没有密码可重置，补密码看设置入口，两步验证绑定登录方式
 
 - [ChatGPT 项目值得建吗？长期任务建、一次性问题别建，共享前先看记忆边界](https://prodclub.vip/tutorials/chatgpt-projects-when-worth-it): 项目判断：长期任务加固定资料才建，文件上限按套餐，共享自动仅限项目记忆且不可逆
+- [OpenAI 第三轮用量重置：太平洋时间 12 月 27 日下午 4 点前落地，北京时间 12 月 28 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-27): OpenAI 第三轮用量重置，北京时间 12 月 28 日早上 8 点前落地，原帖未写下一轮适用档位
