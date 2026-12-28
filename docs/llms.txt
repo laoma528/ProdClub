@@ -55,7 +55,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Plus、Pro 与 Team / Business 怎么选？团队版区别与避坑](https://prodclub.vip/tutorials/team-vs-plus): Plus、Pro 与 Team / Business 团队版的区别与团队采购避坑
 - [OpenAI API 充值和 ChatGPT Plus / Pro 订阅怎么选？费用测算与对比](https://prodclub.vip/tutorials/api-vs-plus): API 按量与 Plus / Pro 包月订阅的费用测算与选型对比
 - [ChatGPT Plus 多少钱一个月？Plus / Pro 官方价格与结算说明](https://prodclub.vip/tutorials/chatgpt-price): Plus 与 Pro 官方价格对照与人民币结算说明
-- [2026 年国内怎么开 ChatGPT Plus？四种方法和代充怎么选](https://prodclub.vip/tutorials/chatgpt-plus-china): 国内开通 Plus 的四种方法对比与代充选择
+- [2027 年国内怎么开 ChatGPT Plus？四种方法真实成本、卡点与选择顺序](https://prodclub.vip/tutorials/chatgpt-plus-china): 国内开通 Plus / Pro 四条路的成本、卡点、排名与报错排查
 - [ChatGPT 能用支付宝付款吗？支付宝代付、代充 Plus 怎么操作](https://prodclub.vip/tutorials/chatgpt-alipay): 支付宝代付、代充 Plus 的操作与退款说明
 - [ChatGPT 付款失败、银行卡被拒怎么办？常见原因与解决办法](https://prodclub.vip/tutorials/chatgpt-card-declined): 付款失败、银行卡被拒的原因与解决办法
 - [ChatGPT Plus / Pro 企业报销：下单前先确认这几件事](https://prodclub.vip/tutorials/invoice-and-reimbursement): 企业报销凭证、对公采购与批量代充安排
@@ -93,7 +93,6 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Sora 关了，ChatGPT 生不了视频：做视频该选哪条路？](https://prodclub.vip/tutorials/sora-shutdown-video-alternatives): Sora 网页与 App 已于 2026 年 4 月停用、API 9 月停用，ChatGPT 各档订阅都不含视频生成；做视频三条路为 ChatGPT 视频插件、Runway/Kling/Luma 专门工具与 Gemini 应用，按要做的视频选
 - [ChatGPT 临时聊天、关训练、删对话、关记忆：四种「不留」分别管什么](https://prodclub.vip/tutorials/chatgpt-data-controls-four-switches): 关训练、临时聊天、删对话、关记忆四套数据控制互不替代，分别管是否用于改进模型、进不进历史和记忆、记录还在不在、以后还记不记得你，分享链接单独算
 - [Antigravity 登不上、发不了消息、Pro 变免费：先分清卡在哪一层，别乱切节点](https://prodclub.vip/tutorials/antigravity-login-troubleshooting): 授权循环查本地残留、能登不能聊查客户端分流出口、验证扫码轮转查双端一致性、Pro 变免费查归属地与资格，先定位再排查
-- [国内开通 ChatGPT Plus / Pro 的 4 种路径对比：外币卡、礼品卡、虚拟卡、代充，分别适合谁](https://prodclub.vip/tutorials/chatgpt-recharge-methods-compared): 外币卡、礼品卡、虚拟卡、代充四种开通路径的门槛、续费、稳定性与售后对比，按已有条件选路径
 - [ProdClub 平台介绍：ChatGPT Plus / Pro 代充服务与运营主体](https://prodclub.vip/tutorials/prodclub-platform-introduction): 平台定位、旗下产品、平台文化与理念、平台特色与运营主体说明
 - [ChatGPT Plus 能家庭共享吗？没有家庭版，家人同事分别怎么安排](https://prodclub.vip/tutorials/chatgpt-plus-family-sharing): ChatGPT 没有家庭版，Plus 无第二席位、账号归创建者本人；家人偶尔用免费账号、常用各自订阅、同事用 Business 席位、单条对话用分享链接
 - [ChatGPT 自定义 GPT 停用了：工作流搬到插件还是项目，Plus 还值不值](https://prodclub.vip/tutorials/custom-gpts-retired): 自定义 GPT 2026-12-11 停用覆盖所有套餐、升 Pro 不恢复；自己用的搬项目（需指令与文件在手），分享/连应用先确认插件权限，用别人的等作者替代方案，旧对话仍在历史记录
