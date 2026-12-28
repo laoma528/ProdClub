@@ -18,11 +18,11 @@
 
 ## 最新动态
 
+- 12-29 [Codex Cloud 能预览 iPhone 和 iPad 应用了：Plus、Pro、Business 可用，还不能直接装到手机上](https://prodclub.vip/tutorials/codex-cloud-iphone-ipad-preview)
 - 12-27 [OpenAI 第三轮用量重置：北京时间 12 月 28 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-27)
 - 12-26 [OpenAI 第二轮用量重置：太平洋时间 12 月 26 日下午 4 点前落地，北京时间 12 月 27 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-26)
 - 12-26 [OpenAI 再发用量重置：太平洋时间 12 月 25 日下午 1 点前落地，北京时间 12 月 26 日早上 5 点前](https://prodclub.vip/tutorials/usage-reset-dec-25)
 - 12-24 [Claude 小组件能上 iPhone 锁屏了：控制中心和操作按钮也能跑它的主操作](https://prodclub.vip/tutorials/claude-widgets-lock-screen-action-button)
-- 12-24 [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation)
 
 ---
 
