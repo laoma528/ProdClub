@@ -184,3 +184,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [OpenAI 第三轮用量重置：北京时间 12 月 28 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-27): OpenAI 第三轮用量重置，北京时间 12 月 28 日早上 8 点前落地，原帖未写下一轮适用档位
 - [Codex Cloud 能预览 iPhone 和 iPad 应用了：Plus、Pro、Business 可用，还不能直接装到手机上](https://prodclub.vip/tutorials/codex-cloud-iphone-ipad-preview): Codex Cloud 预览 iPhone 和 iPad 应用的适用档位、云环境前置条件与签名安装限制。
 - [ChatGPT 深度研究值得用吗？多来源对比才用，查一个事实别用](https://prodclub.vip/tutorials/chatgpt-deep-research-when-worth-it): 深度研究判断：多来源对比才用，搜索与深度研究分工，共用额度与单独计数器两种计量
+- [OpenAI 第四轮用量重置：北京时间 12 月 29 日早上 8 点前落地，下一轮已预告、具体时刻未公布](https://prodclub.vip/tutorials/usage-reset-dec-28): OpenAI 第四轮用量重置，北京时间 12 月 29 日早上 8 点前落地，下一轮已预告、具体时刻未公布，原帖未写适用档位
