@@ -183,3 +183,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 自定义指令值得写吗？稳定偏好写进去，临时要求别写](https://prodclub.vip/tutorials/chatgpt-custom-instructions-worth-it): 自定义指令判断：只写稳定偏好，关记忆仍可能影响搜索，字数上限按套餐
 - [OpenAI 第三轮用量重置：北京时间 12 月 28 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-27): OpenAI 第三轮用量重置，北京时间 12 月 28 日早上 8 点前落地，原帖未写下一轮适用档位
 - [Codex Cloud 能预览 iPhone 和 iPad 应用了：Plus、Pro、Business 可用，还不能直接装到手机上](https://prodclub.vip/tutorials/codex-cloud-iphone-ipad-preview): Codex Cloud 预览 iPhone 和 iPad 应用的适用档位、云环境前置条件与签名安装限制。
+- [ChatGPT 深度研究值得用吗？多来源对比才用，查一个事实别用](https://prodclub.vip/tutorials/chatgpt-deep-research-when-worth-it): 深度研究判断：多来源对比才用，搜索与深度研究分工，共用额度与单独计数器两种计量
