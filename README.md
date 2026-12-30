@@ -18,11 +18,11 @@
 
 ## 最新动态
 
+- 12-30 [OpenAI 第五轮用量重置已开始落地：北京时间 12 月 30 日上午 10 点前覆盖完，之后暂时停一停](https://prodclub.vip/tutorials/usage-reset-dec-29)
 - 12-30 [Gemini 给照片换风格不用写复杂提示词：选 Images 标签页，或在 + 菜单里点 Create images](https://prodclub.vip/tutorials/gemini-photo-restyle-images-tab)
 - 12-30 [Codex 给虚拟世界配音的例子来了：游泳池、空间站和翼装飞行，声音能跟着位置变](https://prodclub.vip/tutorials/codex-sound-generation-virtual-worlds)
 - 12-29 [Antigravity 的 Gemini 配额又重置了：北京时间 12 月 29 日宣布，所有用户适用，每周刷新时间不变](https://prodclub.vip/tutorials/antigravity-gemini-quota-reset-dec-29)
 - 12-29 [OpenAI 第四轮用量重置：北京时间 12 月 29 日早上 8 点前落地，下一轮已预告、具体时刻未公布](https://prodclub.vip/tutorials/usage-reset-dec-28)
-- 12-29 [Codex Cloud 能预览 iPhone 和 iPad 应用了：Plus、Pro、Business 可用，还不能直接装到手机上](https://prodclub.vip/tutorials/codex-cloud-iphone-ipad-preview)
 
 ---
 
