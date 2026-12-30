@@ -188,3 +188,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Antigravity 的 Gemini 配额又重置了：北京时间 12 月 29 日宣布，所有用户适用，每周刷新时间不变](https://prodclub.vip/tutorials/antigravity-gemini-quota-reset-dec-29): Antigravity Gemini 配额再次重置的宣布时间、适用范围与每周刷新时间说明。
 - [Codex 给虚拟世界配音的例子来了：游泳池、空间站和翼装飞行，声音能跟着位置变](https://prodclub.vip/tutorials/codex-sound-generation-virtual-worlds): OpenAI 官方虚拟世界配音用例与教程，声音生成 12 月 23 日已上线。
 - [Gemini 给照片换风格不用写复杂提示词：选 Images 标签页，或在 + 菜单里点 Create images](https://prodclub.vip/tutorials/gemini-photo-restyle-images-tab): Gemini 照片换风格入口演示，Images 标签页或 Create images，12 月 8 日随 Nano Banana 3 开始推出
+- [ChatGPT Canvas 找不到了？它已退役，长文改用写作块、代码改用代码块](https://prodclub.vip/tutorials/chatgpt-canvas-retired-writing-blocks): Canvas 退役后写作块与代码块怎么选、保存与留副本
