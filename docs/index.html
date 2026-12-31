@@ -48,12 +48,6 @@
   @media (max-width: 760px) { .metrics-grid dd { font-size: 32px; } }
 
   .hero .hero-grid { position: relative; z-index: 3; }
-  /* Keep the pointer's idle texture softer than a passing wave. */
-  .hero.hero-is-lit .hero-char-mask { opacity: .28; }
-  .hero-char-mask {
-    -webkit-mask-image: radial-gradient(circle 210px at calc(var(--lx) * 100%) calc(var(--ly) * 100%), #000, transparent);
-    mask-image: radial-gradient(circle 210px at calc(var(--lx) * 100%) calc(var(--ly) * 100%), #000, transparent);
-  }
   /* smooth idle fade for follow layer (override fast snap) */
   .hero-char-mask { transition: opacity 1800ms cubic-bezier(.22,.61,.36,1); }
   .hero.hero-is-lit .hero-char-mask { transition-duration: 120ms; }
@@ -168,5 +162,5 @@
 <script>
 (function(){var el=document.querySelector('[data-count-target]');if(!el)return;var target=+el.getAttribute('data-count-target');function fmt(n){return n.toLocaleString('en-US')+'+';}if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){el.textContent=fmt(target);return;}var done=false;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1200,1);var eased=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(target*eased));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}});},{threshold:.4});io.observe(el);})();
 </script>
-<script type="module" src="/assets/hero-ripple.js?v=a7fb53229222"></script>
+<script type="module" src="/assets/hero-ripple.js?v=65bb2101ce9f"></script>
 </body></html>

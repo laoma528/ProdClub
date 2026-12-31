@@ -72,8 +72,35 @@
     }
   }
 
+  // Each tap gets its own tilt and proportions. Sample two smooth contours once,
+  // then blend their distances as the wave travels. No per-frame random jitter.
+  function createWave(x, y) {
+    const angle = Math.random() * Math.PI;
+    const stretch = .10 + Math.random() * .04;
+    const phase = Math.random() * Math.PI * 2;
+    const twist = Math.random() < .5 ? -1 : 1;
+    const distance = new Float32Array(cells.length);
+    const drift = new Float32Array(cells.length);
+    for (let i = 0; i < cells.length; i++) {
+      const cell = cells[i];
+      const dx = cell.x - x, dy = cell.y - y;
+      const r = Math.sqrt(dx * dx + dy * dy);
+      const theta = Math.atan2(dy, dx);
+      const axis = theta - angle;
+      const ellipse = Math.hypot(Math.cos(axis) / (1 + stretch), Math.sin(axis) / (1 - stretch));
+      const bend = 3 * theta + phase;
+      const edge = 5 * theta - phase;
+      const start = .035 * Math.sin(bend) + .018 * Math.cos(edge);
+      const end = .035 * Math.sin(bend + twist * 1.8) + .018 * Math.cos(edge - twist * 2.4);
+      distance[i] = r * (ellipse + start) + cell.jitter;
+      drift[i] = r * (end - start);
+    }
+    return { start: performance.now(), distance, drift, blend: 0, light: new Float32Array(882) };
+  }
+
   // A quick crest, then a trough and a weaker echo. Sample once per radial pixel.
   function profile(wave, age) {
+    wave.blend = smooth(age / 1.6);
     const radius = 860 * reach * (1 - Math.exp(-age / 1.3));
     const width = (80 + 60 * age) * reach;
     const fade = Math.exp(-age / 1.6) * (1 - smooth(age - 3));
@@ -97,7 +124,10 @@
     for (let i = 0; i < cells.length; i++) {
       const cell = cells[i];
       let light = 0;
-      for (const wave of waves) light += wave.light[wave.distance[i]];
+      for (const wave of waves) {
+        const d = Math.round(wave.distance[i] + wave.drift[i] * wave.blend);
+        if (d < wave.light.length) light += wave.light[Math.max(0, d)];
+      }
       if (light < .012) continue;
       const alpha = cell.weight * (.58 + .42 * cell.seed) * Math.min(.75, light);
       ctx.globalAlpha = alpha;
@@ -134,15 +164,8 @@
       prepare(rect, ratio);
     }
     const x = event.clientX - rect.left, y = event.clientY - rect.top;
-    const distance = new Uint16Array(cells.length);
-    const light = new Float32Array(882); // 860px maximum travel + soft leading edge
-    for (let i = 0; i < cells.length; i++) {
-      const cell = cells[i];
-      const dx = cell.x - x, dy = cell.y - y;
-      distance[i] = Math.min(light.length - 1, Math.max(0, Math.round(Math.sqrt(dx * dx + dy * dy) + cell.jitter)));
-    }
     if (waves.length === 4) waves.shift();
-    waves.push({ start: performance.now(), distance, light });
+    waves.push(createWave(x, y));
     if (!frame) frame = requestAnimationFrame(paint);
   }, { passive: true });
 })();
