@@ -1,0 +1,148 @@
+(() => {
+  const hero = document.getElementById('hero');
+  const layer = hero?.querySelector('.hero-char-layer');
+  if (!layer) return;
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const canvas = document.createElement('canvas');
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  canvas.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;pointer-events:none';
+  layer.append(canvas);
+
+  // Rasterize the alphabet once at display resolution. Each frame only copies tiles.
+  const alphabet = 'abcdefghijklmnopqrstuvwxyz2345789R';
+  const atlas = document.createElement('canvas');
+  const ink = atlas.getContext('2d');
+  if (!ink) return;
+  let pixelRatio, pitch, columns, rows, reach, duration, cells, frame = 0;
+  const waves = [];
+  const clamp = x => Math.max(0, Math.min(1, x));
+  function smooth(x) {
+    x = clamp(x);
+    return x * x * (3 - 2 * x);
+  }
+
+  function prepare(rect, ratio) {
+    pixelRatio = ratio;
+    canvas.width = Math.round(rect.width * ratio);
+    canvas.height = Math.round(rect.height * ratio);
+    pitch = Math.round(6.5 * ratio);
+    columns = Math.ceil(canvas.width / pitch);
+    rows = Math.ceil(canvas.height / (pitch * 2));
+    reach = Math.max(.4, Math.min(1, Math.hypot(rect.width, rect.height) / 1400));
+    duration = 1 + (1 - reach) * 4 / 3;
+
+    atlas.width = pitch * alphabet.length;
+    atlas.height = pitch * 2;
+    ink.textAlign = 'center';
+    ink.textBaseline = 'middle';
+    ink.font = '600 ' + Math.round(pitch * 1.45) + 'px "Microsoft YaHei UI", system-ui, sans-serif';
+    ink.fillStyle = '#0d6637';
+    for (let i = 0; i < alphabet.length; i++) {
+      ink.fillText(alphabet[i], (i + .5) * pitch, pitch, pitch);
+    }
+
+    // Fade gently around actual lines of text, leaving surrounding whitespace active.
+    const media = hero.querySelector('.hero-media')?.getBoundingClientRect();
+    const blocks = [];
+    const range = document.createRange();
+    for (const element of hero.querySelectorAll('h1, .lead, .section-kicker, .hero-checks li')) {
+      range.selectNodeContents(element);
+      for (const box of range.getClientRects()) {
+        if (box.width) blocks.push(box);
+      }
+    }
+    cells = [];
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < columns; c++) {
+        const left = c * pitch, top = r * pitch * 2;
+        const x = (left + pitch / 2) / ratio, y = (top + pitch) / ratio;
+        // The screenshot is opaque and sits above the canvas.
+        if (media && x + rect.left > media.left + 16 && x + rect.left < media.right - 16 &&
+            y + rect.top > media.top + 16 && y + rect.top < media.bottom - 16) continue;
+        let weight = 1;
+        for (const box of blocks) {
+          const dx = Math.max(0, box.left - rect.left - x, x + rect.left - box.right);
+          const dy = Math.max(0, box.top - rect.top - y, y + rect.top - box.bottom);
+          weight = Math.min(weight, .3 + .7 * smooth(Math.sqrt(dx * dx + dy * dy) / 62));
+        }
+        cells.push({ x, y, left, top, weight, seed: Math.random(), jitter: Math.random() * 18 - 9 });
+      }
+    }
+  }
+
+  // A quick crest, then a trough and a weaker echo. Sample once per radial pixel.
+  function profile(wave, age) {
+    const radius = 860 * reach * (1 - Math.exp(-age / 1.3));
+    const width = (80 + 60 * age) * reach;
+    const fade = Math.exp(-age / 1.6) * (1 - smooth(age - 3));
+    const period = 65 * (1 + reach);
+    for (let d = 0; d < radius + 21; d++) {
+      const lag = radius - d;
+      const front = smooth((lag + 20) / 32) * Math.exp(-((lag / width) ** 2));
+      const echo = .5 + .5 * Math.cos(2 * Math.PI * lag / period);
+      const trail = smooth(lag / (80 * reach)) * Math.exp(-Math.max(0, lag) / (280 * reach));
+      wave.light[d] = fade * (front * (.42 + .72 * echo ** 3) + .24 * trail);
+    }
+  }
+
+  function paint(now) {
+    frame = 0;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    while (waves.length && now - waves[0].start >= 4000 * duration) waves.shift();
+    if (!waves.length) return;
+    for (const wave of waves) profile(wave, Math.max(0, now - wave.start) / (1000 * duration));
+
+    for (let i = 0; i < cells.length; i++) {
+      const cell = cells[i];
+      let light = 0;
+      for (const wave of waves) light += wave.light[wave.distance[i]];
+      if (light < .012) continue;
+      const alpha = cell.weight * (.58 + .42 * cell.seed) * Math.min(.75, light);
+      ctx.globalAlpha = alpha;
+      // Stagger letter changes so the passing wave stirs the field without flashing.
+      const symbol = Math.floor(cell.seed * 997 + now / 750 + light * 1.8) % alphabet.length;
+      ctx.drawImage(atlas, symbol * pitch, 0, pitch, pitch * 2, cell.left, cell.top, pitch, pitch * 2);
+    }
+    frame = requestAnimationFrame(paint);
+  }
+
+  function stop() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    waves.length = 0;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  function resize() {
+    stop();
+    cells = null;
+  }
+  if (typeof ResizeObserver !== 'undefined') new ResizeObserver(resize).observe(layer);
+  else window.addEventListener('resize', resize);
+  reduce.addEventListener('change', stop);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+
+  hero.addEventListener('pointerdown', event => {
+    if (reduce.matches || event.button !== 0 || !event.isPrimary ||
+        event.target.closest('a,button,input,select,textarea,summary,[role="button"],[contenteditable]')) return;
+    const rect = layer.getBoundingClientRect();
+    const ratio = Math.min(2, window.devicePixelRatio || 1);
+    if (!cells || ratio !== pixelRatio || canvas.width !== Math.round(rect.width * ratio) ||
+        canvas.height !== Math.round(rect.height * ratio)) {
+      stop();
+      prepare(rect, ratio);
+    }
+    const x = event.clientX - rect.left, y = event.clientY - rect.top;
+    const distance = new Uint16Array(cells.length);
+    const light = new Float32Array(882); // 860px maximum travel + soft leading edge
+    for (let i = 0; i < cells.length; i++) {
+      const cell = cells[i];
+      const dx = cell.x - x, dy = cell.y - y;
+      distance[i] = Math.min(light.length - 1, Math.max(0, Math.round(Math.sqrt(dx * dx + dy * dy) + cell.jitter)));
+    }
+    if (waves.length === 4) waves.shift();
+    waves.push({ start: performance.now(), distance, light });
+    if (!frame) frame = requestAnimationFrame(paint);
+  }, { passive: true });
+})();

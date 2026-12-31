@@ -47,7 +47,13 @@
   .metrics-grid dt { font-size: 11px; }
   @media (max-width: 760px) { .metrics-grid dd { font-size: 32px; } }
 
-  .hero-wave { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .hero .hero-grid { position: relative; z-index: 3; }
+  /* Keep the pointer's idle texture softer than a passing wave. */
+  .hero.hero-is-lit .hero-char-mask { opacity: .28; }
+  .hero-char-mask {
+    -webkit-mask-image: radial-gradient(circle 210px at calc(var(--lx) * 100%) calc(var(--ly) * 100%), #000, transparent);
+    mask-image: radial-gradient(circle 210px at calc(var(--lx) * 100%) calc(var(--ly) * 100%), #000, transparent);
+  }
   /* smooth idle fade for follow layer (override fast snap) */
   .hero-char-mask { transition: opacity 1800ms cubic-bezier(.22,.61,.36,1); }
   .hero.hero-is-lit .hero-char-mask { transition-duration: 120ms; }
@@ -162,66 +168,5 @@
 <script>
 (function(){var el=document.querySelector('[data-count-target]');if(!el)return;var target=+el.getAttribute('data-count-target');function fmt(n){return n.toLocaleString('en-US')+'+';}if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){el.textContent=fmt(target);return;}var done=false;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1200,1);var eased=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(target*eased));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}});},{threshold:.4});io.observe(el);})();
 </script>
-<script>
-(function(){
-  var hero=document.getElementById('hero');
-  if(!hero)return;
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var host=hero.querySelector('.hero-char-layer')||hero;
-  var cv=document.createElement('canvas');
-  cv.className='hero-wave';
-  cv.setAttribute('aria-hidden','true');
-  host.appendChild(cv);
-  var ctx=cv.getContext('2d');
-  var CHARS='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz023456789';
-  var CELL=8, SPEED=700, SIGMA=120, MAXR=1000, LIFE=2100;
-  var cols=0, rows=0, grid=null, waves=[], raf=0;
-  function build(){
-    var rect=hero.getBoundingClientRect();
-    cv.width=Math.max(1,Math.round(rect.width));
-    cv.height=Math.max(1,Math.round(rect.height));
-    cols=Math.ceil(cv.width/CELL); rows=Math.ceil(cv.height/CELL);
-    grid=new Uint8Array(cols*rows);
-    for(var i=0;i<grid.length;i++)grid[i]=Math.floor(Math.random()*CHARS.length);
-  }
-  build();
-  var resizeT=0;
-  window.addEventListener('resize',function(){clearTimeout(resizeT);resizeT=setTimeout(build,150);});
-  function frame(ts){
-    waves=waves.filter(function(w){return ts-w.t0<LIFE;});
-    ctx.clearRect(0,0,cv.width,cv.height);
-    if(!waves.length){raf=0;return;}
-    ctx.font=CELL+'px ui-monospace, Consolas, monospace';
-    ctx.textBaseline='top';
-    for(var r=0;r<rows;r++){
-      var y=r*CELL;
-      for(var c=0;c<cols;c++){
-        var x=c*CELL, a=0;
-        for(var k=0;k<waves.length;k++){
-          var w=waves[k], t=ts-w.t0;
-          var R=Math.min(SPEED*t/1000,MAXR);
-          var dx=x-w.x, dy=y-w.y, d=Math.sqrt(dx*dx+dy*dy);
-          var off=d-R;
-          var band=Math.exp(-(off*off)/(2*SIGMA*SIGMA));
-          var fade=t<900?1:Math.max(0,1-(t-900)/(LIFE-900));
-          var v=band*fade;
-          if(v>a)a=v;
-        }
-        if(a<0.02)continue;
-        ctx.fillStyle='rgba(20,122,58,'+(a*0.9).toFixed(3)+')';
-        ctx.fillText(CHARS[grid[r*cols+c]],x,y);
-      }
-    }
-    raf=requestAnimationFrame(frame);
-  }
-  hero.addEventListener('pointerdown',function(e){
-    if(e.target.closest&&e.target.closest('a,button'))return;
-    var rect=hero.getBoundingClientRect();
-    if(cv.width!==Math.round(rect.width)||cv.height!==Math.round(rect.height))build();
-    waves.push({x:e.clientX-rect.left,y:e.clientY-rect.top,t0:performance.now()});
-    if(waves.length>6)waves.splice(0,waves.length-6);
-    if(!raf)raf=requestAnimationFrame(frame);
-  });
-})();
-</script>
+<script type="module" src="/assets/hero-ripple.js?v=a7fb53229222"></script>
 </body></html>
