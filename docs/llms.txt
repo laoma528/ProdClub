@@ -191,3 +191,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Canvas 找不到了？它已退役，长文改用写作块、代码改用代码块](https://prodclub.vip/tutorials/chatgpt-canvas-retired-writing-blocks): Canvas 退役后写作块与代码块怎么选、保存与留副本
 - [OpenAI 第五轮用量重置已开始落地：北京时间 12 月 30 日上午 10 点前覆盖完，之后暂时停一停](https://prodclub.vip/tutorials/usage-reset-dec-29): OpenAI 第五轮用量重置已开始落地，北京时间 12 月 30 日上午 10 点前覆盖完，之后暂时停一停
 - [ChatGPT 联网搜索的引用能直接信吗？有链接也要点开核对](https://prodclub.vip/tutorials/chatgpt-web-search-citations-trust): 联网搜索引用可信度、查看来源与点开核对的判断
+- [OpenAI 又排了一轮用量重置：@thsottiaux 北京时间 12 月 31 日中午道歉并说「明天见」](https://prodclub.vip/tutorials/usage-reset-dec-31): OpenAI 又排了一轮用量重置，@thsottiaux 北京时间 12 月 31 日中午道歉并说「明天见」，具体时刻与适用档位未公布
