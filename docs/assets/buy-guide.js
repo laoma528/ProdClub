@@ -1,20 +1,20 @@
 // The timeline is illustrative. No forms, clipboard access, account data or order requests.
 const trigger = document.querySelector('[data-buy-guide]');
-const chapters = [[0,'选报价'],[2.8,'下单'],[9.6,'付款'],[17.2,'交 Session'],[27.8,'开通']];
-const duration = 36;
+const chapters = [[0,'选报价'],[3.4,'下单'],[11.2,'付款'],[18.8,'交 Session'],[30.8,'开通']];
+const duration = 39;
 const captions = [
   [0,'在资源大厅选择套餐，这里以 Pro 10x 为例'],
-  [2.8,'默认使用支付宝扫码，也可以选择 USDT'],
-  [5.8,'填好联系邮箱，付款后可在邮箱中找到订单链接'],
-  [7.5,'核对优惠码 NJJU47 和应付金额，再提交订单'],
-  [9.6,'用支付宝扫码付款，确认收款后页面会自动跳转'],
-  [14.4,'已收到付款，正在生成回执'],
-  [17.2,'在同一浏览器登录要开通的 ChatGPT 账号'],
-  [19.4,'从订单页打开凭证页面，确认当前登录的账号'],
-  [20.8,'Session 是敏感登录凭证，请勿发给他人或客服'],
-  [24.3,'确认网站和订单后，按订单页提示提交凭证'],
-  [27.8,'正在为自己的账号开通，等待页面自动更新'],
-  [31.5,'开通完成，回到 ChatGPT 核对订阅。订单链接可在邮箱查看']
+  [3.4,'默认使用支付宝扫码，也可以选择 USDT'],
+  [6.1,'填好联系邮箱，付款后可在邮箱中找到订单链接'],
+  [8.55,'核对优惠码 NJJU47 和应付金额，再提交订单'],
+  [11.2,'用支付宝扫码付款，确认收款后页面会自动跳转'],
+  [16,'已收到付款，正在生成回执'],
+  [18.8,'在同一浏览器登录要开通的 ChatGPT 账号'],
+  [20.85,'从订单页打开凭证页面，确认当前登录的账号'],
+  [22.4,'Session 是敏感登录凭证，请勿发给他人或客服'],
+  [25.9,'确认网站和订单后，按订单页提示提交凭证'],
+  [30.8,'正在为自己的账号开通，等待页面自动更新'],
+  [34.5,'开通完成，回到 ChatGPT 核对订阅。订单链接可在邮箱查看']
 ];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const clamp = x => Math.max(0, Math.min(1, x));
@@ -50,7 +50,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 .time{font-variant-numeric:tabular-nums;margin-right:8px}
 .time span{color:white}
 .stage{isolation:isolate}
-.scene,.page{position:absolute;inset:0;width:100%;height:100%}
+.scene,.lens,.page{position:absolute;inset:0;width:100%;height:100%}
+.lens{transform-origin:0 0}
 .scene{isolation:isolate;background:#f5f5f5}
 .scene.leaving{z-index:1}
 .loader{position:absolute;inset:0;display:grid;place-items:center;background:#f5f5f5;color:#365043}
@@ -83,6 +84,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 .mobile .chapters button{text-align:center}
 .mobile .toggle{min-width:44px;padding:3px}
 .mobile .key{bottom:66px}
+.mobile .key.pasting{left:auto;right:48px;bottom:133px;transform:none;padding:7px 13px}
 .mobile .close{top:10px;right:10px}
 .mobile .player{padding-top:24px}
 .mobile .note{font-size:10px}
@@ -115,7 +117,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 </style>
 <dialog aria-labelledby="guide-title" aria-describedby="guide-note">
   <h2 class="sr" id="guide-title">购买流程演示</h2>
-  <p class="sr" id="guide-note">全程 36 秒，可用左右方向键快进和快退，空格键暂停或继续，Esc 退出。</p>
+  <p class="sr" id="guide-note">全程 ${duration} 秒，可用左右方向键快进和快退，空格键暂停或继续，Esc 退出。</p>
   <button class="close" aria-label="关闭" autofocus>×</button>
   <div class="player">
     <div class="screen" aria-hidden="true">
@@ -127,7 +129,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     <div class="dock">
       <button class="toggle">暂停</button>
       <div class="chapters"></div>
-      <div class="time"><span>0:00</span> / 0:36</div>
+      <div class="time"><span>0:00</span> / ${clock(duration)}</div>
     </div>
     <div class="note">流程演示 · 2026-12-31 价格示例 · 请勿扫码付款</div>
   </div>
@@ -159,13 +161,14 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   const loader = $('.loader');
   const images = new Map();
   const layouts = {
-    desktop: [[0,'offers'],[2.8,'order'],[9.6,'pay'],[14.4,'receipt'],[17.2,'login'],
-      [20.3,'sample'],[24.3,'paste'],[25.55,'account'],[27.8,'working'],[31.5,'pass']],
-    mobile: [[0,'offers'],[2.8,'detail'],[4.15,'order'],[9.6,'pay'],[14.4,'receipt'],[17.2,'login'],
-      [20.3,'sample'],[24.3,'paste'],[25.55,'account'],[27.8,'working'],[31.5,'pass']]
+    desktop: [[0,'offers'],[3.4,'order']],
+    mobile: [[0,'offers'],[3.4,'detail'],[5.05,'order']]
   };
+  const shared=[[11.2,'pay'],[16,'receipt'],[18.8,'login'],[21.9,'sample'],[25.9,'paste'],
+    [27.55,'account'],[30.8,'working'],[34.5,'pass']];
+  for(const layout of Object.values(layouts)) layout.push(...shared);
   const overlays = new Map();
-  let visiblePage, scene, outgoing, blocked = false;
+  let visiblePage, scene, lens, outgoing, camera, travel, blocked = false;
   const motion = (t,start,length) => smooth((t-start)/length);
   const track = () => mobile ? layouts.mobile : layouts.desktop;
   function getPage(name) {
@@ -217,12 +220,17 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       visiblePage.naturalWidth===img.naturalWidth;
     travel?.pause();
     travel=null;
+    camera?.pause();
+    camera=null;
     visiblePage?.classList.remove('current');
     visiblePage=img;
     img.classList.add('current');
     scene=document.createElement('div');
     scene.className='scene';
-    scene.append(img);
+    lens=document.createElement('div');
+    lens.className='lens';
+    lens.append(img);
+    scene.append(lens);
     stage.insertBefore(scene,loader);
     overlays.clear();
     if(!blend) { previous?.remove(); return; }
@@ -277,7 +285,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     if (!el) {
       el=document.createElement('div');
       el.className='overlay '+name;
-      scene.append(el);
+      // Keyboard hints stay pinned to the screen while the page moves.
+      (name==='key'?scene:lens).append(el);
       overlays.set(name,el);
     }
     el.used=true;
@@ -291,6 +300,47 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     return el.style;
   }
 
+  // Each shot is [time, zoom, anchorX, anchorY] in the original screenshot.
+  // Hold still while reading or typing. The account reveal keeps the paste framing.
+  const submitShot=[[25.9,1],[26.88,1.18,168,579],[27.88,1.18,168,579],
+    [29.32,1.18,1120,579],[30,1.18,1120,579],[30.8,1]];
+  const submitPhone=[[25.9,1],[26.88,1.08,195,635],[27.88,1.08,195,635],
+    [29.32,1.08,195,665],[30,1.08,195,665],[30.8,1]];
+  const shots={
+    desktop:{
+      offers:[[.62,1],[2.08,1.12,350,670],[2.7,1.12,350,670],[3.4,1]],
+      order:[[4.5,1],[6.18,1.28,1240,610],[9.17,1.28,1240,610],
+        [10.1,1.28,1240,698],[10.48,1.28,1240,698],[11.2,1]],
+      login:[[19.32,1],[20.6,1.2,155,328],[21.32,1.2,155,328],[21.9,1]],
+      sample:[[22.3,1],[23.7,1.105,639,330],[25.07,1.105,639,330],[25.9,1]],
+      paste:submitShot,account:submitShot
+    },
+    mobile:{
+      offers:[[.62,1],[2.08,1.065,370,370],[2.7,1.065,370,370],[3.4,1]],
+      order:[[5.34,1],[6.33,1.1,195,610],[10.48,1.1,195,610],[11.2,1]],
+      login:[[19.32,1],[20.6,1.09,215,328],[21.32,1.09,215,328],[21.9,1]],
+      sample:[[22.3,1],[23.7,1.045,195,330],[25.07,1.045,195,330],[25.9,1]],
+      paste:submitPhone,account:submitPhone
+    }
+  };
+  function playTrack(el,frames,start,end,t) {
+    const animation=el.animate(frames,{duration:(end-start)*1000,delay:start*1000,fill:'both'});
+    // Keep an initial hold intact even when opened from cache or resumed early.
+    if(playing) animation.startTime=document.timeline.currentTime-t*1000;
+    else { animation.pause(); animation.currentTime=t*1000; }
+    return animation;
+  }
+  function frameShot(name,t) {
+    const shot=shots[mobile?'mobile':'desktop'][name];
+    if(!shot || reduced.matches || camera) return;
+    const start=shot[0][0], end=shot.at(-1)[0];
+    const frames=shot.map(([at,z,x=0,y=0])=>({
+      offset:(at-start)/(end-start),easing:'cubic-bezier(.4,0,.22,1)',
+      transform:'translate3d('+((1-z)*x)+'px,'+((1-z)*y)+'px,0) scale('+z+')'
+    }));
+    camera=playTrack(lens,frames,start,end,t);
+  }
+
   // Each stop has a time, a target and an optional signed bend in pixels.
   // Sample the arc once, then let the compositor move the cursor between frames.
   function cursorPath(keys) {
@@ -302,9 +352,10 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       const steps=distance?32:1;
       for(let j=i===1?0:1;j<=steps;j++) {
         const p=j/steps;
-        // A slightly earlier peak leaves more time for the final approach.
-        const f=smooth(p+.17*p*(1-p));
-        const arc=4*f*(1-f)*bend/(distance||1);
+        // Longer reaches peak earlier and have a longer, flatter final approach.
+        const reach=clamp(distance/430);
+        const f=smooth(p+(.22+.28*reach)*p*(1-p));
+        const arc=4*f*(1-f)*(1.24-.48*f)*bend/(distance||1);
         const left=x+dx*f-dy*arc, top=y+dy*f+dx*arc;
         frames.push({offset:clamp((a+(b-a)*p-start)/span),
           transform:'translate3d('+left+'px,'+top+'px,0)'});
@@ -313,15 +364,12 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     return frames;
   }
 
-  let travel;
   function pointer(t,keys,taps) {
     const start=keys[0][0], end=keys.at(-1)[0];
     if(reduced.matches || t<start || t>=end) return;
     const style=layer('pointer',[]);
     if(!travel) {
-      travel=overlays.get('pointer').animate(cursorPath(keys),{duration:(end-start)*1000,fill:'both'});
-      travel.currentTime=(t-start)*1000;
-      if(!playing) travel.pause();
+      travel=playTrack(overlays.get('pointer'),cursorPath(keys),start,end,t);
     }
     const age=Math.min(...taps.filter(n=>n<=t).map(n=>t-n));
     style.opacity=motion(t,start,.22)*smooth((end-t)/.32);
@@ -333,36 +381,38 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   function animate(name,t,age) {
     const box=(desk,phone)=>mobile?phone:desk;
     const soft=reduced.matches;
+    frameShot(name,t);
     if(name==='offers') {
       if(!mobile) layer('brand',[775,150,142,142]);
       else layer('scroll-edge',[0,63,390,40]);
       const rect=box([339,450,294,134],[203,251,171,193]);
-      layer('ring',rect).opacity=motion(t,.85,.72);
-      pointer(t,box([[.12,887,695],[1.87,463,516,39],[2.8,463,516]],
-        [[.25,195,530],[1.82,288,350,18],[2.8,288,350]]),[2.26]);
+      layer('ring',rect).opacity=motion(t,1.45,.64);
+      pointer(t,box([[.45,887,670],[2.04,469,514,32],[2.35,463,516],[3.15,463,516]],
+        [[.48,195,530],[2.03,285,354,17],[2.35,288,350],[3.15,288,350]]),[2.58]);
     }
-    if(name==='detail') pointer(t,[[2.92,240,476],[3.72,299,643,-15],[4.15,299,643]],[3.87]);
+    if(name==='detail') pointer(t,[[3.63,240,476],[4.41,299,643,-15],[5.05,299,643]],[4.63]);
     if(name==='order') {
-      if(t>=5.52) {
-        const value='you@example.com'.slice(0,Math.floor(15*clamp((t-5.7)/1.58)));
+      if(t>=6.5) {
+        const typed=[6.71,6.8,6.9,7.1,7.27,7.36,7.46,7.6,7.68,7.76,7.85,8.01,8.14,8.21,8.3];
+        const value='you@example.com'.slice(0,typed.filter(at=>t>=at).length);
         const email=layer('email',box([876,477,347,44],[37,441,316,44]),value);
-        email.setProperty('--blink',t<7.72&&Math.sin(t*14)>.1?1:0);
+        email.setProperty('--blink',t<8.32 || (t<9.08 && Math.sin(t*8)>.1)?1:0);
       }
-      if(t>=7.8) layer('coupon',box([1136,448,88,22],[263,412,91,22]),'✓ NJJU47');
-      if(t>=8.92) layer('busy',box([877,568,345,42],[38,533,314,45]),'提交中…');
-      pointer(t,box([[3.62,963,265],[5.42,996,499,21],[6.99,996,499],[7.73,1191,461,-14],
-        [7.96,1191,461],[8.84,996,589,-21],[9.49,996,589]],
-        [[4.24,112,230],[5.42,157,464,16],[6.99,157,464],[7.73,311,423,-12],
-        [7.96,311,423],[8.84,157,556,-15],[9.49,157,556]]),[5.55,7.8,8.95]);
+      if(t>=9.1) layer('coupon',box([1136,448,88,22],[263,412,91,22]),'✓ NJJU47');
+      if(t>=10.47) layer('busy',box([877,568,345,42],[38,533,314,45]),'提交中…');
+      pointer(t,box([[4.28,963,265],[6.21,1071,499,24],[6.77,1071,499],[7.32,1096,512,3],
+        [8.29,1096,512],[8.87,1162,466,-9],[9.29,1162,466],[10.16,994,589,-18],[11.08,994,589]],
+        [[5.23,112,267],[6.26,214,464,18],[6.77,214,464],[7.32,232,477,3],
+        [8.29,232,477],[8.87,293,429,-9],[9.29,293,429],[10.16,139,556,-15],[11.08,139,556]]),[6.5,9.08,10.42]);
     }
     if(name==='pay') {
       const [x,y,size]=box([209,305,239],[96,179,198]);
-      if(t>=11){
+      if(age>=1.4){
         const outline=layer('scan',[x-9,y-9,size+18,size+18]);
-        outline.opacity=motion(t,11,.2);
-        outline.transform='scale('+(1+.09*(1-motion(t,11,.4)))+')';
-        if(t<13.4&&!soft) layer('beam',[x,y+size*motion(t,11,2.4),size]);
-        if(t>=13.4) layer('approved',[x+size/2-28,y+size/2-28],'✓').transform='scale('+motion(t,13.4,.22)+')';
+        outline.opacity=motion(age,1.4,.2);
+        outline.transform='scale('+(1+.09*(1-motion(age,1.4,.4)))+')';
+        if(age<3.8&&!soft) layer('beam',[x,y+size*motion(age,1.4,2.4),size]);
+        if(age>=3.8) layer('approved',[x+size/2-28,y+size/2-28],'✓').transform='scale('+motion(age,3.8,.22)+')';
       }
     }
     if(name==='receipt' && !soft) {
@@ -371,20 +421,24 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       layer('paper',rect).clipPath='inset('+(100*f)+'% 0 0)';
     }
     if(name==='login'){
-      if(t>=18.95) layer('focus',box([237,308,289,35],[67,284,285,52]));
-      pointer(t,box([[17.78,367,247],[19.28,346,326,8],[20.3,346,326]],
-        [[17.78,154,235],[19.28,172,311,-8],[20.3,172,311]]),[19.64]);
+      if(t>=20.45) layer('focus',box([237,308,289,35],[67,284,285,52])).opacity=motion(t,20.45,.28);
+      pointer(t,box([[19.53,430,228],[20.71,346,326,13],[21.86,346,326]],
+        [[19.53,154,235],[20.71,172,311,-8],[21.86,172,311]]),[21.17]);
     }
-    if(name==='sample' && t>=22.1) {
+    if(name==='sample' && t>=23.7) {
       const lines=layer('selected',box([100,109,1078,500],[15,68,360,545]));
-      lines.clipPath='inset(0 0 '+(100-100*motion(t,22.1,.42))+'% 0)';
-      layer('key',[null,null],t<23.28?(mobile?'全选':'Ctrl / ⌘ + A　全选'):(mobile?'已复制':'Ctrl / ⌘ + C　复制'));
+      lines.clipPath='inset(0 0 '+(100-100*motion(t,23.7,.42))+'% 0)';
+      layer('key',[null,null],t<24.88?(mobile?'全选':'Ctrl / ⌘ + A　全选'):(mobile?'已复制':'Ctrl / ⌘ + C　复制'));
     }
     if(name==='paste' || name==='account') {
-      if(t>24.94 && t<26.26) layer('key',[null,null],mobile?'粘贴':'Ctrl / ⌘ + V　粘贴');
-      pointer(t,box([[24.3,346,365],[24.9,327,492,12],[25.55,327,492],[26.91,940,495,-38],[27.65,940,495]],
-        [[24.3,171,357],[24.9,159,501,10],[25.55,159,501],[26.91,159,630,-11],[27.65,159,630]]),[24.97,27.03]);
-      if(t>=27.08) layer('busy',box([804,474,278,42],[38,608,314,43]),'正在提交…');
+      if(t>27.05 && t<27.55) {
+        layer('key',[null,null],mobile?'粘贴':'Ctrl / ⌘ + V　粘贴');
+        overlays.get('key').classList.add('pasting');
+      }
+      pointer(t,box([[26,346,365],[26.8,327,492,12],[27.95,327,492],
+        [29.36,882,491,-37],[29.62,889,495],[30.56,889,495]],
+        [[26,171,357],[26.8,159,501,10],[28.35,159,501],[29.45,137,630,-11],[30.56,137,630]]),[26.99,29.86]);
+      if(t>=29.92) layer('busy',box([804,474,278,42],[38,608,314,43]),'正在提交…');
     }
     if(name==='working' && !soft) {
       const spin=layer('loading-ring',box([591,189,98,98],[145,225,100,100]));
@@ -434,6 +488,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     if (!blocked && playing) frame=requestAnimationFrame(tick);
   }
   function seek(seconds) {
+    camera?.cancel();
+    camera=null;
     travel?.cancel();
     travel=null;
     time=Math.max(0,Math.min(duration-.01,seconds));
@@ -443,7 +499,11 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   function setPlaying(value) {
     cancelAnimationFrame(frame);
     playing=value;
-    if(travel) value?travel.play():travel.pause();
+    for(const animation of [camera,travel]) {
+      if(!animation) continue;
+      if(value) animation.startTime=document.timeline.currentTime-time*1000;
+      else { animation.pause(); animation.currentTime=time*1000; }
+    }
     toggle.textContent=value?'暂停':'播放';
     if(value) {
       if (!loader.hidden) blocked=true;
@@ -467,10 +527,12 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   dialog.addEventListener('close',()=>{
     setPlaying(false);
     clearTransition();
+    camera?.cancel();
+    camera=null;
     travel?.cancel();
     travel=null;
     scene?.remove();
-    scene=visiblePage=null;
+    lens=scene=visiblePage=null;
     overlays.clear();
     blocked=false;
     window.removeEventListener('resize',fit);
