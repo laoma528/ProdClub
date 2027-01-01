@@ -50,13 +50,15 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 .time{font-variant-numeric:tabular-nums;margin-right:8px}
 .time span{color:white}
 .stage{isolation:isolate}
-.page{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;opacity:0;user-select:none}
-.page.current{opacity:1}
+.scene,.page{position:absolute;inset:0;width:100%;height:100%}
+.scene{isolation:isolate;background:#f5f5f5}
+.scene.leaving{z-index:1}
 .loader{position:absolute;inset:0;display:grid;place-items:center;background:#f5f5f5;color:#365043}
 .overlay{position:absolute;pointer-events:none}
 .brand{left:782px;top:149px;width:145px;filter:drop-shadow(0 12px 16px #122e2226)}
 .ring{border-radius:16px;box-shadow:0 0 0 2px #177347,0 9px 30px #0941251c}
-.pointer{width:15px;height:15px;border-radius:50%;background:#0c1811;box-shadow:0 1px 6px #0005;border:2px solid white;transform:translate(-50%,-50%)}
+.pointer{top:0;left:0;width:15px;height:15px;margin:-7.5px;will-change:transform}
+.pointer:before{content:"";position:absolute;inset:0;border-radius:50%;background:#0c1811;box-shadow:0 1px 6px #0005;border:2px solid white;transform:scale(var(--press))}
 .pointer:after{content:"";position:absolute;inset:-20px;border:2px solid #248350;border-radius:50%;transform:scale(var(--pulse));opacity:var(--fade)}
 .email{background:white;color:#121c17;display:flex;align-items:center;padding-left:12px;border-radius:11px;border:1.5px solid #22804e;font-size:14px}
 .email:after{content:"";height:16px;border-right:1px solid #20633b;opacity:var(--blink)}
@@ -99,6 +101,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 .mobile .note{margin-top:10px}
 @media(prefers-reduced-motion:no-preference){
  .key{animation:rise .16s ease-out}
+ .chapters button{transition:color .24s ease}
  @keyframes rise{from{opacity:0;translate:0 7px}}
 }
 
@@ -106,13 +109,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 .busy{background:#0d2016;color:white;border-radius:50px;display:grid;place-items:center;font-weight:600}
 .pointer{z-index:2}
 .loader{z-index:4}
-.page:not(.current){visibility:hidden}
 .scan{mask:none;clip-path:polygon(0 0,12% 0,12% 26%,88% 26%,88% 0,100% 0,100% 12%,90% 12%,90% 88%,100% 88%,100% 100%,88% 100%,88% 77%,12% 77%,12% 100%,0 100%,0 88%,9% 88%,9% 12%,0 12%)}
 .stage{overflow:hidden}
-@media(prefers-reduced-motion:no-preference){
-  .page.current{animation:focus-in .19s ease-out}
-  @keyframes focus-in{from{opacity:.72;filter:blur(1.5px)}}
-}
 
 </style>
 <dialog aria-labelledby="guide-title" aria-describedby="guide-note">
@@ -167,7 +165,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       [20.3,'sample'],[24.3,'paste'],[25.55,'account'],[27.8,'working'],[31.5,'pass']]
   };
   const overlays = new Map();
-  let visiblePage, blocked = false;
+  let visiblePage, scene, outgoing, blocked = false;
   const motion = (t,start,length) => smooth((t-start)/length);
   const track = () => mobile ? layouts.mobile : layouts.desktop;
   function getPage(name) {
@@ -176,11 +174,15 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       const img = new Image();
       img.alt = '';
       img.className = 'page';
-      img.onload = img.onerror = () => {
+      img.onload = async () => {
+        // Decode ahead of the cut so a new full-size frame is ready to composite.
+        try { await img.decode(); } catch { /* naturalWidth handles broken images */ }
+        if (dialog.open && blocked) render(time);
+      };
+      img.onerror = () => {
         if (dialog.open && blocked) render(time);
       };
       images.set(key,img);
-      stage.insertBefore(img,stage.firstChild);
       img.src = '/assets/guide/'+key+'.webp?v=0d2be0528c14';
     }
     return images.get(key);
@@ -199,6 +201,41 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     render(time);
   }
 
+  function clearTransition() {
+    if (!outgoing) return;
+    outgoing.getAnimations({subtree:true}).forEach(a=>a.cancel());
+    outgoing.remove();
+    outgoing=null;
+  }
+
+  // Keep the entire outgoing page (including its highlights) above an opaque next
+  // page. Fading just the top layer avoids flashing the stage between screenshots.
+  function showPage(img,chapter) {
+    clearTransition();
+    const previous=scene;
+    const blend=previous && !reduced.matches &&
+      visiblePage.naturalWidth===img.naturalWidth;
+    travel?.pause();
+    travel=null;
+    visiblePage?.classList.remove('current');
+    visiblePage=img;
+    img.classList.add('current');
+    scene=document.createElement('div');
+    scene.className='scene';
+    scene.append(img);
+    stage.insertBefore(scene,loader);
+    overlays.clear();
+    if(!blend) { previous?.remove(); return; }
+    outgoing=previous;
+    outgoing.classList.add('leaving');
+    const duration=chapter?460:300;
+    const fade=outgoing.animate([{opacity:1},{opacity:0}],
+      {duration,easing:'cubic-bezier(.42,0,.22,1)',fill:'forwards'});
+    fade.onfinish=()=>{ if(outgoing===previous) clearTransition(); };
+    if(chapter) scene.animate([{transform:'translateY(9px)'},{transform:'translateY(0)'}],
+      {duration:540,easing:'cubic-bezier(.22,.68,.24,1)'});
+  }
+
   // Missing frames stop the clock instead of displaying a caption over the wrong scene.
   function present(t) {
     const scenes=track();
@@ -209,7 +246,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     if (!img.complete || !img.naturalWidth) {
       cancelAnimationFrame(frame);
       blocked=true;
-      loader.hidden=false;
+      loader.hidden=!!visiblePage && !img.complete;
       text('.loader',img.complete?'画面加载失败，请重试或选择其他章节':'正在加载演示…');
       if (img.complete) {
         blocked=false;
@@ -220,7 +257,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       }
       return;
     }
-    if (!playing) toggle.textContent='播放';
+    if (!playing && toggle.textContent!=='播放') toggle.textContent='播放';
     if (blocked) {
       blocked=false;
       origin=performance.now()-time*1000;
@@ -228,9 +265,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     }
     loader.hidden=true;
     if (visiblePage!==img) {
-      visiblePage?.classList.remove('current');
-      img.classList.add('current');
-      visiblePage=img;
+      showPage(img,chapters.some(([at])=>at===start));
       // Load only the next two scenes, and only after the viewer has opened the dialog.
       for(const entry of scenes.slice(i+1,i+3)) getPage(entry[1]);
     }
@@ -242,7 +277,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     if (!el) {
       el=document.createElement('div');
       el.className='overlay '+name;
-      stage.insertBefore(el,loader);
+      scene.append(el);
       overlays.set(name,el);
     }
     el.used=true;
@@ -256,16 +291,43 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     return el.style;
   }
 
+  // Each stop has a time, a target and an optional signed bend in pixels.
+  // Sample the arc once, then let the compositor move the cursor between frames.
+  function cursorPath(keys) {
+    const frames=[];
+    const start=keys[0][0], span=keys.at(-1)[0]-start;
+    for(let i=1;i<keys.length;i++) {
+      const [a,x,y]=keys[i-1], [b,u,v,bend=0]=keys[i];
+      const dx=u-x, dy=v-y, distance=Math.hypot(dx,dy);
+      const steps=distance?32:1;
+      for(let j=i===1?0:1;j<=steps;j++) {
+        const p=j/steps;
+        // A slightly earlier peak leaves more time for the final approach.
+        const f=smooth(p+.17*p*(1-p));
+        const arc=4*f*(1-f)*bend/(distance||1);
+        const left=x+dx*f-dy*arc, top=y+dy*f+dx*arc;
+        frames.push({offset:clamp((a+(b-a)*p-start)/span),
+          transform:'translate3d('+left+'px,'+top+'px,0)'});
+      }
+    }
+    return frames;
+  }
+
+  let travel;
   function pointer(t,keys,taps) {
-    if(reduced.matches || t<keys[0][0] || t>=keys[keys.length-1][0]) return;
-    const i=keys.findIndex(k=>k[0]>t);
-    const [a,x,y]=keys[i-1],[b,u,v]=keys[i];
-    const f=motion(t,a,b-a);
-    const style=layer('pointer',[x+(u-x)*f,y+(v-y)*f]);
-    style.opacity=clamp((keys[keys.length-1][0]-t)/.26);
+    const start=keys[0][0], end=keys.at(-1)[0];
+    if(reduced.matches || t<start || t>=end) return;
+    const style=layer('pointer',[]);
+    if(!travel) {
+      travel=overlays.get('pointer').animate(cursorPath(keys),{duration:(end-start)*1000,fill:'both'});
+      travel.currentTime=(t-start)*1000;
+      if(!playing) travel.pause();
+    }
     const age=Math.min(...taps.filter(n=>n<=t).map(n=>t-n));
-    style.setProperty('--pulse',clamp(age/.45));
-    style.setProperty('--fade',1-clamp(age/.45));
+    style.opacity=motion(t,start,.22)*smooth((end-t)/.32);
+    style.setProperty('--press',1-.16*Math.sin(Math.PI*clamp(age/.22)));
+    style.setProperty('--pulse',1-(1-clamp(age/.48))**2);
+    style.setProperty('--fade',1-smooth(age/.48));
   }
 
   function animate(name,t,age) {
@@ -276,10 +338,10 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       else layer('scroll-edge',[0,63,390,40]);
       const rect=box([339,450,294,134],[203,251,171,193]);
       layer('ring',rect).opacity=motion(t,.85,.72);
-      pointer(t,box([[0,887,726],[1.35,463,516],[2.8,463,516]],
-        [[.25,195,530],[1.35,288,350],[2.8,288,350]]),[2.26]);
+      pointer(t,box([[.12,887,695],[1.87,463,516,39],[2.8,463,516]],
+        [[.25,195,530],[1.82,288,350,18],[2.8,288,350]]),[2.26]);
     }
-    if(name==='detail') pointer(t,[[2.8,240,476],[3.55,299,643],[4.15,299,643]],[3.87]);
+    if(name==='detail') pointer(t,[[2.92,240,476],[3.72,299,643,-15],[4.15,299,643]],[3.87]);
     if(name==='order') {
       if(t>=5.52) {
         const value='you@example.com'.slice(0,Math.floor(15*clamp((t-5.7)/1.58)));
@@ -288,8 +350,10 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
       }
       if(t>=7.8) layer('coupon',box([1136,448,88,22],[263,412,91,22]),'✓ NJJU47');
       if(t>=8.92) layer('busy',box([877,568,345,42],[38,533,314,45]),'提交中…');
-      pointer(t,box([[4,963,265],[5.56,996,499],[7.4,996,499],[7.8,1191,461],[8.87,996,589],[9.14,996,589]],
-        [[4.15,112,230],[5.56,157,464],[7.4,157,464],[7.8,311,423],[8.87,157,556],[9.14,157,556]]),[5.55,7.8,8.95]);
+      pointer(t,box([[3.62,963,265],[5.42,996,499,21],[6.99,996,499],[7.73,1191,461,-14],
+        [7.96,1191,461],[8.84,996,589,-21],[9.49,996,589]],
+        [[4.24,112,230],[5.42,157,464,16],[6.99,157,464],[7.73,311,423,-12],
+        [7.96,311,423],[8.84,157,556,-15],[9.49,157,556]]),[5.55,7.8,8.95]);
     }
     if(name==='pay') {
       const [x,y,size]=box([209,305,239],[96,179,198]);
@@ -308,8 +372,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     }
     if(name==='login'){
       if(t>=18.95) layer('focus',box([237,308,289,35],[67,284,285,52]));
-      pointer(t,box([[17.2,367,247],[19.32,346,326],[20.3,346,326]],
-        [[17.2,154,235],[19.32,172,311],[20.3,172,311]]),[19.64]);
+      pointer(t,box([[17.78,367,247],[19.28,346,326,8],[20.3,346,326]],
+        [[17.78,154,235],[19.28,172,311,-8],[20.3,172,311]]),[19.64]);
     }
     if(name==='sample' && t>=22.1) {
       const lines=layer('selected',box([100,109,1078,500],[15,68,360,545]));
@@ -318,8 +382,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     }
     if(name==='paste' || name==='account') {
       if(t>24.94 && t<26.26) layer('key',[null,null],mobile?'粘贴':'Ctrl / ⌘ + V　粘贴');
-      pointer(t,box([[24.3,346,326],[24.95,327,492],[25.78,327,492],[26.77,940,495],[27.21,940,495]],
-        [[24.3,171,306],[24.95,159,501],[25.78,159,501],[26.77,159,630],[27.21,159,630]]),[24.97,27.03]);
+      pointer(t,box([[24.3,346,365],[24.9,327,492,12],[25.55,327,492],[26.91,940,495,-38],[27.65,940,495]],
+        [[24.3,171,357],[24.9,159,501,10],[25.55,159,501],[26.91,159,630,-11],[27.65,159,630]]),[24.97,27.03]);
       if(t>=27.08) layer('busy',box([804,474,278,42],[38,608,314,43]),'正在提交…');
     }
     if(name==='working' && !soft) {
@@ -343,12 +407,22 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     });
     text('.time span',clock(t));
     if (!scene) {
-      text('.caption','');
+      if(!loader.hidden) text('.caption','');
       return;
     }
-    text('.caption',captions[captions.filter(c=>t>=c[0]).length-1][1]);
+    const caption=captions[captions.filter(c=>t>=c[0]).length-1][1];
+    if($('.caption').textContent!==caption) {
+      text('.caption',caption);
+      if(!reduced.matches) $('.caption').animate(
+        [{opacity:0,transform:'translateY(3px)'},{opacity:1,transform:'translateY(0)'}],
+        {duration:260,easing:'ease-out'});
+    }
     for(const el of overlays.values()) el.used=false;
     animate(scene[0],t,scene[1]);
+    if(travel && !overlays.get('pointer').used) {
+      travel.cancel();
+      travel=null;
+    }
     for(const el of overlays.values()) if(!el.used && !el.hidden) el.hidden=true;
   }
 
@@ -360,6 +434,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     if (!blocked && playing) frame=requestAnimationFrame(tick);
   }
   function seek(seconds) {
+    travel?.cancel();
+    travel=null;
     time=Math.max(0,Math.min(duration-.01,seconds));
     origin=performance.now()-time*1000;
     render(time);
@@ -367,6 +443,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   function setPlaying(value) {
     cancelAnimationFrame(frame);
     playing=value;
+    if(travel) value?travel.play():travel.pause();
     toggle.textContent=value?'暂停':'播放';
     if(value) {
       if (!loader.hidden) blocked=true;
@@ -389,6 +466,13 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   function visibility(){ if(document.hidden) setPlaying(false); }
   dialog.addEventListener('close',()=>{
     setPlaying(false);
+    clearTransition();
+    travel?.cancel();
+    travel=null;
+    scene?.remove();
+    scene=visiblePage=null;
+    overlays.clear();
+    blocked=false;
     window.removeEventListener('resize',fit);
     document.removeEventListener('visibilitychange',visibility);
     document.documentElement.style.overflow=oldOverflow;
