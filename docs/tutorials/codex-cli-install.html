@@ -46,6 +46,10 @@
   .guide-article .article .plan-comparison tr > td:first-child { display: block; font-size: 16px; font-weight: 600; }
   .plan-comparison td[data-label]::before { content: attr(data-label); color: var(--ink); }
 }
+.cli-example {margin:12px 0 20px;background:#102219;color:#fff;border-radius:12px;overflow:hidden}
+.cli-example div {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;font-size:13px;color:#d9e8df;border-bottom:1px solid #ffffff26}
+.cli-example button {color:inherit;border:1px solid #ffffff50;border-radius:18px;background:none;cursor:pointer;padding:4px 12px;white-space:nowrap}
+.article .cli-example pre {background:none;color:white;font:14px/1.65 monospace;margin:0;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -60,39 +64,60 @@
 <h1>Codex CLI 与桌面版安装、登录及报错排查</h1>
 <p class="lead">OpenAI 把 Codex 做成了几种不同入口，底层共用你同一个 ChatGPT 账号的订阅额度。本文从客户端怎么选、Windows 与 macOS 怎么装、登录前怎么清掉旧的中转站配置，讲到 OAuth 回调、地区不支持、429 与手机号验证四类高频报错的排查。</p>
 </div>
-<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">本文目录</span><a href="#clients">客户端怎么选</a><a href="#install">Windows 与 macOS 安装</a><a href="#login">登录与额度核对</a><a href="#errors">高频报错排查</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">本文目录</span><a href="#clients">客户端怎么选</a><a href="#install">下载与安装</a><a href="#login">登录与额度核对</a><a href="#errors">高频报错排查</a><a href="#price">Plus 与 Pro 怎么选</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
 
-<section class="section" id="clients"><h2>Codex CLI、桌面版与 IDE 扩展怎么选</h2>
+<section class="section" id="clients"><h2>Codex CLI、桌面版、IDE 扩展与网页版怎么选</h2>
 <p>OpenAI 把 Codex 做成了几种不同入口，但底层共用你同一个 ChatGPT 账号的订阅额度（5 小时短窗口与每周长窗口合并计算）。按自己的开发习惯挑一种装，或者同时装上按场景切换就行：</p>
 <div class="table-wrap compact-table plan-comparison"><table>
 <thead><tr><th>客户端形态</th><th>支持平台</th><th>主要安装途径</th><th>登录与计费方式</th><th>适合场景</th></tr></thead>
 <tbody>
-<tr><td>Codex CLI<span>（命令行）</span></td><td data-label="支持平台">macOS / Linux / Windows（推荐 WSL2 或 PowerShell）</td><td data-label="主要安装途径">npm / Homebrew 全局安装</td><td data-label="登录与计费方式">codex login 选 ChatGPT 订阅或 API Key</td><td data-label="适合场景">习惯终端工作流、自动化改代码与跑测试</td></tr>
-<tr><td>Codex 桌面版<span>（ChatGPT App）</span></td><td data-label="支持平台">macOS / Windows</td><td data-label="主要安装途径">macOS 官网下载；Windows 可<a href="/download/codex">直接下载 .msix</a></td><td data-label="登录与计费方式">Sign in with ChatGPT 走订阅额度</td><td data-label="适合场景">喜欢可视化多任务管理、审查代码改动 diff</td></tr>
+<tr><td>Codex CLI<span>（命令行）</span></td><td data-label="支持平台">macOS / Linux / Windows（推荐 WSL2 或 PowerShell）</td><td data-label="主要安装途径">官方脚本、npm 或 Homebrew</td><td data-label="登录与计费方式">codex login 选 ChatGPT 订阅或 API Key</td><td data-label="适合场景">习惯终端工作流、自动化改代码与跑测试</td></tr>
+<tr><td>Codex 桌面版<span>（ChatGPT App）</span></td><td data-label="支持平台">macOS / Windows / Linux 预览</td><td data-label="主要安装途径">Windows 首选微软商店，也可<a href="/download/codex">直接下载 .msix</a></td><td data-label="登录与计费方式">Sign in with ChatGPT 走订阅额度</td><td data-label="适合场景">喜欢可视化多任务管理、审查代码改动 diff</td></tr>
 <tr><td>IDE 扩展<span>（VS Code / Cursor 等）</span></td><td data-label="支持平台">全平台编辑器</td><td data-label="主要安装途径">编辑器扩展市场搜索官方 Codex 插件</td><td data-label="登录与计费方式">与本地 ChatGPT 登录态联动</td><td data-label="适合场景">边写代码边在编辑器侧栏协作修改</td></tr>
+<tr><td>网页版<span>（云端任务）</span></td><td data-label="支持平台">浏览器</td><td data-label="主要安装途径">打开 <a href="https://chatgpt.com/codex">Codex 网页版</a>，无需安装</td><td data-label="登录与计费方式">使用 ChatGPT 账号登录</td><td data-label="适合场景">连接 GitHub 仓库，在后台修复问题、准备合并请求</td></tr>
 </tbody>
 </table></div></section>
-<section class="section" id="install"><h2>Windows 与 macOS 安装方式（含免微软商店直下）</h2>
+<section class="section" id="install"><h2>各平台官方下载与安装方法</h2>
+<h3>桌面版、IDE 扩展和网页版</h3>
 <ul>
-<li><strong>安装 Codex CLI：</strong>先确认本机已安装 Node.js（建议 LTS 长期支持版），在终端执行 <code>npm i -g @openai/codex</code>；macOS 用户也可以通过 Homebrew 安装。装完执行 <code>codex --version</code> 能打印出版本号即表示安装成功。Windows 用户如果项目本身在 Linux 工具链里跑，推荐在 WSL2 终端中安装使用，文件权限和 Shell 命令兼容性更好。</li>
-<li><strong>Windows 桌面版免微软商店直下：</strong>国内不少 Windows 电脑打不开 Microsoft Store、没登录外区微软账号，或者装了精简版系统找不到商店入口。可以直接到 <a href="/download/codex">Windows 版 Codex 下载页</a>获取来自微软官方服务器、带 OpenAI 官方数字签名的 <code>.msix</code> 原包，下载后双击安装；若系统缺少应用安装程序组件，下载页也附了管理员终端一键安装命令。不要随便去第三方站点下来源不明的 <code>.exe</code> 魔改安装器，这类包常会暗中篡改配置把你的请求导流到陌生接口。</li>
-<li><strong>macOS 桌面版：</strong>直接从 OpenAI 官网下载官方安装包，拖入应用程序目录即可使用。</li>
-</ul></section>
+<li><strong>Windows：</strong>先从 <a href="https://apps.microsoft.com/detail/9PLM9XGG6VKS">Microsoft Store</a> 安装，方便后续自动更新。商店打不开或系统缺少商店组件时，打开<a href="/download/codex">Windows 版 Codex 下载页</a>，按电脑架构选 x64 或 ARM64。核对发布者后双击 .msix 安装。双击没反应时，下载页也有 PowerShell 安装步骤。</li>
+<li><strong>macOS 和 Linux：</strong>打开 <a href="https://chatgpt.com/download">OpenAI 官方下载页</a>。Mac 下载 .dmg，打开后把应用拖到「应用程序」。Linux 用户可以在下载页查看预览包是否适用于自己的系统，或按下方步骤安装 CLI。</li>
+<li><strong>VS Code 或 Cursor：</strong>打开扩展市场，搜索 Codex，核对发布者为 OpenAI。安装后打开侧栏里的 Codex，按提示登录。</li>
+<li><strong>网页版：</strong>打开 <a href="https://chatgpt.com/codex">Codex</a>，登录后按提示连接 GitHub，选择允许访问的仓库，再提交任务。</li>
+</ul>
+<h3>在终端安装 Codex CLI</h3>
+<p>以下四种方式只选一种。脚本会下载并运行安装程序，运行前请对照 <a href="https://github.com/openai/codex">OpenAI 官方仓库</a>核对地址。Windows 上使用 Linux 工具链的项目，可在 WSL2 里执行 Linux 命令。</p>
+<div class="cli-example"><div>macOS / Linux / WSL2 · Bash<button type="button">复制</button></div><pre>curl -fsSL https://chatgpt.com/codex/install.sh | sh</pre></div><div class="cli-example"><div>Windows · PowerShell<button type="button">复制</button></div><pre>powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"</pre></div><div class="cli-example"><div>npm · 先安装 Node.js LTS<button type="button">复制</button></div><pre>npm install -g @openai/codex</pre></div><div class="cli-example"><div>macOS · Homebrew<button type="button">复制</button></div><pre>brew install --cask codex</pre></div>
+<h3>确认安装成功</h3>
+<p>重新打开终端，查看版本号并检查运行环境。如果找不到命令，先确认安装和运行用的是同一个环境，尤其要区分 Windows 和 WSL2。</p>
+<div class="cli-example"><div>版本与环境自检<button type="button">复制</button></div><pre>codex --version
+codex doctor</pre></div></section>
 <section class="section" id="login"><h2>登录与额度核对：别漏清旧的中转站配置</h2>
-<p>安装完成后，如果你是通过官网或正规原号直充代充开通的《<a href="/tutorials/chatgpt-plus-topup">ChatGPT Plus</a>》或《<a href="/tutorials/chatgpt-pro-topup">ChatGPT Pro</a>》，请务必走官方订阅登录而不是按 Token 烧钱的 API 计费：</p>
-<ul>
-<li><strong>命令行登录：</strong>在终端运行 <code>codex login</code>，选择「Sign in with ChatGPT」，终端会拉起系统默认浏览器完成 OpenAI 登录并自动回传授权；桌面端直接点登录按钮选同一个 ChatGPT 账号即可。</li>
-<li><strong>核对当前套餐与额度：</strong>登录完成后运行 <code>codex login status</code> 确认已绑定目标账号；进入交互会话后输入 <code>/status</code>，能直接看到当前识别到的是 Plus 还是 Pro，以及 5 小时和每周两个窗口的剩余比例。</li>
-<li><strong>以前用过中转站或 CC Switch 必须先清理：</strong>只要本机 <code>~/.codex/config.toml</code>（Windows 在 <code>%USERPROFILE%\.codex\config.toml</code>）里还留着 <code>model_provider = "custom"</code>、第三方 <code>base_url</code> 或 <code>127.0.0.1:15721</code>，或者环境变量里设过 <code>OPENAI_API_KEY</code>、<code>OPENAI_BASE_URL</code>，Codex 就不会走你的官方订阅额度。把这些残留彻底清干净再重登即可。详细操作见帮助中心的「<a href="/help#faq-codex-switch">Codex 用过中转站或 CC Switch，怎么换回 ChatGPT 官方登录？</a>」</li>
-</ul></section>
+<p>要使用 <a href="/tutorials/chatgpt-plus-topup">ChatGPT Plus</a> 或 <a href="/tutorials/chatgpt-pro-topup">Pro</a> 的订阅额度，请选「Sign in with ChatGPT」。用 API Key 登录时，API 用量单独计费。</p>
+<h3>本机登录</h3>
+<p>桌面端直接点登录，选择开通订阅的账号。命令行用户先在终端进入自己的项目目录，运行下面的命令，在浏览器里完成授权，再返回终端。</p>
+<div class="cli-example"><div>本机终端<button type="button">复制</button></div><pre>codex login</pre></div>
+<h3>远程 SSH 或没有浏览器的服务器</h3>
+<p>改用设备码登录。在自己的浏览器打开终端提示的验证地址，登录并输入本次生成的一次性验证码。不要把验证码发给其他人。</p>
+<div class="cli-example"><div>远程终端<button type="button">复制</button></div><pre>codex login --device-auth</pre></div>
+<h3>核对登录方式和剩余额度</h3>
+<p>先检查登录状态，再启动 Codex。进入交互会话后输入 <code>/status</code>，查看当前账号、套餐和可用的 5 小时及每周额度。首次使用可以先让它「概述这个项目的目录结构，先不要改文件」。</p>
+<div class="cli-example"><div>检查登录并启动<button type="button">复制</button></div><pre>codex login status
+codex</pre></div>
+<h3>以前用过中转站或 CC Switch</h3>
+<p>先备份 <code>~/.codex/config.toml</code>（Windows 为 <code>%USERPROFILE%\.codex\config.toml</code>），检查 <code>model_provider</code>、<code>base_url</code> 是否仍指向中转站或 <code>127.0.0.1:15721</code>。再检查 <code>OPENAI_API_KEY</code> 和 <code>OPENAI_BASE_URL</code>，只停用旧中转站相关的设置，重新登录。</p>
+<p>详细操作见帮助中心的「<a href="/help#faq-codex-switch">Codex 用过中转站或 CC Switch，怎么换回 ChatGPT 官方登录？</a>」</p></section>
 <section class="section" id="errors"><h2>高频报错排查：OAuth 回调、地区不支持、429 与手机号验证</h2>
 <p>安装和登录阶段最常撞到的四类问题，按下面对症排查基本都能在几分钟内解开：</p>
 <ul>
 <li><strong>OAuth 登录回调失败（浏览器登录成功，终端一直卡着或打不开 localhost）：</strong>最常见原因是本地代理把 <code>127.0.0.1</code> 和 <code>localhost</code> 也转发进了代理隧道，导致浏览器跳回本机回调端口失败；或者你在远程 SSH / 无图形界面服务器上操作。把 <code>localhost</code>、<code>127.0.0.1</code> 加进代理软件的绕过列表（Bypass），远程服务器或无浏览器环境则改用设备码方式执行 <code>codex login --device-auth</code>，按终端提示把一次性验证码填到浏览器里完成授权。</li>
 <li><strong>提示地区不支持（Unsupported country）或 403：</strong>很多代理插件只接管了浏览器流量，终端里的 <code>codex</code> 进程默认走直连或落在了香港节点。检查代理是否开启 TUN / 系统代理，或在终端显式设置 <code>HTTPS_PROXY</code> 指向受支持地区节点（如美国、日本、新加坡）。</li>
-<li><strong>429 限流或提示额度用尽：</strong>先用会话里的 <code>/status</code> 区分原因——如果两个窗口都有余量却报 429，多半是出口 IP 过于拥挤或遇到官方服务抖动，先看官方服务状态页，再换一个干净节点；如果窗口已经见底，说明账号额度用完了，可对照《<a href="/tutorials/codex-quota-reset">Codex 额度重置规则</a>》查看恢复时间或等待官方重置。</li>
+<li><strong>429 限流或提示额度用尽：</strong>先用会话里的 <code>/status</code> 区分原因——如果两个窗口都有余量却报 429，多半是出口 IP 过于拥挤或遇到官方服务抖动，先查看 <a href="https://status.openai.com/">OpenAI 实时状态</a>，稍后重试；如果窗口已经见底，说明账号额度用完了，可对照《<a href="/tutorials/codex-quota-reset">Codex 额度重置规则</a>》查看恢复时间。若提示 <code>Selected model is at capacity</code>，请看<a href="/tutorials/codex-capacity">模型容量不足排查</a>。</li>
 <li><strong>首次登录要求验证美国 +1 手机号：</strong>中国大陆 +86 和港澳号码不在 OpenAI 支持范围内，不要反复尝试填写以免触发风控。先让页面停在填手机号的那一步，再按《<a href="/tutorials/codex-sms-verification">Codex 美国 +1 接码指南</a>》取号收一次短信即可，验证通过后同一账号后续一般不会反复弹窗。</li>
 </ul></section>
+<section class="section" id="price"><h2>给 Codex 选 Plus 还是 Pro？</h2>
+<p>日常写代码、改小问题，可以先用 Plus。如果每周刚过一半就用完额度，再对照<a href="/tutorials/plus-vs-pro-tiers">各档额度和适用场景</a>考虑 Pro。已有菲区 Plus 的用户，下单前先确认报价是否支持覆盖升级，详见<a href="/tutorials/plus-upgrade-pro">升级与退差价说明</a>。</p>
+<p><a href="/#pricing">查看 Plus 与 Pro 套餐报价</a>，实付金额以充值站下单页为准。想比较其他开发工具，可以看<a href="/tutorials/codex-vs-claude-code">Codex 和 Claude Code 怎么选</a>。</p></section>
 <section class="section" id="faq"><h2>常见问题</h2>
 <h3>Windows 打不开微软商店，怎么安全安装官方 Codex 桌面版？</h3>
 <p>可以直接通过 <a href="/download/codex">Windows 版 Codex 下载页</a>获取来自微软官方下载服务器、带 OpenAI 官方签名的 .msix 原包，下载后双击安装即可；如果精简版系统缺少应用安装程序组件，也能用下载页提供的管理员终端命令完成安装，不要下第三方魔改 exe。</p>
@@ -126,4 +151,18 @@
     </figure>
   </dialog>
 
+<script>
+document.querySelectorAll(".cli-example button").forEach(button => {
+  let timer;
+  button.addEventListener("click", async () => {
+    const command = button.parentElement.nextElementSibling.textContent;
+    try {
+      await navigator.clipboard.writeText(command);
+      button.textContent = "已复制";
+      clearTimeout(timer);
+      timer = setTimeout(() => { button.textContent = "复制"; }, 1800);
+    } catch { window.prompt("请手动复制命令", command); }
+  });
+});
+</script>
 </body></html>
