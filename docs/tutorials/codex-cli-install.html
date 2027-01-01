@@ -21,7 +21,33 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=articles20270101m"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script src="/assets/guide-article.js" defer></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=articles20270101m"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script src="/assets/guide-article.js" defer></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script><style>
+.guide-article .page-head h1 {max-width:46.5rem;text-wrap:balance}
+@media(min-width:961px){.guide-article .page-head{grid-column:1;min-width:0}}
+.plan-comparison td:first-child span {display:block;font-weight:400;color:var(--muted)}
+
+.plan-comparison { container-type: inline-size; }
+.article .plan-comparison table { table-layout: fixed; min-width: 0; }
+.guide-article .article .plan-comparison tr > :is(th,td) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  padding: 12px 7px;
+  line-height: 1.65;
+}
+.subpage .article .plan-comparison th:first-child { width: 18%; }
+.plan-comparison th:nth-child(2) { width: 20%; }
+.plan-comparison th:last-child { width: 22%; }
+.plan-comparison td:first-child { color: var(--ink); font-weight: 500; }
+@container (max-width: 640px) {
+  .plan-comparison :is(table,tbody,tr) { display: block; }
+  .plan-comparison thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .plan-comparison tr { border-top: 1px solid var(--line); padding: 10px 0 14px; }
+  .guide-article .article .plan-comparison tr > td { display: grid; grid-template-columns: 34% 1fr; gap: 12px; border: 0; padding: 6px 0; }
+  .guide-article .article .plan-comparison tr > td:first-child { display: block; font-size: 16px; font-weight: 600; }
+  .plan-comparison td[data-label]::before { content: attr(data-label); color: var(--ink); }
+}
+</style>
+</head>
 <body>
 
   <a class="skip" href="#main">跳到正文</a>
@@ -31,25 +57,25 @@
   <main class="wrap site-frame subpage guide-article" id="main">
 <div class="page-head">
 <p class="crumb"><a href="/">首页</a> / <a href="/guides">使用指南</a> / Codex CLI 安装与排查</p>
-<h1>Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查</h1>
+<h1>Codex CLI 与桌面版安装、登录及报错排查</h1>
 <p class="lead">OpenAI 把 Codex 做成了几种不同入口，底层共用你同一个 ChatGPT 账号的订阅额度。本文从客户端怎么选、Windows 与 macOS 怎么装、登录前怎么清掉旧的中转站配置，讲到 OAuth 回调、地区不支持、429 与手机号验证四类高频报错的排查。</p>
 </div>
 <div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">本文目录</span><a href="#clients">客户端怎么选</a><a href="#install">Windows 与 macOS 安装</a><a href="#login">登录与额度核对</a><a href="#errors">高频报错排查</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
 
 <section class="section" id="clients"><h2>Codex CLI、桌面版与 IDE 扩展怎么选</h2>
 <p>OpenAI 把 Codex 做成了几种不同入口，但底层共用你同一个 ChatGPT 账号的订阅额度（5 小时短窗口与每周长窗口合并计算）。按自己的开发习惯挑一种装，或者同时装上按场景切换就行：</p>
-<div class="table-wrap" tabindex="0" role="region"><table>
+<div class="table-wrap compact-table plan-comparison"><table>
 <thead><tr><th>客户端形态</th><th>支持平台</th><th>主要安装途径</th><th>登录与计费方式</th><th>适合场景</th></tr></thead>
 <tbody>
-<tr><td>Codex CLI（命令行）</td><td>macOS / Linux / Windows（推荐 WSL2 或 PowerShell）</td><td>npm / Homebrew 全局安装</td><td>codex login 选 ChatGPT 订阅或 API Key</td><td>习惯终端工作流、自动化改代码与跑测试</td></tr>
-<tr><td>Codex 桌面版（ChatGPT App）</td><td>macOS / Windows</td><td>macOS 官网下载；Windows 支持免微软商店原包直下</td><td>Sign in with ChatGPT 走订阅额度</td><td>喜欢可视化多任务管理、审查代码改动 diff</td></tr>
-<tr><td>IDE 扩展（VS Code / Cursor 等）</td><td>全平台编辑器</td><td>编辑器扩展市场搜索官方 Codex 插件</td><td>与本地 ChatGPT 登录态联动</td><td>边写代码边在编辑器侧栏协作修改</td></tr>
+<tr><td>Codex CLI<span>（命令行）</span></td><td data-label="支持平台">macOS / Linux / Windows（推荐 WSL2 或 PowerShell）</td><td data-label="主要安装途径">npm / Homebrew 全局安装</td><td data-label="登录与计费方式">codex login 选 ChatGPT 订阅或 API Key</td><td data-label="适合场景">习惯终端工作流、自动化改代码与跑测试</td></tr>
+<tr><td>Codex 桌面版<span>（ChatGPT App）</span></td><td data-label="支持平台">macOS / Windows</td><td data-label="主要安装途径">macOS 官网下载；Windows 可<a href="/download/codex">直接下载 .msix</a></td><td data-label="登录与计费方式">Sign in with ChatGPT 走订阅额度</td><td data-label="适合场景">喜欢可视化多任务管理、审查代码改动 diff</td></tr>
+<tr><td>IDE 扩展<span>（VS Code / Cursor 等）</span></td><td data-label="支持平台">全平台编辑器</td><td data-label="主要安装途径">编辑器扩展市场搜索官方 Codex 插件</td><td data-label="登录与计费方式">与本地 ChatGPT 登录态联动</td><td data-label="适合场景">边写代码边在编辑器侧栏协作修改</td></tr>
 </tbody>
 </table></div></section>
 <section class="section" id="install"><h2>Windows 与 macOS 安装方式（含免微软商店直下）</h2>
 <ul>
 <li><strong>安装 Codex CLI：</strong>先确认本机已安装 Node.js（建议 LTS 长期支持版），在终端执行 <code>npm i -g @openai/codex</code>；macOS 用户也可以通过 Homebrew 安装。装完执行 <code>codex --version</code> 能打印出版本号即表示安装成功。Windows 用户如果项目本身在 Linux 工具链里跑，推荐在 WSL2 终端中安装使用，文件权限和 Shell 命令兼容性更好。</li>
-<li><strong>Windows 桌面版免微软商店直下：</strong>国内不少 Windows 电脑打不开 Microsoft Store、没登录外区微软账号，或者装了精简版系统找不到商店入口。可以直接到 ProdClub 的 Windows 版 Codex 下载页获取来自微软官方服务器、带 OpenAI 官方数字签名的 <code>.msix</code> 原包，下载后双击安装；若系统缺少应用安装程序组件，下载页也附了管理员终端一键安装命令。不要随便去第三方站点下来源不明的 <code>.exe</code> 魔改安装器，这类包常会暗中篡改配置把你的请求导流到陌生接口。</li>
+<li><strong>Windows 桌面版免微软商店直下：</strong>国内不少 Windows 电脑打不开 Microsoft Store、没登录外区微软账号，或者装了精简版系统找不到商店入口。可以直接到 <a href="/download/codex">Windows 版 Codex 下载页</a>获取来自微软官方服务器、带 OpenAI 官方数字签名的 <code>.msix</code> 原包，下载后双击安装；若系统缺少应用安装程序组件，下载页也附了管理员终端一键安装命令。不要随便去第三方站点下来源不明的 <code>.exe</code> 魔改安装器，这类包常会暗中篡改配置把你的请求导流到陌生接口。</li>
 <li><strong>macOS 桌面版：</strong>直接从 OpenAI 官网下载官方安装包，拖入应用程序目录即可使用。</li>
 </ul></section>
 <section class="section" id="login"><h2>登录与额度核对：别漏清旧的中转站配置</h2>
@@ -69,7 +95,7 @@
 </ul></section>
 <section class="section" id="faq"><h2>常见问题</h2>
 <h3>Windows 打不开微软商店，怎么安全安装官方 Codex 桌面版？</h3>
-<p>可以直接通过 ProdClub 的 Windows 版 Codex 下载页获取来自微软官方下载服务器、带 OpenAI 官方签名的 .msix 原包，下载后双击安装即可；如果精简版系统缺少应用安装程序组件，也能用下载页提供的管理员终端命令完成安装，不要下第三方魔改 exe。</p>
+<p>可以直接通过 <a href="/download/codex">Windows 版 Codex 下载页</a>获取来自微软官方下载服务器、带 OpenAI 官方签名的 .msix 原包，下载后双击安装即可；如果精简版系统缺少应用安装程序组件，也能用下载页提供的管理员终端命令完成安装，不要下第三方魔改 exe。</p>
 <h3>执行 codex login 后浏览器已经登录完成，为什么终端一直没反应？</h3>
 <p>多半是代理软件把 localhost 或 127.0.0.1 劫持进了代理通道，导致 OAuth 回调进不了本机监听端口。请把 localhost、127.0.0.1 加入代理绕过列表后重试；如果在远程 SSH 服务器上，请改用设备码登录（codex login --device-auth）。</p>
 <h3>已经开通了 ChatGPT Plus / Pro，为什么 Codex 里还是提示额度不足或走按量计费？</h3>

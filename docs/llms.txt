@@ -69,6 +69,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT Session 怎么获取？代充安全吗、权限边界与报错排查](https://prodclub.vip/tutorials/chatgpt-session-guide): Session 获取方法、安全边界与报错排查
 - [ChatGPT 降智、无法登录与封号怎么办？IP 排查、申诉流程与防封指南](https://prodclub.vip/tutorials/chatgpt-account-issues): 降智、无法登录与封号的分诊排查与申诉指南
 - [ChatGPT 代充退款和售后说明：什么时候能退、怎么退、多久到账](https://prodclub.vip/tutorials/topup-refund-support): 代充退款条件、申请路径、到账时间与售后规则
+- [下载 Windows 版 Codex](https://prodclub.vip/download/codex): x64 和 ARM64 安装包、签名核对与安装步骤
 - [Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查](https://prodclub.vip/tutorials/codex-cli-install): Codex CLI 与桌面版安装登录及报错排查
 - [Codex 登录要验证手机号，怎么接码？](https://prodclub.vip/tutorials/codex-sms-verification): Codex 首次登录的美国 +1 接码、倒计时、换号与绑定身份验证器
 - [Codex 额度什么时候重置？5 小时、每周额度和全员重置时间](https://prodclub.vip/tutorials/codex-quota-reset): Codex 5 小时与每周额度的重置规则

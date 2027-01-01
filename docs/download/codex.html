@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 官网下载：Windows 官方签名 .msix 原包直下（附 macOS / CLI 入口）｜ProdClub</title>
+<meta name="description" content="直接下载 Windows 版 Codex 的 x64 或 ARM64 .msix 安装包，查看签名核对、安装步骤及 macOS 和 Codex CLI 入口。">
+<link rel="canonical" href="https://prodclub.vip/download/codex">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Codex 官网下载：Windows 官方签名 .msix 原包直下（附 macOS / CLI 入口）｜ProdClub">
+  <meta property="og:description" content="直接下载 Windows 版 Codex 的 x64 或 ARM64 .msix 安装包，查看签名核对、安装步骤及 macOS 和 Codex CLI 入口。">
+  <meta property="og:url" content="https://prodclub.vip/download/codex">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=0cc71d2f3bf3"><script type="module" src="/assets/site.js?v=2269fa9657f4"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><style>
+.codex-dl { width:min(928px,calc(100% - 40px)); margin:auto; padding:128px 0 80px; color:var(--ink); line-height:1.75; }
+.codex-dl a:not(.download-main) { color:var(--accent); text-decoration:underline; text-underline-offset:4px; }
+.codex-dl small,.codex-dl nav { font-size:13px; }
+.codex-dl small { color:var(--accent); letter-spacing:.05em; }
+.dl-hero { display:grid; grid-template-columns:1fr 328px; align-items:end; gap:40px; margin:24px 0 60px; }
+.codex-dl h1 { font-size:clamp(32px,4vw,50px); letter-spacing:-.055em; line-height:1.14; font-weight:500; margin:12px 0 16px; }
+.codex-dl p { margin:0; color:var(--muted); }
+.download-box { border:1px solid var(--line); padding:20px; background:white; border-radius:16px; font-size:13px; }
+.download-main { display:block; text-align:center; border-radius:40px; padding:9px; background:#0c6538; color:white; font-size:14px; }
+.download-main:hover {background:#084828}
+.download-box p {text-align:center; margin:8px 0 12px}
+.download-box div {display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; padding-top:10px; border-top:1px solid var(--line)}
+.codex-dl section { border-top:1px solid var(--line); position:relative; padding:34px 0 44px 56px; }
+.codex-dl section::before { content:attr(data-step); position:absolute; left:0; top:39px; font-size:13px; color:var(--muted); }
+.codex-dl h2 { margin:0 0 20px; font-size:24px; font-weight:500; line-height:1.4; letter-spacing:-.035em; }
+.codex-dl :is(ol,ul) { margin:0; padding-left:1.25em; max-width:44rem; }
+.codex-dl li {margin:12px 0;overflow-wrap:anywhere}
+.codex-dl li::marker {color:var(--accent)}
+.codex-dl .origin { display:grid; grid-template-columns:repeat(3,1fr); list-style:none; gap:8px; padding:0; max-width:none; font-size:14px; }
+.origin li { position:relative; border-top:1px solid var(--line); padding-top:18px; }
+.origin li::before {content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border:2px solid #cdd5cf;border-radius:50%;background:white}
+.origin li:last-child::before {border-color:var(--accent)}
+.origin p,.dl-related span {font-size:13px;color:var(--muted)}
+.dl-cmd {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#102219;color:white;padding:12px 16px;border-radius:12px;margin:14px 0;font-size:14px}
+.dl-cmd button {background:transparent;color:white;border:1px solid #758a7c;border-radius:14px;cursor:pointer;padding:3px 12px}
+.dl-related { display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px; }
+.codex-dl .dl-related a {border:1px solid var(--line);padding:16px;border-radius:14px;text-decoration:none}
+.dl-related a:hover {background:white}
+.dl-related span {display:block}
+.codex-dl .dl-end {display:grid;grid-template-columns:1fr 328px;align-items:center;gap:20px;padding-left:0}
+@media(max-width:760px){
+.codex-dl {padding-top:96px}
+.dl-hero,.codex-dl .dl-end,.codex-dl .origin,.dl-related {grid-template-columns:minmax(0,1fr);gap:16px}
+.dl-hero {margin-bottom:32px}
+.codex-dl section {padding:28px 0}
+.codex-dl section::before {top:31px}
+.codex-dl [data-step] h2 {padding-left:32px}
+.codex-dl h2 {font-size:21px}
+.download-box {padding:16px}
+}
+</style></head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<!-- @include header -->
+<main id="main" class="codex-dl">
+<nav aria-label="面包屑"><a href="/help">帮助中心</a>　/　Windows 版 Codex</nav>
+<div class="dl-hero">
+<div><small>WINDOWS 版 CODEX</small>
+<h1>官方安装包，<br>不用打开微软商店</h1>
+<p>网络正常时推荐直接从微软商店或 OpenAI 官网安装；本页专为连不上微软商店、或精简版 Windows 缺商店组件的用户提供同款官方微软签名 .msix 原包直下。</p></div>
+<div class="download-box">
+<a class="download-main" href="https://prodclub.ai/api/v1/downloads/codex-windows">下载 Windows 版</a>
+<p>x64 · 约 930 MB · .msix</p>
+<div><a href="https://prodclub.ai/api/v1/downloads/codex-windows?arch=arm64">骁龙等 ARM 电脑用 ARM 版</a><span>约 1 GB</span></div>
+</div>
+</div>
+<section data-step="01"><h2>这个文件从哪来</h2>
+<ol class="origin"><li>OpenAI 发布<p>包名 OpenAI.Codex，发布者 OpenAI</p></li>
+<li>微软签名<p>和商店里的同一个文件，带微软商店的签名</p></li>
+<li>下到你的电脑<p>从微软的下载服务器直接下，不经过我们</p></li></ol></section>
+<section data-step="02"><h2>你可以自己核对</h2>
+<ul><li>浏览器的下载记录里，来源是 microsoft.com 的地址。</li>
+<li>双击安装时，安装窗口上写着「发布者：OpenAI」。</li>
+<li>Windows 会验证安装包的签名。如果签名无效或发布者不符，请停止安装。</li>
+<li>网上有些「Codex 安装器」是 .exe，装的时候会顺手改你的配置，让 Codex 走他们的接口。这里只有 OpenAI 的原包，什么也不夹带。</li></ul></section>
+<section data-step="03"><h2>三步装好</h2>
+<ol><li>双击下载好的 .msix，确认发布者为 OpenAI 后，在弹出的窗口里点「安装」。</li>
+<li>装好后在开始菜单里打开「ChatGPT」，Codex 就在里面。</li>
+<li>用你的 ChatGPT 账号登录。以后它会自己更新。</li></ol></section>
+<section data-step="04"><h2>遇到这些情况</h2>
+<ul><li><strong>浏览器提示「不安全的下载」或「通常不会下载此文件」</strong>：微软下载服务器可能使用 HTTP。先核对下载来源和文件签名。无法确认时，请改用下方微软商店或 OpenAI 官网入口。</li>
+<li><strong>双击没反应，或者提示要装「应用安装程序」</strong>：系统里少了这个组件，多见于精简版 Windows。确认安装包来源和签名后，右键开始按钮，选「终端（管理员）」（Windows 10 上叫「Windows PowerShell（管理员）」）。在 PowerShell 中粘贴下面这行，留一个空格，再把下载好的文件拖进窗口，按回车。
+<div class="dl-cmd"><code>Add-AppxPackage -Path </code><button type="button" id="copy-command">复制</button></div></li>
+<li>偶尔微软那边一时查不到下载地址，会改从 OpenAI 自己的服务器下，还是同一个文件，只是国内可能慢一些。</li>
+<li>网络可以正常打开微软商店时，优先直接从商店安装（自动更新更省心）：<a href="https://apps.microsoft.com/detail/9PLM9XGG6VKS">打开 Microsoft Store 官方页</a></li>
+<li>macOS / Windows / Linux 官方安装包总入口：<a href="https://chatgpt.com/download">打开 OpenAI 官网下载页</a></li>
+<li>想在终端用命令行安装 Codex CLI（官方一键脚本 / npm / Homebrew）或排查登录报错：<a href="/tutorials/codex-cli-install">查看 Codex 全平台安装与使用教程</a></li></ul></section>
+<section><small>延伸阅读</small><h2>装好 Codex 之后</h2><a href="/guides">全部使用指南</a>
+<div class="dl-related">
+<a href="/tutorials/codex-cli-install">Codex 全平台安装与使用教程<span>官网、微软商店、CLI 命令与登录报错排查</span></a>
+<a href="/tutorials/codex-sms-verification">Codex 登录手机号验证接码<span>美国 +1 接码与常见排查</span></a>
+<a href="/tutorials/codex-topup">Codex 订阅与登录说明<span>额度跟着 ChatGPT Plus / Pro 订阅走</span></a>
+<a href="https://prodclub.ai/radar">Codex 重置雷达<span>查看全员重置倒计时与历史公告</span></a>
+</div></section>
+<section class="dl-end"><h2>准备好了，就从这里下</h2><div class="download-box">
+<a class="download-main" href="https://prodclub.ai/api/v1/downloads/codex-windows">下载 Windows 版</a>
+<p>x64 · 约 930 MB · .msix</p>
+<div><a href="https://prodclub.ai/api/v1/downloads/codex-windows?arch=arm64">骁龙等 ARM 电脑用 ARM 版</a><span>约 1 GB</span></div>
+</div></section>
+</main>
+<!-- @include footer -->
+<script>
+const copy = document.querySelector("#copy-command");
+copy.addEventListener("click", async () => {
+  const command = copy.previousElementSibling.textContent;
+  try {
+    await navigator.clipboard.writeText(command);
+    copy.textContent = "已复制";
+    setTimeout(() => { copy.textContent = "复制"; }, 1800);
+  } catch { window.prompt("请手动复制命令", command); }
+});
+</script>
+</body></html>
