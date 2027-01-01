@@ -21,7 +21,30 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=articles20270101m"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script src="/assets/guide-article.js" defer></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=articles20270101m"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script src="/assets/guide-article.js" defer></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script>
+<style>
+.plan-comparison { container-type: inline-size; }
+.article .plan-comparison table { table-layout: fixed; min-width: 0; }
+.guide-article .article .plan-comparison tr > :is(th,td) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  padding: 12px 7px;
+  line-height: 1.65;
+}
+.subpage .article .plan-comparison th:first-child { width: 22%; }
+.plan-comparison th:nth-child(2) { width: 17%; }
+.plan-comparison th:last-child { width: 21%; }
+.plan-comparison td:first-child { color: var(--ink); font-weight: 500; }
+@container (max-width: 640px) {
+  .plan-comparison :is(table,tbody,tr) { display: block; }
+  .plan-comparison thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .plan-comparison tr { border-top: 1px solid var(--line); padding: 10px 0 14px; }
+  .guide-article .article .plan-comparison tr > td { display: grid; grid-template-columns: 34% 1fr; gap: 12px; border: 0; padding: 6px 0; }
+  .guide-article .article .plan-comparison tr > td:first-child { display: block; font-size: 16px; font-weight: 600; }
+  .plan-comparison td[data-label]::before { content: attr(data-label); color: var(--ink); }
+}
+</style>
+</head>
 <body>
 
   <a class="skip" href="#main">跳到正文</a>
@@ -38,13 +61,13 @@
 
 <section class="section" id="core"><h2>Team / Business、Plus 与 Pro 的核心区别</h2>
 <p>Plus 和 Pro 绑定在你自己的个人空间里，按单人月付；Team / Business 则是一个独立的团队工作空间。官方标准席位按月付 $25/席位或年付 $20/席位，工作空间可以从 1 个付费席位起订，并提供管理员控制台、成员席位增删、共享自定义 GPT，以及默认不将工作空间数据用于模型训练的策略。先用一张表对照四者的核心定位：</p>
-<div class="table-wrap" tabindex="0" role="region"><table>
+<div class="table-wrap compact-table plan-comparison"><table>
 <thead><tr><th>套餐版本</th><th>官方定价与门槛</th><th>额度与 Codex 定位</th><th>空间归属与隐私</th><th>国内付款与报销</th></tr></thead>
 <tbody>
-<tr><td>ChatGPT Plus</td><td>$20 / 月，1 人起</td><td>标准付费模型与基础 Codex 额度</td><td>完全归属个人账号，记录长期留存</td><td>支持支付宝原号直充，开票事项咨询客服即可</td></tr>
-<tr><td>Team / Business</td><td>$25/月或年付 $20/月/席，可从 1 席起</td><td>团队协作常规额度，面向协同办公</td><td>归属工作空间，管理员可增删席位</td><td>官方仅收外币卡，国内报销无税控发票</td></tr>
-<tr><td>ChatGPT Pro 5x 档（对应 Pro 100）</td><td>$100 / 月，1 人起</td><td>明显高于 Plus/Team 的推理与 Codex 倍率</td><td>完全归属个人账号，报价支持覆盖且地区一致时可覆盖升级</td><td>支持支付宝原号直充，开票事项咨询客服即可</td></tr>
-<tr><td>ChatGPT Pro 20x 档（对应 Pro 200）/ 50x 档（对应 Pro 500）</td><td>$200 / $500 月，1 人起</td><td>全天重度 Codex 与多任务并行主力档位</td><td>完全归属个人账号，与历史对话无缝衔接</td><td>支持支付宝/USDT，团队团单开票事项咨询客服即可</td></tr>
+<tr><td>ChatGPT Plus</td><td data-label="官方定价与门槛">$20 / 月，1 人起</td><td data-label="额度与 Codex 定位">标准付费模型与基础 Codex 额度</td><td data-label="空间归属与隐私">完全归属个人账号，记录长期留存</td><td data-label="国内付款与报销">支持支付宝原号直充，开票事项咨询客服即可</td></tr>
+<tr><td>Team / Business</td><td data-label="官方定价与门槛">$25/月或年付 $20/月/席，可从 1 席起</td><td data-label="额度与 Codex 定位">团队协作常规额度，面向协同办公</td><td data-label="空间归属与隐私">归属工作空间，管理员可增删席位</td><td data-label="国内付款与报销">官方仅收外币卡，国内报销无税控发票</td></tr>
+<tr><td>ChatGPT Pro 5x 档（对应 Pro 100）</td><td data-label="官方定价与门槛">$100 / 月，1 人起</td><td data-label="额度与 Codex 定位">明显高于 Plus/Team 的推理与 Codex 倍率</td><td data-label="空间归属与隐私">完全归属个人账号，报价支持覆盖且地区一致时可覆盖升级</td><td data-label="国内付款与报销">支持支付宝原号直充，开票事项咨询客服即可</td></tr>
+<tr><td>ChatGPT Pro 20x 档（对应 Pro 200）/ 50x 档（对应 Pro 500）</td><td data-label="官方定价与门槛">$200 / $500 月，1 人起</td><td data-label="额度与 Codex 定位">全天重度 Codex 与多任务并行主力档位</td><td data-label="空间归属与隐私">完全归属个人账号，与历史对话无缝衔接</td><td data-label="国内付款与报销">支持支付宝/USDT，团队团单开票事项咨询客服即可</td></tr>
 </tbody>
 </table></div></section>
 <section class="section" id="workspace"><h2>工作空间隔离：为什么加入 Team 后聊天记录会分开</h2>
