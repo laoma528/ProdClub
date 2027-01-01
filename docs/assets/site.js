@@ -280,13 +280,16 @@ function retargetFaq(state) {
     state.resizeFrame = window.requestAnimationFrame(() => { state.resizeFrame = null; if (state.animation)
         animateFaqState(state); });
 }
-document.querySelectorAll('.faq').forEach(group => {
-    const items = [...group.querySelectorAll('details')].filter(item => item.closest('.faq') === group);
+const faqGroups = '.faq, .help-list';
+document.querySelectorAll(faqGroups).forEach(group => {
+    const items = [...group.querySelectorAll('details')].filter(item => item.closest(faqGroups) === group);
     items.forEach(item => {
         const summary = [...item.children].find(child => child.tagName === 'SUMMARY');
         if (!summary)
             return;
-        const state = { item, summary, siblings: items, targetOpen: item.open, originalHeight: item.style.height, animation: null, resizeFrame: null };
+        const state = { item, summary,
+            // Search results expose every matching answer at once.
+            get siblings() { return group.closest('.is-searching') ? [] : items; }, targetOpen: item.open, originalHeight: item.style.height, animation: null, resizeFrame: null };
         faqControllers.set(item, state);
         summary.addEventListener('click', event => {
             if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || reducedMotion.matches || typeof item.animate !== 'function')
@@ -464,4 +467,4 @@ document.querySelectorAll('a[data-service-placement]').forEach(link => {
         }));
     });
 });
-export {};
+export { setFaqOpen };

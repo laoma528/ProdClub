@@ -21,7 +21,7 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=help20270101c"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=0cc71d2f3bf3"><script type="module" src="/assets/site.js?v=2269fa9657f4"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script></head>
 <body>
 
   <a class="skip" href="#main">跳到正文</a>
@@ -154,7 +154,8 @@
       <figcaption id="screenshot-caption"></figcaption>
     </figure>
   </dialog>
-<script>
+<script type="module">
+import { setFaqOpen } from "/assets/site.js?v=2269fa9657f4";
 (() => {
   const root = document.querySelector(".help-center");
   const search = root.querySelector("#help-search");
@@ -183,9 +184,10 @@
   }
   function filter() {
     const query = search.value.trim().toLowerCase();
+    root.classList.toggle("is-searching", Boolean(query));
     items.forEach(item => {
       item.hidden = !item.textContent.toLowerCase().includes(query);
-      item.open = !!query && !item.hidden;
+      setFaqOpen(item, !!query && !item.hidden, false);
     });
     topics.forEach(topic => { topic.hidden = !topic.querySelector("details:not([hidden])"); });
     root.querySelector("#help-empty").classList.toggle("is-visible", topics.every(topic => topic.hidden));
@@ -214,7 +216,7 @@
     button.addEventListener("click", () => {
       clearSearch();
       const item = document.getElementById(button.dataset.helpJump);
-      item.open = true;
+      setFaqOpen(item, true);
       item.querySelector("summary").focus({preventScroll: true});
       item.scrollIntoView({block: "start"});
     });

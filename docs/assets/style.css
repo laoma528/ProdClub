@@ -2587,11 +2587,11 @@
 .reading-progress {
   transition: transform 120ms linear;
 }
-.faq details.is-faq-animating {
+:is(.faq, .help-list) details.is-faq-animating {
   overflow: hidden;
   will-change: height;
 }
-.faq details.is-faq-animating summary:focus-visible {
+:is(.faq, .help-list) details.is-faq-animating summary:focus-visible {
   outline-offset: -3px;
 }
 .faq .faq-plus::after {
@@ -2599,6 +2599,27 @@
 }
 .faq details.is-faq-closing .faq-plus::after {
   transform: rotate(90deg);
+}
+/* Rotate both strokes together on the homepage and help center. */
+:is(#faq, .help-list) .faq-plus {
+  transition: transform .24s cubic-bezier(.218,1,.362,1), color .18s cubic-bezier(.218,1,.362,1);
+  color: var(--muted);
+  transform-origin: 8px 7.5px;
+}
+:is(#faq, .help-list) .faq-plus::before,
+:is(#faq, .help-list) .faq-plus::after {
+  background: currentColor;
+}
+:is(#faq, .help-list) details .faq-plus::after {
+  transform: rotate(90deg);
+  transition: none;
+}
+:is(#faq, .help-list) details[open]:not(.is-faq-closing) .faq-plus {
+  transform: rotate(45deg);
+  color: var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(#faq, .help-list) .faq-plus { transition: none; }
 }
 .feature-card, .pricing-card, .workflow-step {
   transition: transform .4s var(--ease-micro), border-color .4s var(--ease-micro), box-shadow .4s var(--ease-micro);
