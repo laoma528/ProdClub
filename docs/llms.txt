@@ -30,7 +30,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 
 - [订单与售后](https://prodclub.vip/help): 订单找回、未开通处理与售后入口
 - [开通后核对](https://prodclub.vip/verify-subscription): 核对订阅状态及未生效处理
-- [使用指南](https://prodclub.vip/guides): ChatGPT Plus / Pro 充值、国内开通、Codex、Gemini 与售后说明目录
+- [使用指南](https://prodclub.vip/guides): 给准备充值或已经充值的顾客看的目录，覆盖 ChatGPT Plus / Pro 充值、国内开通、Codex、Gemini 与售后说明
 - [联系与支持](https://prodclub.vip/contact): 联系方式和订单问题处理
 
 ## 使用教程与产品动态

@@ -21,20 +21,20 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=d491a2a0199b"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=articles20270101j"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script src="/assets/guide-article.js" defer></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 
   <a class="skip" href="#main">跳到正文</a>
   <div class="reading-progress" aria-hidden="true"></div>
   <!-- @include header -->
 
-  <main class="wrap site-frame subpage" id="main">
+  <main class="wrap site-frame subpage guide-article" id="main">
 <div class="page-head">
-<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / 付款失败排查</p>
+<p class="crumb"><a href="/">首页</a> / <a href="/guides">使用指南</a> / 付款失败排查</p>
 <h1>ChatGPT 付款失败、银行卡被拒怎么办？常见原因与解决办法</h1>
 <p class="lead">结账时提示银行卡被拒，多半不是 OpenAI 的决定，而是发卡银行没让这笔交易通过。先核对卡信息、找银行、完成 3D 验证；如果问题出在卡的发行地，国内发行的卡大多过不了，没有海外卡可以改用代充，支付宝付款。</p>
 </div>
-<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#why">卡为什么会被拒</a><a href="#check">先自己查这几样</a><a href="#bank">找银行能解决的情况</a><a href="#region">换卡也没用：卡的发行地</a><a href="#virtual">虚拟卡、礼品卡为什么也常失败</a><a href="#renew">续费时扣款失败</a><a href="#topup">没有海外卡：改用代充</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">本文目录</span><a href="#why">卡为什么会被拒</a><a href="#check">先自己查这几样</a><a href="#bank">找银行能解决的情况</a><a href="#region">换卡也没用：卡的发行地</a><a href="#virtual">虚拟卡、礼品卡为什么也常失败</a><a href="#renew">续费时扣款失败</a><a href="#topup">没有海外卡：改用代充</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
 
 <section class="section" id="why"><h2>卡为什么会被拒</h2>
 <p>被拒通常不是 OpenAI 的决定，而是发卡银行没让这笔交易通过。OpenAI 自己也说，银行一般不会把拒付的具体原因告诉他们，所以结账页上只有一句笼统的提示。</p>
@@ -65,8 +65,9 @@
 </ul>
 <p>几条路的对比见《<a href="/tutorials/chatgpt-plus-china">国内开通 ChatGPT Plus</a>》。</p></section>
 <section class="section" id="renew"><h2>续费时扣款失败</h2>
-<p>已经订阅了一阵，某个月突然扣款失败、订阅停了，原因和上面一样：卡过期了、余额不够、银行拦了，或者这张卡不再被接受。</p>
-<p>要注意一点：在账号里换上一张新卡，不等于补上了失败的那一期。订阅有没有恢复，要回到订阅的地方确认：网页订的看 ChatGPT 的设置，应用商店订的看商店的订阅页面。订阅已经停了的，账号会变回免费版，聊天记录都在，接下来怎么办见《<a href="/tutorials/chatgpt-plus-renew">ChatGPT Plus 续费</a>》。</p></section>
+<p>已经订阅了一阵，某个月突然扣款失败、订阅停了，原因和上面一样：卡过期了、余额不够、银行拦了，或者这张卡不再被接受。先查看 ChatGPT 网页端「设置 → 账单」，确认有无未支付账单。通过应用商店订阅的用户也要检查原渠道的扣款记录。</p>
+<p>如果是代充开通，开通时通常会关闭自动续费。自行打开后，ChatGPT 会在到期时尝试从代付卡扣款。扣款被拒后可能进入逾期宽限期，请暂停使用并关闭自动续费。如有未支付账单，请先联系客服核对处理。账单结清、原订阅结束并恢复免费版后，再按《<a href="/tutorials/chatgpt-plus-renew">ChatGPT Plus 续费</a>》下单。</p>
+<p>要注意一点：在账号里换上一张新卡，不等于补上了失败的那一期。订阅有没有恢复，要回到订阅的地方确认：网页订的看 ChatGPT 的设置，应用商店订的看商店的订阅页面。</p></section>
 <section class="section" id="topup"><h2>没有海外卡：改用代充</h2>
 <p>如果问题出在卡的发行地，最省事的办法是不用自己的卡付。代充就是请别人替你付订阅费：你用支付宝付人民币，Plus 开到你自己正在用的账号上，不换号、不合租、不要密码。</p>
 <ul>

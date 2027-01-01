@@ -21,20 +21,20 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=d491a2a0199b"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=articles20270101j"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script src="/assets/guide-article.js" defer></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 
   <a class="skip" href="#main">跳到正文</a>
   <div class="reading-progress" aria-hidden="true"></div>
   <!-- @include header -->
 
-  <main class="wrap site-frame subpage" id="main">
+  <main class="wrap site-frame subpage guide-article" id="main">
 <div class="page-head">
-<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Session 获取与安全</p>
+<p class="crumb"><a href="/">首页</a> / <a href="/guides">使用指南</a> / Session 获取与安全</p>
 <h1>ChatGPT Session 怎么获取？代充安全吗、权限边界与报错排查</h1>
 <p class="lead">原号直充 ChatGPT Plus 或 Pro，为什么只要 Session、不要密码？本文讲清 Session 是什么、电脑端与手机端两步获取方法、开通即删的安全机制，以及空白页和解析失败的报错排查。</p>
 </div>
-<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#what">什么是 Session</a><a href="#get">两步获取方法</a><a href="#safety">交出 Session 安全吗</a><a href="#errors">常见报错排查</a><a href="#after">拿到之后做什么</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">本文目录</span><a href="#what">什么是 Session</a><a href="#get">两步获取方法</a><a href="#safety">交出 Session 安全吗</a><a href="#errors">常见报错排查</a><a href="#after">拿到之后做什么</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
 
 <section class="section" id="what"><h2>什么是 ChatGPT Session，为什么不要密码</h2>
 <p>你在浏览器里登录 chatgpt.com 之后，OpenAI 会给当前浏览器签发一段临时登录凭据，访问 <code>chatgpt.com/api/auth/session</code> 看到的那段大括号 <code>{...}</code> JSON 文本，就是通常说的 ChatGPT Session。</p>
