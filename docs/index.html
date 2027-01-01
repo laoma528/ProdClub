@@ -52,7 +52,11 @@
     .review-lane { scrollbar-width:none; }
   }
   @media (min-width:761px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
-    .review-ready .review-pause { display:inline-flex; }
+    .review-ready .review-pause {
+      display:inline-flex; opacity:0; pointer-events:none; transition:opacity .18s ease;
+    }
+    .review-ready:is(:hover,:focus-within) .review-pause,
+    .review-ready .review-pause[aria-pressed="true"] { opacity:1; pointer-events:auto; }
     .review-ready .review-hint { display:none; }
     .review-ready .review-lane:not(:focus-visible) {
       overflow:clip; scroll-snap-type:none;
@@ -63,6 +67,12 @@
     .review-ready .review-lane:nth-child(2):not(:focus-visible) .review-belt { animation:reviews-pan 56s linear -46s infinite reverse; }
     #voices.review-ready .review-stream:is(:hover,:focus-within,[data-paused]) .review-lane .review-belt { animation-play-state:paused; }
     @keyframes reviews-pan { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  }
+  @media (max-width:760px) {
+    .homepage .pricing-footnote-links { display:flex; flex-direction:column; gap:8px; padding-top:12px; }
+    .homepage .pricing-footnote-links > .text-link {
+      display:inline-flex; align-items:center; min-height:44px; margin:0; font-size:14px;
+    }
   }
   .homepage .section-rail { right:clamp(2px, 50% - 710px, 24px); }
   .plan-intro { max-width:none; margin-bottom:24px; }
