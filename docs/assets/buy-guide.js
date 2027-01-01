@@ -1,5 +1,5 @@
 // The timeline is illustrative. No forms, clipboard access, account data or order requests.
-const trigger = document.querySelector('[data-buy-guide]');
+const triggers = document.querySelectorAll('[data-buy-guide]');
 const chapters = [[0,'选报价'],[3.4,'下单'],[11.2,'付款'],[18.8,'交 Session'],[30.8,'开通']];
 const duration = 39;
 const captions = [
@@ -22,6 +22,7 @@ const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 const clock = seconds => '0:' + String(Math.floor(seconds)).padStart(2,'0');
 
 function makePlayer() {
+  let trigger;
   const host = document.createElement('div');
   const root = host.attachShadow({mode:'open'});
   root.innerHTML = `<style>
@@ -541,7 +542,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     trigger.setAttribute('aria-expanded','false');
     trigger.focus({preventScroll:true});
   });
-  return () => {
+  return opener => {
+    trigger=opener;
     oldOverflow=document.documentElement.style.overflow;
     document.documentElement.style.overflow='hidden';
     trigger.setAttribute('aria-expanded','true');
@@ -554,10 +556,10 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   };
 }
 
-if(trigger && typeof HTMLDialogElement!=='undefined') {
+if(typeof HTMLDialogElement!=='undefined') {
   let open;
-  trigger.addEventListener('click',()=>{
+  triggers.forEach(trigger=>trigger.addEventListener('click',()=>{
     open ??= makePlayer();
-    open();
-  });
+    open(trigger);
+  }));
 }
