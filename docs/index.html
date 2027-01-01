@@ -132,6 +132,37 @@
   .hero-char-canvas { transition: opacity 650ms linear; }
   .hero-spotlight-layer, .hero-ink-layer { transition: opacity 1400ms cubic-bezier(.22,.61,.36,1); }
   .hero.hero-is-lit .hero-spotlight-layer, .hero.hero-is-lit .hero-ink-layer { transition-duration: 120ms; }
+
+  /* A light continuation of the hero, fading into the lakeside footer. */
+  .closing {
+    isolation:isolate; padding:62px 0 68px;
+    color:#465b50;
+    background:radial-gradient(ellipse 64% 62% at 50% 51%, #e7f3eb 0%, transparent 100%),
+               linear-gradient(var(--canvas, #f6f7f6), #f5f6f5);
+  }
+  .closing::before { content:none; }
+  .closing .hero-char-layer { mask-image:linear-gradient(transparent, #000 31% 69%, transparent); }
+  .closing .closing-field { width:100%; height:100%; opacity:.062; }
+  .closing.is-lit :is(.hero-char-mask,.hero-spotlight-layer) { opacity:1; transition-duration:120ms; }
+  .closing>.wrap { z-index:2; }
+  .closing h2 { color:#162d20; margin-bottom:12px; }
+  .closing .actions { margin-top:24px; }
+  .homepage .lakeside .footer-main { border-top:0; }
+  .closing .button { min-width:138px; justify-content:center; color:white; background:var(--accent); border:1px solid transparent; }
+  .closing .button:hover { background:#10642f; }
+  .closing .button-secondary {
+    color:#21442e; border-color:#c6d8cb; background:rgba(255,255,255,.78);
+    backdrop-filter:blur(8px);
+  }
+  .closing .button-secondary:hover { background:white; border-color:#7aa087; }
+  @media (max-width:700px) {
+    .closing { padding:46px 0 52px; }
+    .closing h2 { line-height:1.32; }
+    .closing p:not(.section-kicker) { font-size:clamp(12px, 3.55vw, 15px); }
+    .closing .actions { flex-direction:row; gap:10px; }
+    .closing .button { min-width:116px; padding-inline:16px; }
+    .closing .closing-field { opacity:.05; }
+  }
 </style>
 </head>
 <body class="homepage">
@@ -254,7 +285,13 @@
 <section class="home-section faq-section" id="faq"><div class="wrap faq-layout"><div class="section-heading" data-reveal><h2>常见问题</h2><div class="faq-contact"><span>已有订单需要帮助？</span><a class="text-link" href="/help">查看订单帮助 <span aria-hidden="true">→</span></a></div></div><div class="faq"><details open><summary><span class="faq-number">01</span><span class="question-text">这是充值到自己的账号吗？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>是。GPT代充就是把 Plus / Pro 开到你自己的账号上，不换号、不共享。付款后按原订单提示提交一次 Session，系统自动开通；无需提供账号密码。</p></div></details><details><summary><span class="faq-number">02</span><span class="question-text">优惠码 NJJU47 怎么用？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>下单时核对优惠码 NJJU47；从其他入口进入充值站，也可手动填写。实际优惠和应付金额以订单页为准，不假定进入链接后一定自动填码。</p></div></details><details><summary><span class="faq-number">03</span><span class="question-text">已有 Plus，可以提前续费或升级吗？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>本服务 Plus 不能覆盖、叠加或提前续费，需等原订阅到期。菲区付费 Plus 可以直接升级 Pro，升级后联系客服可退 Plus 差价，外购的菲区 Plus 也可处理；USDT 不适用此升级路径。其他地区 Plus 需等原订阅到期后再开。<a href="/before-purchase">查看完整条件</a>。</p></div></details><details><summary><span class="faq-number">04</span><span class="question-text">iOS 订阅到期了，为什么仍无法开通？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>App Store 订阅到期后可能仍有宽限期，一般为 72 小时。即使账号已显示免费版，也要等实际宽限期结束；不能仅凭等满 72 小时判断一定符合条件。</p></div></details><details><summary><span class="faq-number">05</span><span class="question-text">开通需要多久？Session 在哪里提交？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>交一次 Session 自动开通，最快 1 分钟到账，实际进度以原订单为准。只在充值站的原订单交付页面提交 Session；本站不收集密码、Session 或订单个人信息。</p></div></details><details><summary><span class="faq-number">06</span><span class="question-text">充值失败怎么办？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>充值失败立即全额原路退款，不设门槛。若付款后仍未开通，先检查订单是否需要补充开通信息，再核对账号状态，通过原订单联系客服，不要重复下单。已开通后的其他售后按商品与订单说明处理。</p></div></details><details><summary><span class="faq-number">07</span><span class="question-text">会有账号风控风险吗？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>通过美国实体卡与企业级通道充值，上万充值量沉淀，账号风险率低于万分之一。出现账号风控情况，大概率与节点IP不干净（推荐使用家宽节点）、破甲行为、多人共享、API 转发等行为有关。请遵守 OpenAI 使用规则。</p></div></details><details><summary><span class="faq-number">08</span><span class="question-text">企业可以批量充值或对公转账吗？</span><span class="faq-plus" aria-hidden="true"></span></summary><div class="faq-answer"><p>支持企业批量代充与对公转账，请先咨询客服确认。企业付款能力不等于支持给 Team、Business 或 Enterprise 团队账号开个人订阅；本服务的个人套餐不适用于这些团队账号。</p></div></details></div></div></section>
 
 <!-- Closing CTA -->
-<section class="closing"><div class="wrap"><h2>选好套餐，<br class="mobile-break">充值到自己的账号</h2><p>支付宝付款 · 最快 1 分钟开通 · 失败全额原路退</p><div class="actions"><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="closing">立即充值 <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#pricing">比较套餐 <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="closing" id="closing">
+  <div class="hero-char-layer" aria-hidden="true">
+    <div class="hero-spotlight-layer"></div>
+    <canvas class="closing-field"></canvas>
+    <div class="hero-char-mask"><canvas class="hero-char-canvas"></canvas></div>
+  </div>
+  <div class="wrap"><h2>选好套餐，<br class="mobile-break">充值到自己的账号</h2><p>支付宝付款 · 最快 1 分钟开通 · 失败全额原路退</p><div class="actions"><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="closing">立即充值</a><a class="button button-secondary" href="#pricing">比较套餐</a></div></div></section>
 
 </main>
 
@@ -270,7 +307,7 @@
 <script>
 (function(){var el=document.querySelector('[data-count-target]');if(!el)return;var target=+el.getAttribute('data-count-target');function fmt(n){return n.toLocaleString('en-US')+'+';}if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){el.textContent=fmt(target);return;}var done=false;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1200,1);var eased=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(target*eased));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}});},{threshold:.4});io.observe(el);})();
 </script>
-<script type="module" src="/assets/hero-ripple.js?v=65bb2101ce9f"></script>
+<script type="module" src="/assets/hero-ripple.js?v=4bae6adcbadf"></script>
 <script>
 {
   const reviews = document.querySelector('#voices');

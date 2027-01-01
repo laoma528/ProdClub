@@ -1,5 +1,4 @@
-(() => {
-  const hero = document.getElementById('hero');
+function setupRipple(hero) {
   const layer = hero?.querySelector('.hero-char-layer');
   if (!layer) return;
 
@@ -47,7 +46,7 @@
     const media = hero.querySelector('.hero-media')?.getBoundingClientRect();
     const blocks = [];
     const range = document.createRange();
-    for (const element of hero.querySelectorAll('h1, .lead, .section-kicker, .hero-checks li')) {
+    for (const element of hero.querySelectorAll('h1, .closing h2, .closing p, .lead, .section-kicker, .hero-checks li')) {
       range.selectNodeContents(element);
       for (const box of range.getClientRects()) {
         if (box.width) blocks.push(box);
@@ -148,7 +147,43 @@
     stop();
     cells = null;
   }
-  if (typeof ResizeObserver !== 'undefined') new ResizeObserver(resize).observe(layer);
+  const field = layer.querySelector('.closing-field');
+  if (field) {
+    // Draw once per size. Hover reveals a copy through the same mask as the hero.
+    const highlight = layer.querySelector('.hero-char-canvas');
+    let visible = false;
+    function renderField() {
+      if (!visible) return;
+      const rect = layer.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      stop();
+      prepare(rect, Math.min(2, window.devicePixelRatio || 1));
+      field.width = highlight.width = canvas.width;
+      field.height = highlight.height = canvas.height;
+      const base = field.getContext('2d');
+      for (const cell of cells) {
+        const symbol = Math.floor(cell.seed * alphabet.length);
+        base.globalAlpha = cell.weight ** 2 * (.28 + cell.seed * .72);
+        base.drawImage(atlas, symbol * pitch, 0, pitch, pitch * 2, cell.left, cell.top, pitch, pitch * 2);
+      }
+      highlight.getContext('2d').drawImage(field, 0, 0);
+    }
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (visible && !cells) renderField();
+    }, {rootMargin:'200px'}).observe(layer);
+    new ResizeObserver(() => { resize(); renderField(); }).observe(layer);
+    const dim = () => hero.classList.remove('is-lit');
+    hero.addEventListener('pointermove', event => {
+      if (reduce.matches || event.pointerType === 'touch') return;
+      const rect = layer.getBoundingClientRect();
+      layer.style.setProperty('--lx', (event.clientX - rect.left) / rect.width);
+      layer.style.setProperty('--ly', (event.clientY - rect.top) / rect.height);
+      hero.classList.add('is-lit');
+    }, {passive:true});
+    hero.addEventListener('pointerleave', dim);
+    reduce.addEventListener('change', dim);
+  } else if (typeof ResizeObserver !== 'undefined') new ResizeObserver(resize).observe(layer);
   else window.addEventListener('resize', resize);
   reduce.addEventListener('change', stop);
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
@@ -168,4 +203,7 @@
     waves.push(createWave(x, y));
     if (!frame) frame = requestAnimationFrame(paint);
   }, { passive: true });
-})();
+}
+
+setupRipple(document.getElementById('hero'));
+setupRipple(document.getElementById('closing'));
