@@ -83,7 +83,7 @@
 <ul>
 <li><strong>命令行登录：</strong>在终端运行 <code>codex login</code>，选择「Sign in with ChatGPT」，终端会拉起系统默认浏览器完成 OpenAI 登录并自动回传授权；桌面端直接点登录按钮选同一个 ChatGPT 账号即可。</li>
 <li><strong>核对当前套餐与额度：</strong>登录完成后运行 <code>codex login status</code> 确认已绑定目标账号；进入交互会话后输入 <code>/status</code>，能直接看到当前识别到的是 Plus 还是 Pro，以及 5 小时和每周两个窗口的剩余比例。</li>
-<li><strong>以前用过中转站或 CC Switch 必须先清理：</strong>只要本机 <code>~/.codex/config.toml</code>（Windows 在 <code>%USERPROFILE%\.codex\config.toml</code>）里还留着 <code>model_provider = "custom"</code>、第三方 <code>base_url</code> 或 <code>127.0.0.1:15721</code>，或者环境变量里设过 <code>OPENAI_API_KEY</code>、<code>OPENAI_BASE_URL</code>，Codex 就不会走你的官方订阅额度。把这些残留彻底清干净再重登即可。想比较 API 和订阅哪种划算，也可以看《<a href="/tutorials/api-vs-plus">OpenAI API 与 Plus 订阅对比</a>》。</li>
+<li><strong>以前用过中转站或 CC Switch 必须先清理：</strong>只要本机 <code>~/.codex/config.toml</code>（Windows 在 <code>%USERPROFILE%\.codex\config.toml</code>）里还留着 <code>model_provider = "custom"</code>、第三方 <code>base_url</code> 或 <code>127.0.0.1:15721</code>，或者环境变量里设过 <code>OPENAI_API_KEY</code>、<code>OPENAI_BASE_URL</code>，Codex 就不会走你的官方订阅额度。把这些残留彻底清干净再重登即可。详细操作见帮助中心的「<a href="/help#faq-codex-switch">Codex 用过中转站或 CC Switch，怎么换回 ChatGPT 官方登录？</a>」</li>
 </ul></section>
 <section class="section" id="errors"><h2>高频报错排查：OAuth 回调、地区不支持、429 与手机号验证</h2>
 <p>安装和登录阶段最常撞到的四类问题，按下面对症排查基本都能在几分钟内解开：</p>
