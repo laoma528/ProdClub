@@ -1634,6 +1634,12 @@
     max-width: 100%;
     border-radius: 16px;
   }
+  .article pre {
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
   .article table {
     border-collapse: collapse;
     width: 100%;
@@ -3708,6 +3714,27 @@
 .pricing-card[data-plan] .plan-details { margin-block-end: 12px; }
 .pricing-card[data-plan] .plan-details li:last-child { margin-block-end: 0; }
 .pricing-card[data-plan] > .text-link { margin-block-start: 0; }
+
+.guide-hub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guide-hub-list li {
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.guide-hub-list a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+.guide-hub-list a:hover,
+.guide-hub-list a:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+}
 
 @media (max-width: 760px) {
   .subpage .article :is(p, li, blockquote) {

@@ -30,12 +30,16 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 
 - [订单与售后](https://prodclub.vip/help): 订单找回、未开通处理与售后入口
 - [开通后核对](https://prodclub.vip/verify-subscription): 核对订阅状态及未生效处理
-- [购买指南](https://prodclub.vip/guides): 购买前后操作指南目录
+- [使用指南](https://prodclub.vip/guides): ChatGPT Plus / Pro 充值、国内开通、Codex、Gemini 与售后说明目录
 - [联系与支持](https://prodclub.vip/contact): 联系方式和订单问题处理
 
 ## 使用教程与产品动态
 
 - [OpenAI、ChatGPT 与 Codex 教程](https://prodclub.vip/tutorials): 官方使用教程、入门资源和产品动态
+- [Codex 所选模型当前容量不足怎么办？Selected model is at capacity 排查指南](https://prodclub.vip/tutorials/codex-capacity): 分清容量不足、额度用完和账号限制，再查状态页、换模型并提交反馈
+- [Codex vs Claude Code 怎么选？价格、额度、工作流与国内开通对比](https://prodclub.vip/tutorials/codex-vs-claude-code): 两边订阅档位、工作流和国内开通门槛对照
+- [Gemini 开通前准备：核对账号地区、Play 设置与付款资料](https://prodclub.vip/tutorials/gemini-open-prep): 下单前核对个人 Gmail 地区、Play 验证偏好和付款资料
+- [Meta Muse AI 怎么用？邀请 Token、成品号与 IP 要求](https://prodclub.vip/tutorials/muse-ai): 邀请 Token、成品号与 IP 要求，并说明这与 ChatGPT 原号直充不是同一类交付
 
 - [没有海外信用卡怎么开通 ChatGPT Plus](https://prodclub.vip/tutorials/no-credit-card-chatgpt-plus): 官网付款被拒的原因、支付宝代充到自己账号的流程与 App 内购买等替代路径
 - [ChatGPT Plus 和 Pro 怎么选](https://prodclub.vip/tutorials/plus-vs-pro): 按用量和推理需求选档，含 Pro 档位对应关系说明
@@ -66,7 +70,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [ChatGPT 降智、无法登录与封号怎么办？IP 排查、申诉流程与防封指南](https://prodclub.vip/tutorials/chatgpt-account-issues): 降智、无法登录与封号的分诊排查与申诉指南
 - [ChatGPT 代充退款和售后说明：什么时候能退、怎么退、多久到账](https://prodclub.vip/tutorials/topup-refund-support): 代充退款条件、申请路径、到账时间与售后规则
 - [Codex CLI 与桌面版安装登录教程：Windows / macOS 下载、OAuth 回调与报错排查](https://prodclub.vip/tutorials/codex-cli-install): Codex CLI 与桌面版安装登录及报错排查
-- [Codex 登录手机号验证：美国 +1 接码步骤、风控排查与退款说明](https://prodclub.vip/tutorials/codex-sms-verification): Codex 手机号验证的美国 +1 接码步骤与风控排查
+- [Codex 登录要验证手机号，怎么接码？](https://prodclub.vip/tutorials/codex-sms-verification): Codex 首次登录的美国 +1 接码、倒计时、换号与绑定身份验证器
 - [Codex 额度什么时候重置？5 小时、每周额度和全员重置时间](https://prodclub.vip/tutorials/codex-quota-reset): Codex 5 小时与每周额度的重置规则
 - [Claude Pro、Max、Ultra 怎么选？原 Max 5x、20x 改名后差在哪](https://prodclub.vip/tutorials/claude-pro-vs-max): Claude 内部选档，改名对照、三档额度对照、Pro 不够用的信号与 Max、Ultra 的分法
 - [ChatGPT Go 要不要升 Plus？Go、Plus、Pro 三档怎么选](https://prodclub.vip/tutorials/chatgpt-go-vs-plus): Go 与 Plus 差的五件具体事、升 Plus 的三个信号、留在 Go 的人群
@@ -78,7 +82,7 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [代充后发现不对劲怎么办？先做这 6 步止损](https://prodclub.vip/tutorials/topup-scam-recovery): 被坑后的止损顺序，先保账号、再固定证据、最后追钱，6 步逐项说明
 - [中文写作哪个 AI 最不出 AI 味？五家横评只比这一件事](https://prodclub.vip/tutorials/chinese-writing-ai): 五家中文写作单场景横评，四项 AI 味指标、三种文体判断与 15 分钟自测法
 - [AI 编程工具怎么选？Codex、Claude Code、Grok Build（原 Cursor）、Copilot 差在哪](https://prodclub.vip/tutorials/ai-coding-tools): 编程工具选型，四家按工作方式与计费方式分工，附现行官方价格与国内开通门槛
-- [Google AI Pro、Ultra 怎么选？先看你用不用它干活](https://prodclub.vip/tutorials/gemini-tiers): Gemini 订阅内部选档，Pro 与 Ultra 的用量与能力两条边界，附与 ChatGPT Plus 的替代账
+- [Gemini Pro 与 Ultra 区别：订阅权益与 Antigravity 额度](https://prodclub.vip/tutorials/gemini-tiers): Google AI Pro、Ultra 5x 与 Ultra 20x 的权益对照，以及美区、土耳其区、埃及区可选套餐
 - [SuperGrok 和 X Premium 怎么选？买哪个才有 Grok 4](https://prodclub.vip/tutorials/supergrok-vs-x-premium): 两条旧线已合并为 The X Subscription，现行五档选档与最新模型从 Premium 起的结论
 - [Claude 账号被停用怎么办？申诉入口、说法和成功率先说清](https://prodclub.vip/tutorials/claude-account-suspended): Claude 停用申诉入口与顺序、透明度报告数据、等待期禁做事项与事前备份
 - [ChatGPT Pro 送的 API 额度能干什么？和单独买 API 不是一回事](https://prodclub.vip/tutorials/pro-api-credits): Pro 赠送 API 额度的金额、领取条件、折算与不结转规则，及不能用于 Codex 的排除

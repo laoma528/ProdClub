@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 所选模型当前容量不足怎么办？Selected model is at capacity 排查指南｜ProdClub品牌官网</title>
+<meta name="description" content="Codex 提示「所选模型当前容量不足」或 Selected model is at capacity 时，先分清容量不足、额度用完和账号限制，再查状态页、换模型、停用反代，必要时向 OpenAI 提交反馈并请求人工处理。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/codex-capacity">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex 所选模型当前容量不足怎么办？Selected model is at capacity 排查指南｜ProdClub品牌官网">
+  <meta property="og:description" content="Codex 提示「所选模型当前容量不足」或 Selected model is at capacity 时，先分清容量不足、额度用完和账号限制，再查状态页、换模型、停用反代，必要时向 OpenAI 提交反馈并请求人工处理。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/codex-capacity">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Codex 容量不足排查","item":"https://prodclub.vip/tutorials/codex-capacity"}]},{"@context":"https://schema.org","@type":"Article","headline":"Codex 所选模型当前容量不足怎么办？Selected model is at capacity 排查指南","inLanguage":"zh-CN","datePublished":"2027-01-01","mainEntityOfPage":"https://prodclub.vip/tutorials/codex-capacity","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=d491a2a0199b"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <!-- @include header -->
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Codex 容量不足排查</p>
+<h1>Codex 所选模型当前容量不足怎么办？Selected model is at capacity 排查指南</h1>
+<p class="lead">Codex 持续提示「所选模型当前容量不足。请尝试更换模型。」（Selected model is at capacity. Please try a different model.）时，先别急着换号或改订阅地区。这条报错本身不能证明额度用完，也不能证明账号被封。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB GUIDE</span><a href="#triage">先分清三类现象</a><a href="#prevent">降低遇到的概率</a><a href="#check">先核查状态和用量</a><a href="#ticket">提交反馈并转人工</a><a href="#wait">等待期间注意什么</a><a href="#faq">常见问题</a><a href="#next">下一步</a></aside><div class="article">
+
+<section class="section" id="triage"><h2>先分清三类现象：容量不足、用量耗尽与账号限制</h2>
+<p>桌面版、IDE 插件或 CLI 反复弹出这条提示时，最容易把它当成额度用光或账号被封。按 OpenAI 的排查说明，模型容量不足、个人用量耗尽和账号安全限制是三种不同情况。</p>
+<div class="table-wrap" tabindex="0" role="region"><table>
+<thead><tr><th>现象</th><th>常见原因</th><th>先做什么</th></tr></thead>
+<tbody>
+<tr><td>模型容量不足</td><td>特定模型短时过载，或路由持续命中异常策略</td><td>查状态页和剩余用量，等几分钟后换模型；持续复现再提交反馈</td></tr>
+<tr><td>个人用量耗尽</td><td>5 小时或每周窗口见底</td><td>在 CLI 输入 <code>/status</code>，对照《<a href="/tutorials/codex-quota-reset">Codex 额度重置</a>》</td></tr>
+<tr><td>账号安全限制或降智</td><td>共享机房 IP、频繁切节点、反代或合租</td><td>停用第三方中转，换稳定节点后复测，见《<a href="/tutorials/chatgpt-account-issues">降智与封号排查</a>》</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section class="section" id="prevent"><h2>怎样降低遇到容量不足和安全提醒的概率</h2>
+<ul>
+<li><strong>登录环境尽量稳定：</strong>避开被大量滥用的共享机房 IP，减少短时间跨地区切换。OpenAI 的可疑活动说明提到，异常登录地点、活动量突然增加和并发会话过多，都可能触发提醒。多人使用应一人一号。</li>
+<li><strong>用量按实际需求走：</strong>额度快重置时，不要突然开一堆并行任务，也不要在报错后连续重提同一请求。</li>
+<li><strong>不要把个人订阅接到反代或中转：</strong>已经出现报错时，先停用第三方反代，按《<a href="/tutorials/codex-cli-install">Codex CLI 安装与排查</a>》清掉本机残留的中转配置，再用官方客户端测试。</li>
+<li><strong>新模型发布前后少开并发：</strong>社区观察里这类窗口更容易撞上报错，重要工作尽量提前收尾。</li>
+</ul>
+</section>
+
+<section class="section" id="check"><h2>第一步：核查服务状态、剩余用量与账号异常</h2>
+<ul>
+<li>打开 <a href="https://status.openai.com/" rel="noopener">status.openai.com</a>，确认 ChatGPT 与 Codex 有没有已报告故障。</li>
+<li>查看 Codex 剩余用量，或在 CLI 运行 <code>/status</code>，核对 5 小时和每周窗口是否还有余量。</li>
+<li>即便状态页显示正常，个别模型仍可能暂时不可用。先等几分钟，或用模型选择器 / <code>/model</code> 换其他模型复测。</li>
+</ul>
+<p>用量充足、状态页没有故障，等待并切换多个模型后仍持续报错，再去 OpenAI 帮助中心询问账号是否存在异常。可以先发：</p>
+<pre><code>能否帮忙检查一下我的账号是否存在异常？
+目前有没有安全限制、模型访问限制，或其他可能导致无法正常使用 Codex 的问题？</code></pre>
+<p>AI 支持能看到的底层信息有限。即便它回复账号正常，只要 Codex 仍持续报这条错，就继续下面的反馈步骤。</p>
+</section>
+
+<section class="section" id="ticket"><h2>第二步与第三步：提交错误日志，并请求转人工</h2>
+<ul>
+<li>在 Codex 应用内提交反馈。截图先打码，尽量包含完整报错、含时区的发生时间、当时模型、剩余用量和应用版本。</li>
+<li>保存应用内反馈返回的会话 ID，后续联系人工时附上。</li>
+<li>同步通过帮助中心提交支持请求，写明已尝试过的排查方法。</li>
+</ul>
+<p>第一条消息不要直接贴完整报错。更稳妥的顺序是：先问账号状态，再简述 Codex 持续不可用，按建议排查后明确回复问题仍未解决，最后请求转人工，并附上完整报错、截图、时间和会话 ID。</p>
+<pre><code>我已按建议排查：检查了 status.openai.com，确认 Codex 剩余用量充足，
+等待并切换了多个模型，同时已停用第三方反代与自动化工具，
+切换到干净稳定的网络环境并在官方客户端复测。
+但问题仍未解决，所有模型依然持续报错：
+"Selected model is at capacity. Please try a different model."
+
+请帮我将此工单转交人工支持团队进一步调查。
+- 发生时间（含时区）：
+- 尝试过的模型：
+- Codex 应用版本：
+- 应用内反馈会话 ID：</code></pre>
+</section>
+
+<section class="section" id="wait"><h2>等待人工复核期间注意什么</h2>
+<p>社区案例里，人工回复常见要等数天，但这不是 OpenAI 承诺的固定时限。等待期间暂停非必要第三方工具，不要短时间重复提交大量相同工单，并留意绑定邮箱和垃圾邮件。</p>
+<ul>
+<li>只遇到容量报错、没有可疑活动迹象时，不必反复改密码。</li>
+<li>如果收到可疑活动提醒，或发现陌生设备登录，应立即改密、开启双重验证，并退出全部设备。</li>
+<li>仅凭这条报错，不必急着买新号或改订阅地区。</li>
+</ul>
+</section>
+
+<section class="section" id="faq"><h2>常见问题</h2>
+<h3>这是额度用完还是被封号了？</h3>
+<p>都不是。模型容量不足、个人用量耗尽和账号安全限制是三类不同情形。这条提示不能单独证明额度见底，也不能单独证明账号被封。</p>
+<h3>状态页正常、用量也还很多，为什么一直报错？</h3>
+<p>个别模型仍可能阶段性不可用。先等几分钟并换模型；持续数小时仍报错时，停用反代和自动化工具，换稳定节点后在官方客户端复测，再按本文提交反馈。</p>
+<h3>为什么 AI 支持发几篇帮助文章就结单了？</h3>
+<p>首轮直接粘贴完整报错，容易触发知识库自动回复。先问账号状态，排查后再明确说问题仍未解决，并请求转人工。</p>
+<h3>要不要改密码、买新号或改区？</h3>
+<p>一般不需要。只有出现可疑活动提醒或陌生设备登录时，才应立即改密并开启双重验证。</p>
+</section>
+
+<section class="section" id="next"><h2>下一步</h2>
+<p>额度规则看《<a href="/tutorials/codex-quota-reset">Codex 额度什么时候重置</a>》；安装登录看《<a href="/tutorials/codex-cli-install">Codex CLI 安装与排查</a>》；还没开通订阅，看《<a href="/tutorials/codex-topup">Codex 代充</a>》。完整目录见<a href="/guides">使用指南</a>。</p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-codex-capacity">前往充值站开通 <span aria-hidden="true">↗</span></a></p></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+
+</div>
+</div>
+</main>
+
+  <!-- @include footer -->
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
