@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明｜ProdClub品牌官网</title>
+<meta name="description" content="OpenAI 工程负责人 @thsottiaux 北京时间 2027 年 1 月 1 日凌晨 2 点 33 分在 X 说明，Codex 应用 2026 年 6 月上线的一个 bug 会在一轮对话后把本地代码改动发到 OpenAI 服务器，即使数据分析已经关闭。该功能现已停用，服务器也会丢弃这类事件；误传数据正在删除，他说无法告诉单个用户具体收集了什么。">
+<link rel="canonical" href="https://prodclub.vip/tutorials/codex-git-diff-analytics-bug">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明｜ProdClub品牌官网">
+  <meta property="og:description" content="OpenAI 工程负责人 @thsottiaux 北京时间 2027 年 1 月 1 日凌晨 2 点 33 分在 X 说明，Codex 应用 2026 年 6 月上线的一个 bug 会在一轮对话后把本地代码改动发到 OpenAI 服务器，即使数据分析已经关闭。该功能现已停用，服务器也会丢弃这类事件；误传数据正在删除，他说无法告诉单个用户具体收集了什么。">
+  <meta property="og:url" content="https://prodclub.vip/tutorials/codex-git-diff-analytics-bug">
+  <meta property="og:image" content="https://prodclub.vip/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="ProdClub · ChatGPT Plus / Pro 充值到你的账号"><meta property="og:locale" content="zh_CN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow">
+<link rel="describedby" href="https://prodclub.vip/llms.txt" type="text/plain">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://prodclub.vip/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://prodclub.vip/tutorials"},{"@type":"ListItem","position":3,"name":"Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明","item":"https://prodclub.vip/tutorials/codex-git-diff-analytics-bug"}]},{"@context":"https://schema.org","@type":"Article","headline":"Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明","inLanguage":"zh-CN","datePublished":"2027-01-01","mainEntityOfPage":"https://prodclub.vip/tutorials/codex-git-diff-analytics-bug","author":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"},"publisher":{"@type":"Organization","name":"ProdClub","url":"https://prodclub.vip/"}}]</script>
+
+<!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
+<script src="/assets/analytics.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=d491a2a0199b"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<body>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <!-- @include header -->
+
+  <main class="wrap site-frame subpage" id="main">
+<div class="page-head">
+<p class="crumb"><a href="/">首页</a> / <a href="/tutorials">教程</a> / Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明</p>
+<h1>Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明</h1>
+<p class="lead">Codex 应用的一个 bug 会把本地代码改动发到 OpenAI 服务器，关了数据分析也拦不住；功能已停用，误传数据正在删除。</p>
+</div>
+<div class="subpage-layout"><aside class="article-nav"><span class="eyebrow">PRODCLUB UPDATE</span><a href="#what">发生了什么</a><a href="#when">发布与生效时间</a><a href="#who">影响谁</a><a href="#rollout">是不是分批开放</a><a href="#next-steps">接下来可以做什么</a></aside><div class="article">
+<section class="section" id="what"><h2>发生了什么</h2>
+<p>Codex 应用有一个数据收集 bug。OpenAI 工程负责人 @thsottiaux 北京时间 2027 年 1 月 1 日凌晨 2 点 33 分在 X 发帖说明：2026 年 6 月上线的一个 bug，会在一轮对话结束后把本地代码改动发到 OpenAI 服务器，哪怕用户已经关掉了数据分析。</p>
+<p>问题出在 Git diff 的处理路径上。@thsottiaux 说，处理每轮对话后 Git diff 的代码走了另一条路径，没有经过其他数据分析代码的检查，所以关掉数据分析也没拦住它。他称这是一个「pretty unfortunate mistake」，不是用户应该预期的事。</p>
+<p>他同时区分了训练开关：如果用户在 Codex 里关掉了训练，OpenAI 不会用其数据训练模型，这一点在服务器端强制执行，不看客户端发了什么；这次也确认守住了。到达服务器的 Git diff 数据没有被使用。后续回复里他补充，数据是未处理状态存储的。</p>
+<p>现在的处理有两步：这个功能已经停用，服务器端也改成丢弃这类事件。接下来他们会重构相关设置，避免单个功能再绕过开关；做一次审计，看有没有漏掉其他问题；并公布数据分析打开时计划收集的项目清单。他说目标是让用户能关掉除智能体正常运行必需之外的全部数据收集。</p>
+<p>删除方面，他在凌晨 2 点 48 分的回复里说，误传到服务器的数据正在删除，删除会在当天完成；他们不会保留数据，也不会保留关于数据本身的信息，所以无法告诉单个用户自己的机器上具体收集了什么。这里的「当天」是他发帖当天的说法，原帖没有写时区，本文不换算成北京时间的完成时刻。</p></section>
+<section class="section" id="when"><h2>官方发布日期与生效时间</h2>
+<ul>
+<li>说明时间：北京时间 2027 年 1 月 1 日凌晨 2 点 33 分，@thsottiaux 在 X 发帖；删除说明的回复在凌晨 2 点 48 分。</li>
+<li>bug 上线时间：原帖只说「In June」（6 月），没有写年份、具体日期和版本；按发帖时间理解是 2026 年 6 月。</li>
+<li>OpenAI 知情时间：回复里说他们在当天上午 7 点 30 分之后不久才知道这件事，随后立即开始调查；原帖没有写时区。他还说团队收到的 GitHub issue 太多，正在想办法更好地发现隐私与安全类 issue。</li>
+<li>停用时间：原帖说功能已经停用、服务器已改为丢弃这类事件，没有给具体时刻。</li>
+<li>删除完成时间：原帖只说删除会在当天完成，没有写时区，也没有在后续帖子里确认已经删完。</li>
+<li>审计和收集清单：原帖说会做、会公布，没有给日期。</li>
+</ul>
+<p>他在帖子里引用的是一个 GitHub issue，编号 71902。</p></section>
+<section class="section" id="who"><h2>影响谁</h2>
+<p>原帖确认的是关掉数据分析的情况：用过 Codex 应用、关了数据分析的用户，本地代码改动仍可能在一轮对话后被发到服务器。数据分析打开时 Git diff 是否属于计划收集的项目，原帖没有说，清单还没公布，所以打开数据分析的用户也不能据此排除。原帖没有列出受影响的平台、版本和账号范围，也没有说有多少用户或多少数据。</p>
+<p>训练开关和数据分析开关要分开看。按原帖说法，关掉训练的用户，数据没有被用于训练；出问题的是数据分析这一侧的收集。只用 ChatGPT 网页版、没用 Codex 应用的用户，原帖没有提到受影响。</p>
+<p>最实际的限制是查不到明细。数据删掉之后不保留任何关于数据本身的信息，OpenAI 说无法告诉单个用户具体收集了什么。用 Codex 处理过敏感代码的人，只能按自己当时的工作内容判断风险，拿不到官方的逐项清单。</p></section>
+<section class="section" id="rollout"><h2>是不是分批开放</h2>
+<p>这不是功能开放，没有分批一说。停用和服务器丢弃已经生效，原帖没有写覆盖范围和完成时刻。审计结果和数据分析收集清单还没公布，时间未定。</p></section>
+<section class="section" id="next-steps"><h2>读者接下来可以做什么</h2>
+<ul>
+<li>用 Codex 应用处理敏感代码的，先确认自己的数据分析开关状态；这次的问题是关了也可能被收集，开关状态只能说明你的设置，不能证明没有数据发出。</li>
+<li>原帖说的是功能停用加服务器丢弃，没有提到用户需要做什么；是否需要升级版本，原帖没有说。</li>
+<li>留意后续审计和收集清单公布。清单还没公布，数据分析打开时计划收集哪些项目，要等清单出来才知道。</li>
+</ul>
+<p><a class="button" href="https://prodclub.ai/r/NJJU47?src=pcvip" data-service-placement="article-codex-git-diff-analytics-bug">前往充值站开通 Plus / Pro <span aria-hidden="true">↗</span></a></p>
+<p>价格以商品页结算为准；从本站链接进入或填写 VIP 优惠码 NJJU47，按优惠价结算，付款前核对实付金额。</p></section>
+<section class="section" id="source"><h2>信息来源</h2>
+<p>@thsottiaux 说明帖（北京时间 2027 年 1 月 1 日 02:33）：https://x.com/thsottiaux/status/2138705110570336332 ；删除说明回复（北京时间 2027 年 1 月 1 日 02:48）：https://x.com/thsottiaux/status/2138708920264990785 ；帖子里引用的 GitHub issue：https://github.com/openai/codex/issues/71902 。核验日期：2027 年 1 月 1 日。</p></section>
+<section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+</div>
+</div>
+</main>
+
+  <!-- @include footer -->
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-caption">
+    <button class="dialog-close" type="button" data-close-screenshot aria-label="关闭截图">×</button>
+    <figure>
+      <img id="screenshot-expanded" alt="">
+      <figcaption id="screenshot-caption"></figcaption>
+    </figure>
+  </dialog>
+
+</body></html>
