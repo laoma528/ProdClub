@@ -1,0 +1,98 @@
+/* Shared scenic footer. The panorama and the lamp overlay share one 3:1 frame. */
+.site-footer.lakeside {
+  container-type:inline-size;
+  isolation:isolate;
+  background:#f5f6f5;
+  color:#34483e;
+  padding:0;
+}
+.lakeside .wrap { position:relative; z-index:1; container-type:inline-size; }
+.lakeside .footer-main {
+  grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,16%));
+  column-gap:clamp(20px,3vw,52px);
+  border-top:1px solid #dce2de;
+  padding:36px 0 0;
+}
+.lakeside .footer-brand { grid-row:1; grid-column:1; }
+.lakeside .brand { color:#12251b; font-size:25px; font-weight:500; }
+.lakeside .brand-logo { filter:none; width:28px; height:28px; }
+.lakeside .footer-tagline { text-wrap:balance; max-width:none; font-size:14px; line-height:1.6; margin:14px 0 12px; }
+.lakeside .footer-social { gap:clamp(8px,1vw,16px); flex-wrap:wrap; }
+.lakeside .footer-social a { color:#34483e; align-items:center; min-height:32px; }
+.lakeside .footer-social svg { width:17px; height:17px; }
+.lakeside .footer-column { gap:0; padding:2px 0 0; }
+.lakeside .footer-column p { font-size:15px; font-weight:600; color:#17261c; margin-bottom:6px; }
+.lakeside .footer-column a {
+  font-size:14px; line-height:1.5; min-height:40px; display:flex; align-items:center;
+  text-decoration:underline; text-decoration-color:#a9b4ac; text-underline-offset:4px;
+}
+.lakeside .footer-bottom { border:0; padding:0; margin-top:16px; display:block; }
+.lakeside .footer-legal { color:#536158; font-size:11px; line-height:1.65; }
+.lakeside .footer-legal p { margin:0; }
+.lakeside .footer-utilities { justify-content:flex-start; gap:24px; margin:6px 0 0; }
+.lakeside .language,.lakeside .language button,.lakeside .back-to-top { color:#425549; font-size:12px; }
+.lakeside a:hover,.lakeside .back-to-top:hover { color:var(--accent); text-decoration-color:currentColor; }
+.lakeside .signoff {
+  text-align:center; color:rgb(12 35 22 / 80%); letter-spacing:-.02em;
+  font:400 clamp(22px,2.5cqw,48px)/1.1 var(--sans);
+  padding-top:clamp(28px,4cqw,64px); margin:0 0 max(-2cqw,-32px);
+}
+.lake-scene {
+  --height:26cqw; --anchor:50%;
+  height:var(--height); position:relative; user-select:none;
+}
+.lake-scene::before {
+  content:""; position:absolute; inset:auto 0 0; height:max(33.3333cqw,var(--height));
+  pointer-events:none;
+  background:radial-gradient(43% 27% at 20% 55%,#fff8ecdc,transparent),
+    linear-gradient(transparent 24%,#bbd6d640 54%,#b7d3d23d 68%,transparent 84%);
+}
+.lake-crop { position:absolute; inset:0; overflow:hidden; }
+.lake-frame {
+  position:absolute; bottom:0; left:var(--anchor); transform:translateX(calc(-1 * var(--anchor)));
+  width:max(100%,3 * var(--height)); aspect-ratio:3;
+}
+.lake-frame picture,.lake-frame img,.lake-lights { display:block; width:100%; height:100%; }
+.lake-tones { position:absolute; inset:0; overflow:hidden;
+  filter:url(#lake-ink);
+  mask-image:linear-gradient(transparent,#000 16%,#000 87%,#0008);
+}
+.lake-lights { position:absolute; inset:0; pointer-events:none; }
+.lake-switch {
+  position:absolute; top:77%; left:42.8%; transform:translateY(-50%);
+  width:23.6%; height:max(26%,44px); border:0; padding:0;
+  cursor:pointer; background:none; border-radius:12px; -webkit-tap-highlight-color:transparent;
+}
+.lake-switch:focus-visible { outline:2px solid #132c21; outline-offset:2px; }
+@media (max-width:1024px) {
+  .lakeside .footer-main { grid-template-columns:minmax(0,1fr) repeat(3,minmax(0,17%)); gap:16px; }
+  .lakeside .footer-column a { font-size:13px; }
+}
+@media (max-width:767px) {
+  .lakeside .footer-main { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px 10px; padding-top:24px; }
+  .lakeside .footer-brand { grid-column:1/-1; }
+  .lakeside .brand { font-size:22px; }
+  .lakeside .footer-tagline { margin:10px 0 4px; font-size:13px; }
+  .lakeside .footer-social { gap:0; justify-content:space-between; max-width:330px; }
+  .lakeside .footer-social a { min-height:38px; min-width:28px; }
+  .lakeside .footer-column p { font-size:14px; }
+  .lakeside .footer-column a { font-size:clamp(12px,3.25vw,14px); min-height:44px; }
+  .lakeside .footer-utilities { justify-content:space-between; }
+  .lakeside .signoff { padding-top:32px; margin-bottom:-3.25cqw; font-size:clamp(18px,5.6cqw,26px); }
+  .lake-scene { --height:min(39cqw,256px); --anchor:57%; }
+  .lake-crop,.lake-scene::before { mask-image:linear-gradient(#000 89%,transparent); }
+}
+@media (min-width:768px) {
+  .lakeside .footer-column { grid-row:1 / 3; }
+  .lakeside .footer-bottom { grid-area:2 / 1; margin-top:12px; }
+  .lakeside .footer-main { row-gap:0; }
+}
+@media (max-width:767px) {
+  .lakeside .footer-bottom { grid-column:1/-1; margin:0; }
+}
+.lake-frame picture { background:center / cover no-repeat url("data:image/webp;base64,UklGRlADAABXRUJQVlA4IEQDAAAQHACdASrwAFAAPwl4s1Grp6SirbMK+XAhCWkA1upVpYc4ltp2BllT4dOeYM78SVtwnMbve4FUwf/iStuEtpr6FDa8BDvMWo2mk1XDdf7X0+1HkHUPGDl+nAVkzc4atTQ7iVBfaXDui5lTvtJ9+ejoCkcpgGaE0w4qKftF6pX/ljt0ZIhAKuHxMM5yZaRDSqvNoSBst4CIvjB3jl/m2k4Im5KJQaoJ5GYyvaQysZGbdjNvLg4QaOVacuPWXI6A/0o5x1UZpJwLuQuJ/wq/D6KIcUjRBE4kzgUS7g1xyiOOoa/fP4x3OM2oQAD+8wQAAAAAOYfFSO6SjWYKCSoKj82I3aVV/T3O3DzFLw/oniM7UN2chTAmKnhaPpKzG0AFwCqC93B3mSSSIyheQx3/FYkI5VIpaX3nbJajVyM5mvytvu8XxFVTp+sVa43KwZJ6zsj2D4eNjO9V9ZzblvD7XLfXxvO+euais82F/gCuJVvH38r4SNngyuLQelJwXAQxWaBQVIMCj3ktB8MPkwFKPPhWVOZQISisxfn/k5N7MfO/swhM8vJiygWIlnmLHKLPUI9Zpsd4hUWhQy+ENwR72gJt4rRWlVKf4HbhvjjPToix8XBDe6hDnlqIkmdNHxVQCAUVXfHBCFoEh1FtXqGWjeaZa1YWIz2Hv7BFNVDIpiKmg/fq4C5tnpqOTA/p67b5UahW9V4oZ7QcV+ja2QjSGh6zznH/wpMIzi61JwryUwcZP5KlYwx4n8vj/Gd1uhWboycoWrblDf8WA3JRLwB3TY3bhbSQMnrgC+DscdzeJbzCH2Bkgjfhx3q3ekW92BGRlim8ovXH+Md89YuLKykmzQK+VBAvlR31DD4jKCANdOC8dlIfRRjweqgCQgkfBi5b/sMKS8nZYBcr9eT2TCDycp19JsBYKCb+6zZZRXdjqkI1I19xo8yHbQ0aYJZWFIg1npaXepJCNeyc+jDmTH3G+nRTkxr5aUL2K4TIkoICd+ppYmzUuANTqLbhb4o615JO8n7ZJGx/zMKFPlbmG3aBg6+b46ERu3krrG9rhE/dz3qBd0XQDG9Ug/Kjx4B/w9fENV4cnlX5t0GTvgFy1CExN0K84AAAAA=="); }
+@media (max-width:1024px) { .lakeside .repo-brand { display:none; } }
+@media (max-width:360px) {
+  .lakeside .footer-main { grid-template-columns:.96fr 1.05fr 1fr; gap:14px 6px; }
+  .lakeside .footer-column a { font-size:11.5px; }
+}
