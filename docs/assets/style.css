@@ -3693,6 +3693,22 @@
 }
 .subpage .tutorial-preference h2 { font-size: 22px; margin: 0 0 8px; }
 .subpage .tutorial-preference p { font-size: 15px; margin: 0; }
+.tutorial-preference a.google-source-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  min-width: 144px;
+  padding: 0 15px 0 13px;
+  border: 1px solid #c4c7c5;
+  border-radius: 24px;
+  background: white;
+  color: #1f1f1f;
+  font: 500 14px/20px Arial, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tutorial-preference a.google-source-link:hover { background: #f3f6fb; }
 .tutorial-preference [google-add-preferred-source-btn] { flex: none; }
 @media (max-width: 1000px) {
   .subpage .tutorial-resources ul { grid-template-columns: 1fr; gap: 8px; }
