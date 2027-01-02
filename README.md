@@ -18,11 +18,11 @@
 
 ## 最新动态
 
+- 01-02 [Antigravity 的 Gemini 配额又重置了：Varun Mohan 北京时间 1 月 2 日早上宣布](https://prodclub.vip/tutorials/antigravity-gemini-quota-reset-jan-2)
 - 01-01 [Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明](https://prodclub.vip/tutorials/codex-git-diff-analytics-bug)
 - 12-31 [OpenAI 又排了一轮用量重置：@thsottiaux 北京时间 12 月 31 日中午道歉并说「明天见」](https://prodclub.vip/tutorials/usage-reset-dec-31)
 - 12-30 [OpenAI 第五轮用量重置已开始落地：北京时间 12 月 30 日上午 10 点前覆盖完，之后暂时停一停](https://prodclub.vip/tutorials/usage-reset-dec-29)
 - 12-30 [Gemini 给照片换风格不用写复杂提示词：选 Images 标签页，或在 + 菜单里点 Create images](https://prodclub.vip/tutorials/gemini-photo-restyle-images-tab)
-- 12-30 [Codex 给虚拟世界配音的例子来了：游泳池、空间站和翼装飞行，声音能跟着位置变](https://prodclub.vip/tutorials/codex-sound-generation-virtual-worlds)
 
 ---
 
