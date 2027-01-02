@@ -2627,7 +2627,10 @@
 @media (prefers-reduced-motion: reduce) {
   :is(#faq, .help-list) .faq-plus { transition: none; }
 }
-.feature-card, .pricing-card, .workflow-step {
+.feature-card, .pricing-card {
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+.workflow-step {
   transition: transform .4s var(--ease-micro), border-color .4s var(--ease-micro), box-shadow .4s var(--ease-micro);
 }
 .plan-buy {
@@ -2770,7 +2773,7 @@
   }
 }
 @media (hover: hover) and (pointer: fine) {
-  .feature-card:hover, .workflow-step:hover {
+  .workflow-step:hover {
     transform: translateY(-3px);
     border-color: var(--accent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -2778,17 +2781,12 @@
     }
     box-shadow: var(--shadow-sm);
   }
-  .pricing-card:hover {
+  .feature-card:hover, .pricing-card:hover {
+    background: var(--canvas);
     border-color: var(--accent);
-    @supports (color: color-mix(in lab, red, red)) {
-      border-color: color-mix(in oklab, var(--accent) 34%, var(--line));
-    }
   }
   .pricing-card:hover .plan-buy::before {
     transform: scaleX(1);
-  }
-  .plan-buy:not(:disabled):not([aria-disabled="true"]):hover {
-    transform: translateY(-2px);
   }
   .plan-buy:hover > span[aria-hidden] {
     transform: translateX(3px);
@@ -2993,61 +2991,6 @@
     margin-top: 14px;
   }
 }
-.pricing-card-hit {
-  display: block;
-  position: relative;
-  align-self: stretch;
-}
-.pricing-card-hit > .pricing-card {
-  height: 100%;
-}
-@media (hover: hover) and (pointer: fine) {
-  .pricing-card {
-    transform-style: flat;
-    transform-origin: center center;
-    transition: transform 200ms var(--ease-light), border-color 200ms var(--ease-light), box-shadow 200ms var(--ease-light);
-  }
-  .pricing-card.is-tilt-active {
-    transform: perspective(1200px) rotateX(calc(var(--cy, 0) * 1.5deg)) rotateY(calc(var(--cx, 0) * 1.5deg));
-    transition: transform 80ms var(--ease-light), border-color 80ms var(--ease-light), box-shadow 80ms var(--ease-light);
-    box-shadow: 0 6px 18px -4px rgba(16,32,22,.08), 0 14px 36px -12px rgba(16,32,22,.12);
-  }
-}
-.pricing-card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0;
-  transition: opacity 240ms var(--ease-light);
-  background: radial-gradient( circle at calc(var(--mx, 0.5) * 100%) calc(var(--my, 0.5) * 100%), oklab(0.509504 -0.114536 0.065924 / 0.11) 0%, transparent 58% );
-}
-.pricing-card.is-tilt-active::after {
-  opacity: 1;
-  transition-duration: 90ms;
-}
-.pricing-card::before {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0;
-  transition: opacity 240ms var(--ease-light);
-  background: conic-gradient( from calc(atan2(var(--cy, 0), var(--cx, 0)) + 0.25turn), transparent 25%, rgba(255,255,255,0.18) 42%, rgba(255,255,255,0.08) 50%, transparent 68% );
-  mask-image: linear-gradient(to bottom, transparent 55%, black 100%);
-}
-.pricing-card.is-tilt-active::before {
-  opacity: 1;
-  transition-duration: 90ms;
-}
-.pricing-card > * {
-  position: relative;
-  z-index: 2;
-}
 .hero {
   --lx: 0.5;
   --ly: 0.5;
@@ -3102,12 +3045,6 @@
   transform: translate3d( calc(var(--lx, 0.5) * 6px - 3px), calc(var(--ly, 0.5) * 3px - 1.5px), 0 );
 }
 @media (prefers-reduced-motion: reduce) {
-  .pricing-card, .pricing-card__heading, .pricing-card__price {
-    transform: none !important;
-  }
-  .pricing-card::before, .pricing-card::after {
-    opacity: 0 !important;
-  }
   .hero-spotlight-layer, .hero-ink-layer {
     opacity: 0 !important;
   }

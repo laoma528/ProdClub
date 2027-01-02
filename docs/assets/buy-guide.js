@@ -141,7 +141,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   const dialog = $('dialog');
   const screen = $('.screen');
   const toggle = $('.toggle');
-  let mobile, frame = 0, playing = false, time = 0, origin = 0, oldOverflow;
+  let mobile, frame = 0, playing = false, time = 0, origin = 0, oldOverflow, oldGutter;
   const buttons = chapters.map(([start,label],i) => {
     const button = document.createElement('button');
     button.innerHTML = '<span>' + (i+1) + ' </span>' + label;
@@ -539,6 +539,7 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     window.removeEventListener('resize',fit);
     document.removeEventListener('visibilitychange',visibility);
     document.documentElement.style.overflow=oldOverflow;
+    document.documentElement.style.scrollbarGutter=oldGutter;
     trigger.setAttribute('aria-expanded','false');
     const returnTo = trigger.getClientRects().length ? trigger : document.querySelector('.site-header .menu');
     returnTo?.focus({preventScroll:true});
@@ -546,6 +547,11 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
   return opener => {
     trigger=opener;
     oldOverflow=document.documentElement.style.overflow;
+    oldGutter=document.documentElement.style.scrollbarGutter;
+    // Keep the layout width stable while the modal locks page scrolling.
+    if (window.innerWidth > document.documentElement.clientWidth) {
+      document.documentElement.style.scrollbarGutter='stable';
+    }
     document.documentElement.style.overflow='hidden';
     trigger.setAttribute('aria-expanded','true');
     dialog.showModal();

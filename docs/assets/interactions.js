@@ -1,6 +1,4 @@
-/* §11.3 & §11.4 — Pricing card 3D tilt + depth lighting; Hero spotlight + parallax.
- * §new — Hero letter texture canvas with trickle refresh; card flicker fix.
- * CSS variables are set here; visual treatment is in motion.css. */
+/* Hero spotlight, parallax and letter texture. */
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 // ── Hero letter texture ───────────────────────────────────────────────
@@ -121,83 +119,6 @@ function setupCharCanvas(id, trickle) {
 setupCharCanvas('hero-char-canvas-static', false);
 // Pointer canvas (trickle active while hero is lit)
 setupCharCanvas('hero-char-canvas', true);
-// ── Pricing card 3D tilt — real hit box, lerp smoothing ───────────────
-// Using lerp so the tilt smoothly follows the pointer without restarting on
-// each mousemove. Target angle updates immediately; displayed angle lerps.
-function setupTiltCard(card) {
-    let hitZone = card.closest('.pricing-card-hit') ?? null;
-    if (!hitZone) {
-        hitZone = document.createElement('div');
-        hitZone.className = 'pricing-card-hit';
-        card.parentNode.insertBefore(hitZone, card);
-        hitZone.appendChild(card);
-    }
-    // Target (from pointer) and current (lerped) normalized coords
-    let targetCx = 0, targetCy = 0, targetMx = 0.5, targetMy = 0.5;
-    let currentCx = 0, currentCy = 0, currentMx = 0.5, currentMy = 0.5;
-    let active = false;
-    let rafId = null;
-    const LERP_ENTER = 0.12; // how fast to follow pointer while active
-    const LERP_LEAVE = 0.08; // how fast to settle back to 0 after leave
-    function lerp(a, b, t) { return a + (b - a) * t; }
-    function animate() {
-        const factor = active ? LERP_ENTER : LERP_LEAVE;
-        currentCx = lerp(currentCx, targetCx, factor);
-        currentCy = lerp(currentCy, targetCy, factor);
-        currentMx = lerp(currentMx, targetMx, factor);
-        currentMy = lerp(currentMy, targetMy, factor);
-        card.style.setProperty('--cx', currentCx.toFixed(3));
-        card.style.setProperty('--cy', currentCy.toFixed(3));
-        card.style.setProperty('--mx', currentMx.toFixed(3));
-        card.style.setProperty('--my', currentMy.toFixed(3));
-        // Keep animating until settled (threshold 0.001)
-        const settled = Math.abs(currentCx - targetCx) < 0.001 &&
-            Math.abs(currentCy - targetCy) < 0.001 &&
-            Math.abs(currentMx - targetMx) < 0.001 &&
-            Math.abs(currentMy - targetMy) < 0.001;
-        if (!settled) {
-            rafId = requestAnimationFrame(animate);
-        }
-        else {
-            rafId = null;
-            if (!active)
-                card.classList.remove('is-tilt-active');
-        }
-    }
-    function ensureAnimating() {
-        if (rafId === null)
-            rafId = requestAnimationFrame(animate);
-    }
-    hitZone.addEventListener('pointermove', (event) => {
-        if (!finePointer.matches || reducedMotion.matches)
-            return;
-        const rect = hitZone.getBoundingClientRect();
-        const nx = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
-        const ny = Math.max(0, Math.min(1, (event.clientY - rect.top) / rect.height));
-        targetCx = (nx - 0.5) * 2;
-        targetCy = (ny - 0.5) * 2;
-        targetMx = nx;
-        targetMy = ny;
-        ensureAnimating();
-    }, { passive: true });
-    hitZone.addEventListener('pointerenter', () => {
-        if (!finePointer.matches || reducedMotion.matches)
-            return;
-        active = true;
-        card.classList.add('is-tilt-active');
-        ensureAnimating();
-    }, { passive: true });
-    hitZone.addEventListener('pointerleave', () => {
-        active = false;
-        targetCx = 0;
-        targetCy = 0;
-        targetMx = 0.5;
-        targetMy = 0.5;
-        // Don't remove is-tilt-active yet — animate() removes it once settled
-        ensureAnimating();
-    }, { passive: true });
-}
-document.querySelectorAll('.pricing-card').forEach(setupTiltCard);
 // ── Hero spotlight + trickle control + char opacity (move bright / idle dim) ──
 // Rules:
 //   OPACITY_REST = 0.35 — always visible while pointer is inside Hero
@@ -363,7 +284,6 @@ else if (hero) {
 }
 finePointer.addEventListener('change', () => {
     if (!finePointer.matches) {
-        document.querySelectorAll('.pricing-card.is-tilt-active').forEach(c => c.classList.remove('is-tilt-active'));
         hero?.classList.remove('hero-is-lit');
         trickleCanvas?.__stopTrickle?.();
     }
