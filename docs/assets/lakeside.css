@@ -14,7 +14,7 @@
   padding:36px 0 0;
 }
 .lakeside .footer-brand { grid-row:1; grid-column:1; }
-.lakeside .brand { color:#12251b; font-size:25px; font-weight:500; }
+.lakeside .brand { color:#12251b; }
 .lakeside .brand-logo { filter:none; width:28px; height:28px; }
 .lakeside .footer-tagline { text-wrap:balance; max-width:none; font-size:14px; line-height:1.6; margin:14px 0 12px; }
 .lakeside .footer-social { gap:clamp(8px,1vw,16px); flex-wrap:wrap; }
@@ -29,6 +29,24 @@
 .lakeside .footer-bottom { border:0; padding:0; margin-top:16px; display:block; }
 .lakeside .footer-legal { color:#536158; font-size:11px; line-height:1.65; }
 .lakeside .footer-legal p { margin:0; }
+.footer-copyright { display:flex; flex-wrap:wrap; align-items:center; column-gap:14px; position:relative; }
+.footer-trademark { position:relative; }
+.footer-trademark summary {
+  cursor:pointer; list-style:none; text-decoration:underline; text-underline-offset:3px;
+  font:inherit; color:inherit; white-space:nowrap;
+}
+.footer-trademark summary::-webkit-details-marker { display:none; }
+.footer-trademark summary:hover, .footer-trademark[open] summary { color:#15221a; }
+.footer-trademark p {
+  position:absolute; bottom:calc(100% + 12px); left:0; z-index:2;
+  box-sizing:border-box; width:min(320px, 100vw - 40px);
+  padding:16px; background:white; color:#15221a; font-size:15px; line-height:1.55;
+  border:1px solid #e4e8e5; border-radius:16px; box-shadow:0 8px 28px #12251b1a;
+}
+@media (max-width:640px) {
+  .footer-trademark { position:static; }
+  .footer-trademark p { left:auto; right:0; max-width:100%; }
+}
 .lakeside .footer-utilities { justify-content:flex-start; gap:24px; margin:6px 0 0; }
 .lakeside .language,.lakeside .language button,.lakeside .back-to-top { color:#425549; font-size:12px; }
 .lakeside a:hover,.lakeside .back-to-top:hover { color:var(--accent); text-decoration-color:currentColor; }
@@ -71,7 +89,6 @@
 @media (max-width:767px) {
   .lakeside .footer-main { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px 10px; padding-top:24px; }
   .lakeside .footer-brand { grid-column:1/-1; }
-  .lakeside .brand { font-size:22px; }
   .lakeside .footer-tagline { margin:10px 0 4px; font-size:13px; }
   .lakeside .footer-social { gap:0; justify-content:space-between; max-width:330px; }
   .lakeside .footer-social a { min-height:38px; min-width:28px; }
