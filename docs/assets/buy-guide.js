@@ -540,7 +540,8 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
     document.removeEventListener('visibilitychange',visibility);
     document.documentElement.style.overflow=oldOverflow;
     trigger.setAttribute('aria-expanded','false');
-    trigger.focus({preventScroll:true});
+    const returnTo = trigger.getClientRects().length ? trigger : document.querySelector('.site-header .menu');
+    returnTo?.focus({preventScroll:true});
   });
   return opener => {
     trigger=opener;
@@ -558,8 +559,20 @@ button:focus-visible{outline:2px solid #93f2cd;outline-offset:2px}
 
 if(typeof HTMLDialogElement!=='undefined') {
   let open;
-  triggers.forEach(trigger=>trigger.addEventListener('click',()=>{
-    open ??= makePlayer();
-    open(trigger);
-  }));
+  triggers.forEach(trigger => {
+    if (trigger.matches('a')) {
+      trigger.setAttribute('role', 'button');
+      trigger.addEventListener('keydown', event => {
+        if (event.key === ' ') {
+          event.preventDefault();
+          trigger.click();
+        }
+      });
+    }
+    trigger.addEventListener('click', event => {
+      open ??= makePlayer();
+      open(trigger);
+      event.preventDefault();
+    });
+  });
 }
