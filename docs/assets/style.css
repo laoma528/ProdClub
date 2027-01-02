@@ -1120,6 +1120,12 @@
     background: var(--ink);
     color: #fff;
   }
+  .pricing-section [data-plan="plus"] .plan-buy {
+    background: var(--accent);
+  }
+  .pricing-section [data-plan="plus"] .plan-buy::before {
+    background: #0e642f;
+  }
   .plan-buy:disabled {
     opacity: .55;
   }
