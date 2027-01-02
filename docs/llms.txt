@@ -200,3 +200,4 @@ ProdClub 是提供 ChatGPT Plus / Pro 订阅代充值的第三方平台，隶属
 - [Codex 关了数据分析，本地代码改动还是被发到了服务器：OpenAI 北京时间 1 月 1 日凌晨说明](https://prodclub.vip/tutorials/codex-git-diff-analytics-bug): Codex 应用数据收集 bug：本地代码改动曾被发到服务器，关数据分析也拦不住，功能已停用、数据删除中
 - [ChatGPT Work 能替你上网办事吗？查和比可以交，付款预订自己确认](https://prodclub.vip/tutorials/chatgpt-work-cloud-delegation): Work 云浏览器委托边界、登录会话与付款预订确认的判断
 - [Antigravity 的 Gemini 配额又重置了：Varun Mohan 北京时间 1 月 2 日早上宣布](https://prodclub.vip/tutorials/antigravity-gemini-quota-reset-jan-2): Antigravity Gemini 配额新年重置的宣布时间、适用范围与原帖未写明的档位说明。
+- [ChatGPT 定时任务值得用吗？日报提醒可以交，准时闹钟别靠它](https://prodclub.vip/tutorials/chatgpt-scheduled-tasks-worth-it): 定时任务各档上限、时间误差与用量成本的判断
