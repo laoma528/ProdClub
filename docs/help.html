@@ -21,32 +21,7 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=0cc71d2f3bf3"><script type="module" src="/assets/site.js?v=2269fa9657f4"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><style>
-html:has(.help-center) {
-  --help-top: 96px;
-  scroll-padding-top: var(--help-top);
-  scroll-behavior: auto;
-}
-.help-center .help-side { top: var(--help-top); }
-.help-center :is(.help-topic, .help-list details) { scroll-margin-top: 0; }
-.help-toc a, .help-toc a:hover, .help-toc a[aria-current] {
-  background: transparent;
-  border-radius: 0;
-  box-shadow: none;
-  position: relative;
-}
-.help-toc a span { color: inherit; }
-.help-toc a[aria-current]::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 2px;
-  height: 20px;
-  background: var(--accent);
-}
-
+<link rel="stylesheet" href="/assets/style.css?v=toc0102"><script type="module" src="/assets/site.js?v=2269fa9657f4"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><style>
 .relay-methods [role=tablist] { display:flex; width:fit-content; max-width:100%; padding:4px; background:#e8ede9; border-radius:24px; }
 .relay-methods button { cursor:pointer; font-weight:500; font-family:inherit; font-size:13px; line-height:1.4; border:0; border-radius:22px; padding:9px 14px; background:transparent; color:var(--muted); }
 .relay-methods [aria-selected=true] { background:white; color:var(--ink); box-shadow:0 1px 4px #102c191a; }

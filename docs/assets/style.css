@@ -3765,8 +3765,8 @@
 }
 .guide-catalog-rail {
   position: sticky;
-  top: 112px;
-  max-height: calc(100dvh - 136px);
+  top: var(--catalog-top);
+  max-height: calc(100dvh - 112px);
   overflow: auto;
 }
 .guide-catalog-search {
@@ -3823,8 +3823,8 @@
   line-height: 1.4;
   text-decoration: none;
 }
-.guide-catalog-realm {
-  color: var(--ink) !important;
+.guide-catalog-index .guide-catalog-realm {
+  color: var(--ink);
   font-weight: 600;
 }
 .guide-catalog-index a span {
@@ -3832,11 +3832,7 @@
   font-variant-numeric: tabular-nums;
   font-size: 12px;
 }
-.guide-catalog-index a[aria-current="location"] {
-  background: color-mix(in oklab, var(--accent) 8%, transparent);
-  color: var(--accent);
-  font-weight: 600;
-}
+
 .guide-catalog-status {
   min-height: 1.4em;
   margin: 0 0 8px;
@@ -3863,11 +3859,11 @@
 }
 .guide-catalog-group {
   margin-top: 28px;
-  scroll-margin-top: 112px;
+  scroll-margin-top: 0;
 }
 .guide-catalog-realm-block,
 .guide-catalog-tools {
-  scroll-margin-top: 112px;
+  scroll-margin-top: 0;
 }
 .guide-catalog-group h3 {
   display: flex;
@@ -3979,7 +3975,7 @@
     position: sticky;
     top: 76px;
     z-index: 2;
-    max-height: none;
+    max-height: calc(100dvh - 84px);
     padding: 10px 0;
     background: var(--canvas);
     border-bottom: 1px solid var(--line);
@@ -4232,14 +4228,49 @@
 .help-toc p { color: var(--muted); margin: 16px 0 8px; }
 .help-toc a { display: flex; align-items: center; gap: 14px; padding: 12px 14px; margin-bottom: 4px; border-radius: 12px; font-size: 14px; color: var(--muted); }
 .help-toc span, .help-topic h2 span { font: 13px monospace; color: var(--accent); }
-.help-toc a[aria-current], .help-toc a:hover, .help-chips button:hover, .help-flow a:hover { color: var(--accent); background: #eaf2ed; text-decoration: none; }
-.help-toc a[aria-current] { box-shadow: inset 3px 0 var(--accent); font-weight: 600; }
+.help-chips button:hover, .help-flow a:hover { color: var(--accent); background: #eaf2ed; text-decoration: none; }
+html:has(.help-center, .guide-catalog-page) {
+  --catalog-top: 96px;
+  scroll-padding-top: var(--catalog-top);
+  scroll-behavior: auto;
+}
+@media (max-width: 760px) {
+  html:has(.guide-catalog-page) { --catalog-top: 196px; }
+}
+:is(.guide-catalog-index, .help-toc) a {
+  position: relative;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+}
+:is(.guide-catalog-index, .help-toc) a span { color: inherit; }
+:is(.guide-catalog-index, .help-toc) a:hover {
+  background: #e8eae9;
+  color: var(--ink);
+}
+:is(.guide-catalog-index, .help-toc) a[aria-current] {
+  background: #e5ece8;
+  color: #096735;
+  font-weight: 600;
+}
+:is(.guide-catalog-index, .help-toc) a[aria-current]::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 20px;
+  border-radius: 3px;
+  background: currentColor;
+}
 .help-tools-row { justify-content: space-between; align-items: end; padding-bottom: 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
 .help-tools-row > a { text-decoration: underline; text-underline-offset: 4px; }
 .help-flow ol { margin: 0 0 12px; padding: 0; list-style: none; flex-wrap: wrap; }
 .help-flow li::before { content: counter(list-item); display: inline-block; width: 20px; line-height: 20px; text-align: center; margin-right: 6px; background: #edf1ee; border-radius: 50%; }
 .help-flow a { display: inline-block; margin-right: 6px; }
-.help-topic, .help-list details { scroll-margin-top: 104px; }
+.help-topic, .help-list details { scroll-margin-top: 0; }
 .help-topic { margin: 30px 0 56px; }
 .help-topic h2 { display: flex; align-items: baseline; gap: 14px; margin: 0 0 10px; font-size: 24px; font-weight: 500; }
 .help-list { border-top: 1px solid var(--line); }

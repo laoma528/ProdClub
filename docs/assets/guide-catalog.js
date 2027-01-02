@@ -6,9 +6,19 @@
   const indexLinks = [...document.querySelectorAll(".guide-catalog-index a")];
   const menu = document.querySelector(".guide-catalog-menu");
 
-  if (menu && window.matchMedia("(max-width: 760px)").matches) {
-    menu.open = false;
+  const mobile = window.matchMedia("(max-width: 760px)");
+  function syncMenu() {
+    if (menu) menu.open = !mobile.matches;
   }
+  syncMenu();
+  mobile.addEventListener("change", syncMenu);
+  indexLinks.forEach((link) => link.addEventListener("click", () => {
+    if (input?.value) {
+      input.value = "";
+      filter();
+    }
+    syncMenu();
+  }));
 
   function normalize(value) {
     return value.toLowerCase().replace(/\s+/g, "");
@@ -44,9 +54,11 @@
     .filter(Boolean);
 
   function markCurrent() {
-    const offset = 120;
-    let current = targets[0];
+    const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 2;
+    let current = null;
     targets.forEach((target) => {
+      if (target.hidden) return;
+      current ??= target;
       if (target.getBoundingClientRect().top <= offset) current = target;
     });
     indexLinks.forEach((link) => {
@@ -57,5 +69,8 @@
   }
 
   window.addEventListener("scroll", markCurrent, { passive: true });
+  window.addEventListener("resize", markCurrent);
+  window.addEventListener("pageshow", markCurrent);
+  input?.addEventListener("input", markCurrent);
   markCurrent();
 })();
