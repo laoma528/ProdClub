@@ -694,10 +694,7 @@
   }
   .feature-card {
     padding: 28px;
-    border: 1px solid var(--ink);
-    @supports (color: color-mix(in lab, red, red)) {
-      border: 1px solid color-mix(in oklab,var(--ink) 6%,transparent);
-    }
+    border: 0;
     border-radius: 16px;
     background: #fff;
   }
@@ -1062,10 +1059,7 @@
   }
   .pricing-card {
     padding: 28px;
-    border: 1px solid var(--ink);
-    @supports (color: color-mix(in lab, red, red)) {
-      border: 1px solid color-mix(in oklab,var(--ink) 6%,transparent);
-    }
+    border: 0;
     background: #fff;
     border-radius: 16px;
     display: flex;
@@ -2627,9 +2621,6 @@
 @media (prefers-reduced-motion: reduce) {
   :is(#faq, .help-list) .faq-plus { transition: none; }
 }
-.feature-card, .pricing-card {
-  transition: background-color 180ms ease, border-color 180ms ease;
-}
 .workflow-step {
   transition: transform .4s var(--ease-micro), border-color .4s var(--ease-micro), box-shadow .4s var(--ease-micro);
 }
@@ -2782,17 +2773,16 @@
     box-shadow: var(--shadow-sm);
   }
   .feature-card:hover, .pricing-card:hover {
-    background: var(--canvas);
-    border-color: var(--accent);
+    background-color: var(--canvas);
   }
-  .pricing-card:hover .plan-buy::before {
+  .pricing-card .plan-buy:hover::before {
     transform: scaleX(1);
   }
   .plan-buy:hover > span[aria-hidden] {
     transform: translateX(3px);
   }
 }
-.feature-card:focus-within, .pricing-card:focus-within, .workflow-step:focus-within {
+.workflow-step:focus-within {
   border-color: var(--accent);
   @supports (color: color-mix(in lab, red, red)) {
     border-color: color-mix(in oklab, var(--accent) 34%, var(--line));
@@ -2806,6 +2796,9 @@
     opacity: 1;
     translate: 0 0;
     transition: opacity .95s var(--ease-expo), translate .95s var(--ease-expo), transform .4s var(--ease-micro), border-color .4s var(--ease-micro), box-shadow .4s var(--ease-micro);
+  }
+  .feature-card[data-reveal], .pricing-card[data-reveal] {
+    transition: opacity .95s var(--ease-expo), translate .95s var(--ease-expo), background-color 200ms ease;
   }
   .motion-ready [data-reveal]:not(.is-revealed, .service-metrics) {
     opacity: 0;
