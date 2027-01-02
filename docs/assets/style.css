@@ -1067,23 +1067,41 @@
     min-width: 0;
     position: relative;
   }
+  .pricing-card { container-type: inline-size; }
   .plan-heading {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: var(--muted);
-    font-size: 12px;
     margin-bottom: 22px;
+    white-space: nowrap;
   }
-  .plan-heading img {
-    width: 24px;
-    height: 24px;
+  .plan-heading img { width: 24px; height: 24px; filter: brightness(0); }
+  .plan-heading h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -.4px;
   }
-  .pricing-card h3 {
-    font-size: 26px;
-    font-weight: 500;
-    letter-spacing: -.6px;
-    margin: 0 0 10px;
+  .plan-heading h3 span { color: var(--muted); }
+  .plan-badge {
+    margin-left: auto;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  @container (max-width: 270px) {
+    .plan-heading { gap: 6px; }
+    .plan-heading img { width: 20px; height: 20px; }
+    .plan-heading h3 { font-size: 17px; }
+    .plan-badge { padding-inline: 6px; font-size: 11px; }
+  }
+  @container (max-width: 215px) {
+    .plan-heading h3 { font-size: 15px; }
+    .plan-heading { gap: 4px; }
   }
   .plan-description {
     color: var(--muted);
@@ -2292,12 +2310,6 @@
     }
     .pricing-card {
       padding: 28px 24px;
-    }
-    .plan-heading {
-      margin-bottom: 22px;
-    }
-    .pricing-card h3 {
-      font-size: 28px;
     }
     .plan-description {
       font-size: 16px;
@@ -3710,7 +3722,6 @@
   }
 }
 
-.pricing-card[data-plan] h3 { margin-block-end: 18px; }
 .plan-price :is(.price-currency, .price-period) { font: 400 24px/1.25 var(--sans); }
 .plan-price .price-period { margin-inline-start: .25rem; white-space: nowrap; }
 .pricing-card[data-plan] .plan-details { margin-block-end: 12px; }
