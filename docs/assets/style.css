@@ -3003,6 +3003,12 @@
   z-index: 0;
   background: radial-gradient( 70% 360px at 50% -140px, oklab(0.509504 -0.114536 0.065924 / 0.07), transparent 75% );
 }
+#hero {
+  --char-size: 320px 250px;
+  --char-edge: 70%;
+  --spot-size: 380px 300px;
+}
+#hero-char-canvas { opacity: 0.22; }
 .hero-spotlight-layer {
   position: absolute;
   inset: 0;
@@ -3010,7 +3016,7 @@
   z-index: 1;
   opacity: 0;
   transition: opacity 300ms var(--ease-light);
-  background: radial-gradient( ellipse 600px 500px at calc(var(--lx, 0.5) * 100%) calc(var(--ly, 0.5) * 100%), oklab(0.509504 -0.114536 0.065924 / 0.09) 0%, oklab(0.509504 -0.114536 0.065924 / 0.05) 35%, oklab(0.509504 -0.114536 0.065924 / 0.02) 60%, transparent 80% );
+  background: radial-gradient( ellipse var(--spot-size, 600px 500px) at calc(var(--lx, 0.5) * 100%) calc(var(--ly, 0.5) * 100%), oklab(0.509504 -0.114536 0.065924 / 0.09) 0%, oklab(0.509504 -0.114536 0.065924 / 0.05) 35%, oklab(0.509504 -0.114536 0.065924 / 0.02) 60%, transparent 80% );
 }
 .hero.hero-is-lit .hero-spotlight-layer {
   opacity: 1;
@@ -3086,8 +3092,8 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  -webkit-mask-image: radial-gradient( ellipse 520px 400px at calc(var(--lx, -2) * 100%) calc(var(--ly, -2) * 100%), black 0%, rgba(0,0,0,0.75) 18%, rgba(0,0,0,0.35) 38%, rgba(0,0,0,0.08) 60%, transparent 80% );
-  mask-image: radial-gradient( ellipse 520px 400px at calc(var(--lx, -2) * 100%) calc(var(--ly, -2) * 100%), black 0%, rgba(0,0,0,0.75) 18%, rgba(0,0,0,0.35) 38%, rgba(0,0,0,0.08) 60%, transparent 80% );
+  -webkit-mask-image: radial-gradient( ellipse var(--char-size, 520px 400px) at calc(var(--lx, -2) * 100%) calc(var(--ly, -2) * 100%), black 0%, rgba(0,0,0,0.75) 18%, rgba(0,0,0,0.35) 38%, rgba(0,0,0,0.08) 60%, transparent var(--char-edge, 80%) );
+  mask-image: radial-gradient( ellipse var(--char-size, 520px 400px) at calc(var(--lx, -2) * 100%) calc(var(--ly, -2) * 100%), black 0%, rgba(0,0,0,0.75) 18%, rgba(0,0,0,0.35) 38%, rgba(0,0,0,0.08) 60%, transparent var(--char-edge, 80%) );
   opacity: 0;
   transition: opacity 550ms ease-in-out;
 }

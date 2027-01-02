@@ -121,12 +121,12 @@ setupCharCanvas('hero-char-canvas-static', false);
 setupCharCanvas('hero-char-canvas', true);
 // ── Hero spotlight + trickle control + char opacity (move bright / idle dim) ──
 // Rules:
-//   OPACITY_REST = 0.35 — always visible while pointer is inside Hero
-//   OPACITY_PEAK = 1.0  — while pointer is moving
+//   OPACITY_REST = 0.22 — always visible while pointer is inside Hero
+//   OPACITY_PEAK = 0.70  — while pointer is moving
 //
 //   pointermove → only update lx/ly coords; reschedule idle timer
 //               → start rise animation only if one isn't already running upward
-//   idle 150ms  → start fade animation (0.35 target)
+//   idle 150ms  → start fade animation (0.22 target)
 //   fade mid-move → rise from current opacity (no reset, no blank frame)
 //   pointerleave → stop trickle and let the mask fade in place
 //
@@ -136,8 +136,8 @@ const hero = document.querySelector('.hero');
 const trickleCanvas = document.getElementById('hero-char-canvas');
 if (hero && trickleCanvas) {
     const charMask = trickleCanvas.closest('.hero-char-mask');
-    const OPACITY_PEAK = 1.0;
-    const OPACITY_REST = 0.35; // matches CSS fallback
+    const OPACITY_PEAK = 0.70;
+    const OPACITY_REST = 0.22; // matches CSS fallback
     const RISE_MS = 150; // rest → peak, ease-in-out sine
     const IDLE_WAIT_MS = 150; // idle duration before fade starts
     const FADE_MS = 450; // peak → rest, ease-in-out sine
