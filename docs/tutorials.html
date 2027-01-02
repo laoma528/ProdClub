@@ -21,7 +21,7 @@
 
 <!-- analytics.js: hostname guard prevents events outside prodclub.vip -->
 <script src="/assets/analytics.js" defer></script>
-<link rel="stylesheet" href="/assets/style.css?v=d491a2a0199b"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script type="module" src="/assets/tutorial-catalog.js?v=ce24ed206433"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=pages0102"><script type="module" src="/assets/site.js?v=7168d74c7b3f"></script><script type="module" src="/assets/interactions.js?v=cdac61a071c5"></script><script type="module" src="/assets/tutorial-catalog.js?v=pages0102"></script><script async type="application/javascript" src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 
   <a class="skip" href="#main">跳到正文</a>
@@ -41,7 +41,7 @@
       </nav>
       <div class="article tutorial-content">
         <section class="section" id="guides" aria-labelledby="guides-heading">
-          <h2 id="guides-heading">使用教程</h2>
+          <h2 id="guides-heading" tabindex="-1">使用教程</h2>
           <div class="cards tutorial-entries">
             <article class="card">
               <h3><a href="/tutorials/codex-capacity">Codex 所选模型当前容量不足怎么办？Selected model is at capacity 排查指南</a></h3>
@@ -518,14 +518,6 @@
               <p>多来源对比才开深度研究；共用额度账号报告可能占额度，查事实走搜索。</p>
               <time datetime="2026-12-29T13:30:29+09:00">2026-12-29</time>
             </article>
-          </div>
-          <div class="tutorial-resources">
-            <h3>OpenAI 官方资料</h3>
-            <ul>
-              <li><a href="https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq">从第一段 ChatGPT 对话开始 <span aria-hidden="true">↗</span></a></li>
-              <li><a href="https://learn.chatgpt.com/docs/quickstart">用 Codex 完成第一个任务 <span aria-hidden="true">↗</span></a></li>
-              <li><a href="https://academy.openai.com/public/courses/ai-foundations-dnq5w">在 OpenAI Academy 学习 AI 基础 <span aria-hidden="true">↗</span></a></li>
-            </ul>
             <article class="card">
               <h3><a href="/tutorials/chatgpt-canvas-retired-writing-blocks">ChatGPT Canvas 找不到了？它已退役，长文改用写作块、代码改用代码块</a></h3>
               <p>Canvas 已退役：长文改用写作块、代码改用代码块；长期文档看保存入口，没有就复制下载留底。</p>
@@ -546,6 +538,19 @@
               <p>免费版 3 个、Plus 5 个、Pro 15 个；具体时间最多差 5 分钟，日报可以交，闹钟别靠它。</p>
               <time datetime="2027-01-02T11:15:00+09:00">2027-01-02</time>
             </article>
+          </div>
+          <nav class="tutorial-pagination" aria-label="使用教程分页" hidden>
+            <a data-previous href="#guides"><span aria-hidden="true">←</span> 上一页</a>
+            <span role="status"></span>
+            <a data-next href="#guides">下一页 <span aria-hidden="true">→</span></a>
+          </nav>
+          <div class="tutorial-resources">
+            <h3>OpenAI 官方资料</h3>
+            <ul>
+              <li><a href="https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq">从第一段 ChatGPT 对话开始 <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://learn.chatgpt.com/docs/quickstart">用 Codex 完成第一个任务 <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://academy.openai.com/public/courses/ai-foundations-dnq5w">在 OpenAI Academy 学习 AI 基础 <span aria-hidden="true">↗</span></a></li>
+            </ul>
           </div>
         </section>
         <section class="section" id="updates" aria-labelledby="updates-heading">
@@ -856,7 +861,15 @@
             </ul>
           </div>
         </section>
-        <section class="section"><h2>在 Google 里优先看 ProdClub</h2><p>把 ProdClub 加为 Google 偏好信源后，我们的教程和产品动态在你的 Google 头条新闻与 AI 回答里会带专属标记出现，更容易找到。</p><div google-add-preferred-source-btn></div></section>
+        <section class="section tutorial-preference">
+          <div>
+            <h2>在 Google 里优先看 ProdClub</h2>
+            <p>将 ProdClub 添加为 Google 偏好信源，更方便地找到我们的教程和产品动态。</p>
+          </div>
+          <div google-add-preferred-source-btn>
+            <a class="button button-secondary" href="https://www.google.com/preferences/source?q=prodclub.vip" target="_blank" rel="noopener noreferrer">添加到收藏夹 ↗</a>
+          </div>
+        </section>
       </div>
     </div>
   </main>

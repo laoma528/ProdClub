@@ -1,5 +1,5 @@
 const pageSize = 8;
-const pageParameter = 'updates-page';
+const renderers = [];
 
 function publicationTime(card) {
   const date = Date.parse(card.querySelector('time[datetime]')?.dateTime ?? '');
@@ -11,7 +11,8 @@ for (const list of document.querySelectorAll('.tutorial-entries')) {
   cards.sort((left, right) => publicationTime(right) - publicationTime(left));
   list.append(...cards);
 
-  const section = list.closest('#updates');
+  const section = list.closest('section');
+  const pageParameter = section.id + '-page';
   const pagination = section?.querySelector('.tutorial-pagination');
   if (!pagination || cards.length <= pageSize) continue;
 
@@ -50,11 +51,12 @@ for (const list of document.querySelectorAll('.tutorial-entries')) {
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     history.pushState(null, '', link.href);
-    renderPage();
+    renderers.forEach(render => render());
     section.scrollIntoView({ block: 'start', behavior: 'instant' });
     title.focus({ preventScroll: true });
   });
 
+  renderers.push(renderPage);
   window.addEventListener('popstate', renderPage);
   renderPage();
   pagination.hidden = false;
